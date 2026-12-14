@@ -1,0 +1,347 @@
+{
+  "title": "Sinh 12 — Ôn tập HK1 (Phần 1: Bài 7 – Bài 10)",
+  "description": "39 câu hỏi đầy đủ 3 dạng (Trắc nghiệm 4 lựa chọn, Đúng/Sai, Trả lời ngắn) thuộc Bài 7, 8, 9, 10.",
+  "questions": [
+    {
+      "type": "mcq",
+      "question": "[Bài 7 - P.I] Vị trí xác định của mỗi gene trên nhiễm sắc thể được gọi là",
+      "options": ["tâm động.", "locus.", "đầu mút.", "chromatid."],
+      "answer": 1,
+      "explain": "Mỗi gene chiếm một vị trí xác định trên NST gọi là **locus**."
+    },
+    {
+      "type": "mcq",
+      "question": "[Bài 7 - P.I] Thành phần hóa học chủ yếu cấu tạo nên chất nhiễm sắc ở sinh vật nhân thực là",
+      "options": ["DNA và protein histone.", "RNA và protein histone.", "DNA và lipid.", "mRNA và enzyme phiên mã."],
+      "answer": 0,
+      "explain": "Chất nhiễm sắc ở sinh vật nhân thực được cấu tạo chủ yếu từ phân tử **DNA và protein histone**."
+    },
+    {
+      "type": "mcq",
+      "question": "[Bài 7 - P.I] Trong cấu trúc siêu hiển vi của nhiễm sắc thể ở sinh vật nhân thực, sợi cơ bản có đường kính khoảng",
+      "options": ["10 nm.", "30 nm.", "300 nm.", "700 nm."],
+      "answer": 0,
+      "explain": "Chuỗi nucleosome tạo nên sợi cơ bản (sợi nhiễm sắc) có đường kính khoảng **10 nm**."
+    },
+    {
+      "type": "mcq",
+      "question": "[Bài 7 - P.I] Loại protein nào đóng vai trò liên kết với nhau tạo nên bộ khung của nhiễm sắc thể và giúp sợi nhiễm sắc đường kính 10 nm co xoắn lại ở kỳ đầu?",
+      "options": ["Protein Histone.", "Protein Condensin I và Condensin II.", "Protein Actine và Myosine.", "Protein Cohesin và Tubulin."],
+      "answer": 1,
+      "explain": "**Protein Condensin I và Condensin II** tạo bộ khung NST và giúp sợi nhiễm sắc $10\\text{ nm}$ đóng xoắn mạnh ở kì đầu phân bào."
+    },
+    {
+      "type": "mcq",
+      "question": "[Bài 7 - P.I] Khi nói về cấu trúc NST, phát biểu nào sau đây đúng?",
+      "options": [
+        "Các vùng NST có các nucleosome nằm sát nhau là vùng nguyên nhiễm sắc.",
+        "Vùng tâm động và đầu mút trên NST thường không mang gene.",
+        "Vùng nguyên nhiễm sắc của NST thường không mang gene hoặc mang các gene bị bất hoạt.",
+        "Các gene nằm trong vùng dị nhiễm sắc của NST thường hoạt động mạnh."
+      ],
+      "answer": 1,
+      "explain": "Vùng tâm động và đầu mút thuộc **vùng dị nhiễm sắc** (các nucleosome nằm sát nhau), thường **không mang gene** hoặc chứa gene bị bất hoạt. Các ý A, C, D đều bị đảo ngược khái niệm."
+    },
+    {
+      "type": "mcq",
+      "question": "[Bài 7 - P.I] Nhiễm sắc thể tồn tại ở vị trí nào sau đây trong tế bào?",
+      "options": ["Vùng nhân của tế bào nhân sơ.", "Lục lạp ở tế bào nhân thực.", "Ti thể ở tế bào nhân thực.", "Nhân của tế bào nhân thực."],
+      "answer": 3,
+      "explain": "Cấu trúc NST điển hình (DNA liên kết protein histone) tồn tại trong **nhân của tế bào nhân thực**."
+    },
+    {
+      "type": "mcq",
+      "question": "[Bài 7 - P.I] Sự co xoắn ở các mức độ khác nhau của nhiễm sắc thể tạo điều kiện thuận lợi cho",
+      "options": [
+        "sự phân li nhiễm sắc thể trong phân bào.",
+        "sự tổ hợp nhiễm sắc thể trong phân bào.",
+        "sự biểu hiện hình thái NST ở kì giữa.",
+        "sự phân li và tổ hợp NST trong phân bào."
+      ],
+      "answer": 3,
+      "explain": "NST đóng xoắn cực đại giúp thu gọn kích thước, tránh rối và đứt gãy, tạo điều kiện thuận lợi cho cả **sự phân li và tổ hợp NST trong phân bào**."
+    },
+    {
+      "type": "mcq",
+      "question": "[Bài 7 - P.I] Trong giảm phân và thụ tinh, sự kiện nào sau đây là nguyên nhân trực tiếp tạo ra nguồn biến dị tổ hợp phong phú ở các loài sinh sản hữu tính?",
+      "options": [
+        "Sự nhân đôi của DNA ở kì trung gian trước giảm phân I.",
+        "Sự phân li độc lập, tổ hợp tự do của các nhiễm sắc thể tương đồng và sự kết hợp ngẫu nhiên của các giao tử.",
+        "Sự đóng xoắn và tháo xoắn có chu kì của nhiễm sắc thể.",
+        "Sự phân chia tế bào chất đồng đều ở giảm phân II."
+      ],
+      "answer": 1,
+      "explain": "Sự **phân li độc lập, tổ hợp tự do của các NST tương đồng** trong giảm phân tạo nhiều loại giao tử, kết hợp với **thụ tinh ngẫu nhiên** tạo vô số tổ hợp gene mới (biến dị tổ hợp)."
+    },
+    {
+      "type": "mcq",
+      "question": "[Bài 7 - P.I] Sự vận động của nhiễm sắc thể trong nguyên phân, giảm phân và thụ tinh là cơ sở trực tiếp của hiện tượng nào sau đây?",
+      "options": [
+        "Làm mất đi cấu trúc locus của các gene trên nhiễm sắc thể qua các thế hệ tế bào.",
+        "Sự vận động của các gene, tạo nên tính quy luật của hiện tượng di truyền cũng như hiện tượng biến dị tổ hợp và biến dị số lượng nhiễm sắc thể.",
+        "Làm cho mọi tế bào con sinh ra sau giảm phân đều có bộ nhiễm sắc thể lưỡng bội giống hệt tế bào mẹ ban đầu.",
+        "Ngăn cản sự trao đổi chéo giữa các nhiễm sắc thể tương đồng trong giảm phân."
+      ],
+      "answer": 1,
+      "explain": "Gene nằm trên NST nên sự vận động của NST là cơ sở trực tiếp cho **sự vận động của các gene**, chi phối các quy luật di truyền, biến dị tổ hợp và biến dị số lượng NST."
+    },
+    {
+      "type": "mcq",
+      "question": "[Bài 8 - P.I] Đối tượng nghiên cứu chính được Gregor Mendel sử dụng để phát hiện ra các quy luật di truyền cơ bản là",
+      "options": ["ruồi giấm.", "đậu Hà Lan.", "cây hoa phấn.", "chuột bạch."],
+      "answer": 1,
+      "explain": "Mendel sử dụng đối tượng nghiên cứu chính là **đậu Hà Lan** (*Pisum sativum*)."
+    },
+    {
+      "type": "mcq",
+      "question": "[Bài 8 - P.I] Cho các cây đậu Hà Lan tự thụ phấn. Nếu ở đời sau chỉ biểu hiện đồng loạt một loại kiểu hình giống nhau thì cây đã cho tự thụ phấn này",
+      "options": ["có kiểu hình trội.", "có kiểu hình lặn.", "thuần chủng.", "không thuần chủng."],
+      "answer": 2,
+      "explain": "Cây tự thụ phấn sinh đời con đồng loạt một kiểu hình chứng tỏ cây đó có kiểu gene đồng hợp (**thuần chủng**)."
+    },
+    {
+      "type": "mcq",
+      "question": "[Bài 8 - P.I] Theo quan niệm của Mendel, mỗi tính trạng của cơ thể do",
+      "options": [
+        "một nhân tố di truyền quy định.",
+        "một cặp nhân tố di truyền quy định.",
+        "hai nhân tố di truyền khác loại quy định.",
+        "hai cặp nhân tố di truyền quy định."
+      ],
+      "answer": 1,
+      "explain": "Mendel cho rằng mỗi tính trạng do **một cặp nhân tố di truyền** quy định (một từ bố, một từ mẹ)."
+    },
+    {
+      "type": "mcq",
+      "question": "[Bài 8 - P.I] Ở đậu Hà Lan, allele $A$ quy định hạt vàng trội hoàn toàn so với allele $a$ quy định hạt xanh. Cho cây hạt vàng dị hợp tự thụ phấn thu được $F_1$. Tỉ lệ cây hạt xanh ở $F_1$ là",
+      "options": ["25%.", "50%.", "75%.", "100%."],
+      "answer": 0,
+      "explain": "Phép lai $Aa \\times Aa \\rightarrow \\frac{1}{4}AA : \\frac{2}{4}Aa : \\frac{1}{4}aa$. Tỉ lệ hạt xanh ($aa$) chiếm $\\frac{1}{4} = 25\\%$."
+    },
+    {
+      "type": "mcq",
+      "question": "[Bài 8 - P.I] Trong phép lai phân tích, nếu cơ thể lai có kiểu gene dị hợp 1 cặp gene thì đời con sẽ có tỉ lệ kiểu hình là",
+      "options": ["1 : 1.", "100%.", "1 : 2 : 1.", "3 : 1."],
+      "answer": 0,
+      "explain": "Lai phân tích cơ thể dị hợp: $Aa \\times aa \\rightarrow 1\\ Aa : 1\\ aa$, tỉ lệ kiểu hình là **$1 : 1$**."
+    },
+    {
+      "type": "mcq",
+      "question": "[Bài 8 - P.I] Ở một loài thực vật, tính trạng màu hoa do một gene có 2 allele quy định ($A$ quy định hoa đỏ trội hoàn toàn so với $a$ quy định hoa trắng). Cho cây hoa đỏ thuần chủng lai với cây hoa trắng thu được $F_1$, sau đó cho $F_1$ tự thụ phấn thu được $F_2$. Trong tổng số cây hoa đỏ ở $F_2$, tỉ lệ cây có kiểu gene dị hợp là",
+      "options": ["1/2.", "2/3.", "1/4.", "3/4."],
+      "answer": 1,
+      "explain": "$P: AA \\times aa \\rightarrow F_1: Aa$. Cho $F_1 \\times F_1 \\rightarrow F_2: \\frac{1}{4}AA : \\frac{2}{4}Aa : \\frac{1}{4}aa$. Trong $\\frac{3}{4}$ cây hoa đỏ ($AA, Aa$), cây dị hợp $Aa$ chiếm $\\frac{2/4}{3/4} = \\frac{2}{3}$."
+    },
+    {
+      "type": "tf",
+      "question": "[Bài 8 - P.II] Ở đậu Hà Lan, allele $A$ quy định thân cao là trội hoàn toàn so với allele $a$ quy định thân thấp. Từng phát biểu sau đây về cặp allele này và sự di truyền của tính trạng chiều cao thân ở đậu Hà Lan là đúng hay sai?",
+      "statements": [
+        { "text": "Trình tự nucleotide của allele $A$ và allele $a$ là khác nhau.", "answer": true },
+        { "text": "Cơ thể có kiểu gene $Aa$ sẽ có kiểu hình thân cao.", "answer": true },
+        { "text": "Cơ thể thuần chủng giảm phân bình thường chỉ cho 1 loại giao tử.", "answer": true },
+        { "text": "Khi đem cây thân cao tiến hành tự thụ phấn, đời con luôn có sự phân li kiểu hình.", "answer": false }
+      ],
+      "explain": "**a) Đúng:** Các allele khác nhau của cùng 1 gene khác nhau về trình tự nucleotide. **b) Đúng:** Vì $A$ trội hoàn toàn so với $a$. **c) Đúng:** $AA$ chỉ cho $A$, $aa$ chỉ cho $a$. **d) Sai:** Nếu cây thân cao thuần chủng ($AA$) tự thụ phấn thì đời con $100\\%$ thân cao, không phân li kiểu hình."
+    },
+    {
+      "type": "tf",
+      "question": "[Bài 8 - P.II] Khi nói về cơ sở tế bào học của quy luật phân li, từng phát biểu sau đây là đúng hay sai?",
+      "statements": [
+        { "text": "Nhân tố di truyền chính là gene.", "answer": true },
+        { "text": "Các NST trong cặp tương đồng phân li đồng đều kéo theo phân li của các cặp allele trên NST đó.", "answer": true },
+        { "text": "Các gene quy định các tính trạng phải nằm ngoài nhân.", "answer": false },
+        { "text": "Trong tế bào sinh dưỡng, các gene thường tồn tại thành cặp allele trên cặp nhiễm sắc thể tương đồng.", "answer": true }
+      ],
+      "explain": "**a, b, d) Đúng.** **c) Sai:** Các gene tuân theo quy luật phân li của Mendel nằm trên NST **trong nhân tế bào**, không phải ngoài nhân."
+    },
+    {
+      "type": "tf",
+      "question": "[Bài 8 - P.II] Ở một loài thực vật, màu sắc hoa do một gene có 2 allele ($A; a$) quy định, allele $A$ quy định hoa tím trội hoàn toàn so với allele $a$ quy định hoa trắng. Từng phát biểu sau đây là đúng hay sai?",
+      "statements": [
+        { "text": "Cho lai 2 cây hoa tím ($P$), nếu $F_1$ thu được toàn hoa tím chứng tỏ 2 cây ($P$) thuần chủng.", "answer": false },
+        { "text": "Cho lai 2 cây khác màu hoa ($P$) thì $F_1$ chắc chắn có cây hoa tím và cây hoa trắng.", "answer": false },
+        { "text": "Đem 2 cây ($P$) cho giao phấn với nhau, nếu $F_1$ có 3 kiểu gene thì sẽ có 2 kiểu hình.", "answer": true },
+        { "text": "Đem 1 cây ($P$) cho tự thụ phấn thì $F_1$ tối đa có 3 kiểu gene.", "answer": true }
+      ],
+      "explain": "**a) Sai:** Có thể là $AA \\times Aa$ vẫn cho $100\\%$ hoa tím. **b) Sai:** Nếu $AA \\times aa$ thì $F_1$ chỉ có $100\\%$ hoa tím. **c) Đúng:** Muốn $F_1$ có 3 kiểu gene ($AA, Aa, aa$) thì $P$ bắt buộc là $Aa \\times Aa \\rightarrow F_1$ có 2 kiểu hình (tím và trắng). **d) Đúng:** Tự thụ phấn ở $Aa$ tạo tối đa 3 kiểu gene ($AA, Aa, aa$)."
+    },
+    {
+      "type": "short",
+      "question": "[Bài 8 - P.III] Ở đậu Hà Lan, allele $A$ quy định thân cao trội hoàn toàn so với $a$ quy định thân thấp; allele $B$ quy định hạt vàng trội hoàn toàn so với $b$ quy định hạt xanh; hai cặp gene phân li độc lập. Cho cây có kiểu gene $AaBb$ tự thụ phấn thu được 1600 hạt $F_1$. Theo lí thuyết, số hạt cho kiểu hình thân cao, hạt vàng ở $F_1$ là bao nhiêu?",
+      "answer": ["900"],
+      "explain": "Phép lai $AaBb \\times AaBb$ cho tỉ lệ kiểu hình thân cao, hạt vàng ($A\\_B\\_$): $\\frac{3}{4} \\times \\frac{3}{4} = \\frac{9}{16}$. Số hạt cần tìm $= 1600 \\times \\frac{9}{16} = 900$."
+    },
+    {
+      "type": "short",
+      "question": "[Bài 8 - P.III] Ở một loài thực vật, xét 3 cặp gene phân li độc lập $Aa, Bb, Dd$, mỗi gene quy định một tính trạng và tính trạng trội là trội hoàn toàn. Thực hiện phép lai $AaBbDd \\times aabbDd$. Theo lí thuyết, đời con thu được tối đa bao nhiêu loại kiểu hình?",
+      "answer": ["8"],
+      "explain": "Tách riêng từng cặp: $Aa \\times aa \\rightarrow 2$ kiểu hình; $Bb \\times bb \\rightarrow 2$ kiểu hình; $Dd \\times Dd \\rightarrow 2$ kiểu hình. Tổng số loại kiểu hình $= 2 \\times 2 \\times 2 = 8$."
+    },
+    {
+      "type": "short",
+      "question": "[Bài 8 - P.III] Ở một loài thực vật, allele $A$ quy định quả đỏ trội hoàn toàn so với $a$ quy định quả vàng; allele $B$ quy định quả tròn trội hoàn toàn so với $b$ quy định quả bầu dục; hai cặp gene phân li độc lập. Cho cây quả đỏ, tròn dị hợp hai cặp gene lai với cây quả vàng, tròn dị hợp ($AaBb \\times aaBb$). Tỉ lệ kiểu hình quả đỏ, tròn ở đời con chiếm bao nhiêu phần trăm?",
+      "answer": ["37.5", "37.5%"],
+      "explain": "$Aa \\times aa \\rightarrow \\frac{1}{2}A\\_$ (đỏ); $Bb \\times Bb \\rightarrow \\frac{3}{4}B\\_$ (tròn). Tỉ lệ quả đỏ, tròn ($A\\_B\\_$): $\\frac{1}{2} \\times \\frac{3}{4} = \\frac{3}{8} = 37{,}5\\%$."
+    },
+    {
+      "type": "mcq",
+      "question": "[Bài 9 - P.I] Phát biểu nào sau đây đúng khi nói về hiện tượng trội không hoàn toàn?",
+      "options": [
+        "Là hiện tượng gene này lấn át không hoàn toàn một gene khác không allele.",
+        "Cơ thể mang kiểu gene dị hợp biểu hiện kiểu hình trung gian.",
+        "Kiểu gene đồng hợp tử và dị hợp tử có lượng protein như nhau.",
+        "Cơ thể đồng hợp mang một nửa lượng protein có chức năng bình thường so với thể dị hợp."
+      ],
+      "answer": 1,
+      "explain": "Trong hiện tượng **trội không hoàn toàn**, thể dị hợp chỉ tạo một nửa lượng protein chức năng bình thường so với đồng hợp trội nên biểu hiện **kiểu hình trung gian**."
+    },
+    {
+      "type": "mcq",
+      "question": "[Bài 9 - P.I] Ở người, nhóm máu AB có kiểu gene $I^A I^B$ biểu hiện đồng thời cả kháng nguyên A và kháng nguyên B trên bề mặt hồng cầu. Đây là ví dụ điển hình của hiện tượng",
+      "options": ["trội hoàn toàn.", "đồng trội.", "át chế gene lặn.", "di truyền liên kết với giới tính."],
+      "answer": 1,
+      "explain": "Cả hai allele $I^A$ và $I^B$ cùng biểu hiện sản phẩm riêng biệt trên bề mặt hồng cầu $\\rightarrow$ hiện tượng **đồng trội**."
+    },
+    {
+      "type": "mcq",
+      "question": "[Bài 9 - P.I] Hiện tượng sản phẩm của hai hay nhiều gene không allele tương tác qua lại với nhau cùng quy định sự hình thành một tính trạng gọi là",
+      "options": [
+        "tương tác giữa các gene không allele.",
+        "tương tác giữa các allele của cùng một gene.",
+        "di truyền ngoài nhân.",
+        "đột biến lệch bội."
+      ],
+      "answer": 0,
+      "explain": "Đó là định nghĩa của **tương tác giữa các gene không allele**."
+    },
+    {
+      "type": "mcq",
+      "question": "[Bài 9 - P.I] Những tính trạng do nhiều gene cùng quy định theo kiểu tương tác cộng gộp (sự tương tác trực tiếp giữa các sản phẩm của các gene không allele) và chịu ảnh hưởng nhiều bởi môi trường được gọi là",
+      "options": ["tính trạng chất lượng.", "tính trạng số lượng.", "tính trạng trội.", "tính trạng lặn."],
+      "answer": 1,
+      "explain": "Các tính trạng đo đếm được, do nhiều gene tương tác cộng gộp quy định và chịu ảnh hưởng mạnh của môi trường là **tính trạng số lượng** (chiều cao, cân nặng, màu da...)."
+    },
+    {
+      "type": "mcq",
+      "question": "[Bài 9 - P.I] Tính trạng màu sắc da ở người do kiểu tương tác nào sau đây quy định?",
+      "options": [
+        "Gene trội hoàn toàn so với gene lặn.",
+        "Do 2 gene không allele tương tác bổ sung.",
+        "Do 2 gene không allele tương tác cộng gộp.",
+        "Do ít nhất 3 gene không allele tương tác cộng gộp."
+      ],
+      "answer": 3,
+      "explain": "Màu da ở người do **ít nhất 3 gene không allele tương tác cộng gộp** quy định lượng sắc tố melanin."
+    },
+    {
+      "type": "mcq",
+      "question": "[Bài 9 - P.I] Phát biểu nào sau đây không đúng khi nói về hiện tượng đồng trội?",
+      "options": [
+        "Là trường hợp chỉ có 1 allele trong cặp allele được biểu hiện kiểu hình.",
+        "Là trường hợp cả 2 allele trong cặp allele đều được biểu hiện kiểu hình riêng.",
+        "Người mang kiểu gene $I^A I^B$ biểu hiện nhóm máu AB là một ví dụ về hiện tượng đồng trội.",
+        "Là hiện tượng cả 2 allele đều có giá trị như nhau trong việc biểu hiện kiểu hình."
+      ],
+      "answer": 0,
+      "explain": "**A không đúng** vì đó là đặc điểm của trội hoàn toàn. Đồng trội thì cả 2 allele đều cùng được biểu hiện kiểu hình riêng."
+    },
+    {
+      "type": "short",
+      "question": "[Bài 9 - P.III] Ở người, tính trạng nhóm máu hệ ABO do một locus có bao nhiêu allele ($I^A, I^B, I^O$) quy định?",
+      "answer": ["3"],
+      "explain": "Hệ nhóm máu ABO do 1 locus có **3 allele** ($I^A, I^B, I^O$) quy định."
+    },
+    {
+      "type": "short",
+      "question": "[Bài 9 - P.III] Trong các hiện tượng sau đây, có bao nhiêu hiện tượng là mở rộng học thuyết của Mendel?<br>(I). Trội không hoàn toàn.   (II). Đồng trội.<br>(III). Gene đa hiệu.   (IV). Tương tác giữa 2 gene không allele.",
+      "answer": ["4"],
+      "explain": "Cả **4** hiện tượng (trội không hoàn toàn, đồng trội, gene đa hiệu, tương tác giữa các gene không allele) đều thuộc nội dung mở rộng học thuyết Mendel."
+    },
+    {
+      "type": "short",
+      "question": "[Bài 9 - P.III] Màu da ở người do 3 cặp gene nằm trên 3 cặp nhiễm sắc thể khác nhau quy định, cứ có mỗi gene trội trong kiểu gene thì tế bào tổng hợp nên một ít sắc tố melanine. Trong tế bào càng có nhiều melanine da càng đen. Viết liền số thứ tự của các kiểu gene theo chiều hướng tăng dần của sự biểu hiện màu đen của da.<br>(1). $AaBbDd$    (2). $AAbbDD$    (3). $AAbbdd$    (4). $AaBBDD$",
+      "answer": ["3124"],
+      "explain": "Đếm số allele trội ở mỗi kiểu gene: (3) $AAbbdd$ có **2**; (1) $AaBbDd$ có **3**; (2) $AAbbDD$ có **4**; (4) $AaBBDD$ có **5**. Sắp xếp tăng dần màu đen: **3124**."
+    },
+    {
+      "type": "mcq",
+      "question": "[Bài 10 - P.I] Nhiễm sắc thể giới tính là loại nhiễm sắc thể",
+      "options": [
+        "chỉ có ở tế bào sinh dục, không có ở tế bào sinh dưỡng.",
+        "chứa các gene quy định giới tính và có thể chứa các gene quy định tính trạng thường.",
+        "luôn tồn tại thành từng cặp tương đồng hoàn toàn ở cả hai giới.",
+        "không bao giờ xảy ra đột biến cấu trúc hay số lượng."
+      ],
+      "answer": 1,
+      "explain": "NST giới tính có ở cả tế bào sinh dưỡng và tế bào sinh dục, chứa các **gene quy định giới tính và có thể chứa các gene quy định tính trạng thường**."
+    },
+    {
+      "type": "mcq",
+      "question": "[Bài 10 - P.I] Hiện tượng cá thể cái mang cặp NST giới tính đồng giao và cá thể đực mang cặp NST giới tính dị giao không có ở những loài nào sau đây?",
+      "options": ["Mèo, chuột.", "Chim, bướm tằm và một số loài cá.", "Ruồi giấm.", "Thỏ."],
+      "answer": 1,
+      "explain": "Ở **chim, bướm tằm và một số loài cá**, giới đực mới là đồng giao ($ZZ$), còn giới cái là dị giao ($ZW$)."
+    },
+    {
+      "type": "mcq",
+      "question": "[Bài 10 - P.I] Di truyền liên kết với giới tính là hiện tượng di truyền các tính trạng mà các gene quy định chúng nằm trên",
+      "options": ["nhiễm sắc thể giới tính.", "cặp nhiễm sắc thể thường số 1.", "ribosome trong tế bào chất.", "vùng nhân của vi khuẩn."],
+      "answer": 0,
+      "explain": "Di truyền liên kết với giới tính là sự di truyền của các tính trạng do gene nằm trên **NST giới tính** quy định."
+    },
+    {
+      "type": "mcq",
+      "question": "[Bài 10 - P.I] Ở tằm, con đực cho năng suất tơ cao hơn hẳn con cái nên người ta thường lựa chọn nuôi tằm đực để có năng suất tơ cao nhất. Biết rằng gene quy định màu sắc vỏ trứng nằm trên vùng không tương đồng của X gồm 2 allele: allele $A$ quy định vỏ trứng màu sáng trội hoàn toàn so với allele $a$ quy định vỏ trứng màu sẫm. Phương pháp chọn lọc nào sau đây giúp chọn được các trứng nở ra toàn tằm đực?",
+      "options": [
+        "Chọn các trứng vỏ màu sáng của cặp tằm bố mẹ có kiểu gene $X^A X^a \\times X^a Y$.",
+        "Chọn các trứng vỏ màu sẫm của cặp tằm bố mẹ có kiểu gene $X^A X^a \\times X^A Y$.",
+        "Chọn các trứng vỏ màu sáng của cặp tằm bố mẹ có kiểu gene $X^a X^a \\times X^A Y$.",
+        "Chọn các trứng vỏ màu sẫm của cặp tằm bố mẹ có kiểu gene $X^a X^a \\times X^A Y$."
+      ],
+      "answer": 2,
+      "explain": "Ở tằm, đực là $XX$, cái là $XY$. Phép lai $X^a X^a \\times X^A Y \\rightarrow 1\\ X^A X^a$ (tằm đực, trứng màu sáng) $: 1\\ X^a Y$ (tằm cái, trứng màu sẫm). Do đó **chọn trứng màu sáng** sẽ nở ra $100\\%$ tằm đực."
+    },
+    {
+      "type": "mcq",
+      "question": "[Bài 10 - P.I] Ở người, khi nói về sự di truyền của gene nằm ở vùng không tương đồng trên nhiễm sắc thể giới tính X, trong trường hợp không xảy ra đột biến và mỗi gene quy định một tính trạng, phát biểu nào sau đây là đúng?",
+      "options": [
+        "Bố chỉ truyền gene cho con gái.",
+        "Mẹ chỉ truyền gene cho con trai.",
+        "Nếu ông ngoại mang allele lặn thì ở đời cháu, allele này chỉ biểu hiện thành kiểu hình ở cháu trai.",
+        "Nếu ông nội mang allele lặn thì allele lặn từ ông nội có thể truyền cho bố rồi đến cháu trai."
+      ],
+      "answer": 0,
+      "explain": "Bố có cặp $XY$, chỉ truyền NST $X$ cho con gái ($XX$) và truyền $Y$ cho con trai ($XY$) $\\rightarrow$ **bố chỉ truyền gene trên $X$ cho con gái**."
+    },
+    {
+      "type": "mcq",
+      "question": "[Bài 10 - P.I] Trong công tác dân số và chăm sóc sức khỏe sinh sản ở người, quan điểm khoa học và nhân văn đúng đắn nhất về việc lựa chọn giới tính thai nhi trước khi sinh là",
+      "options": [
+        "khuyến khích sàng lọc phôi để sinh con trai nhằm nối dõi tông đường.",
+        "nghiêm cấm mọi hành vi lựa chọn giới tính thai nhi dưới mọi hình thức để tránh mất cân bằng giới tính khi sinh.",
+        "chỉ cho phép lựa chọn giới tính đối với các gia đình sinh con thứ hai.",
+        "sử dụng thuốc nội tiết để thay đổi nhiễm sắc thể giới tính của hợp tử sau thụ tinh."
+      ],
+      "answer": 1,
+      "explain": "Pháp luật và đạo đức y học **nghiêm cấm mọi hành vi lựa chọn giới tính thai nhi** dưới mọi hình thức để đảm bảo cân bằng giới tính khi sinh."
+    },
+    {
+      "type": "short",
+      "question": "[Bài 10 - P.III] Ở người bình thường, trong mỗi tế bào sinh dưỡng có bao nhiêu nhiễm sắc thể giới tính?",
+      "answer": ["2"],
+      "explain": "Tế bào sinh dưỡng ở người có $2n = 46$ gồm 44 NST thường và **2** NST giới tính ($XX$ hoặc $XY$)."
+    },
+    {
+      "type": "short",
+      "question": "[Bài 10 - P.III] Trong các nhân tố sau đây, viết liền số thứ tự (từ nhỏ đến lớn) của các nhân tố có liên quan đến sự hình thành giới tính của cá thể?<br>(1). Gene nằm trên NST thường.<br>(2). Gene quy định tính trạng thường nằm trên NST giới tính.<br>(3). Gene giới tính nằm trên NST giới tính.<br>(4). Bộ NST của cơ thể.<br>(5). Các nhân tố môi trường như nhiệt độ.<br>(6). Cặp NST giới tính.",
+      "answer": ["3456"],
+      "explain": "Các nhân tố liên quan đến sự hình thành giới tính gồm: **(3)** gene giới tính trên NST giới tính, **(4)** bộ NST (đơn bội/lưỡng bội ở ong, kiến), **(5)** môi trường như nhiệt độ (rùa, cá sấu), và **(6)** cặp NST giới tính ($XX/XY, ZZ/ZW, XX/XO$)."
+    },
+    {
+      "type": "short",
+      "question": "[Bài 10 - P.III] Ở ruồi giấm (*Drosophila melanogaster*), tính trạng màu mắt do một gene nằm trên vùng không tương đồng của nhiễm sắc thể giới tính X quy định, trong đó allele $W$ quy định mắt đỏ trội hoàn toàn so với allele $w$ quy định mắt trắng. Theo lí thuyết, cơ thể ruồi giấm đực có thể có tối đa bao nhiêu loại kiểu gene về tính trạng màu mắt này?",
+      "answer": ["2"],
+      "explain": "Ruồi giấm đực có cặp NST giới tính $XY$ nên có tối đa **2** loại kiểu gene là $X^W Y$ và $X^w Y$."
+    }
+  ]
+}
