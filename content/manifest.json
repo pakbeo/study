@@ -1,4 +1,11 @@
 {
-  "notes": [],
+  "notes": [
+    {
+      "subject": "Sinh 12",
+      "title": "Tổng hợp kiến thức HK1 (Bài 7 – Bài 13)",
+      "desc": "Cấu trúc NST, Mendel & Mở rộng, Liên kết – Hoán vị gene, Đột biến NST, Di truyền người.",
+      "file": "sinh12-hk1-bai7-13.md"
+    }
+  ],
   "quizzes": []
 }
