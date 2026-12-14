@@ -1,0 +1,963 @@
+{
+  "title": "Hóa 12 — Ôn tập HK1 (Phần 2: Polymer & Vật liệu Polymer)",
+  "description": "81 câu hỏi đầy đủ 3 dạng: Đại cương polymer, Chất dẻo, Composite, Tơ, Cao su, Keo dán, Bài toán hệ số polymer hóa & Bài toán thực tế.",
+  "questions": [
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 9.1] Polymer nào sau đây thuộc loại polymer thiên nhiên?",
+      "options": [
+        "Polyacrylonitrile.",
+        "Polyethylene.",
+        "Poly(vinyl chloride).",
+        "Cellulose."
+      ],
+      "answer": 3,
+      "explain": "**Cellulose** có sẵn trong tự nhiên (bông, gỗ...) nên là polymer thiên nhiên; 3 chất còn lại là polymer tổng hợp."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 9.2] Cho các polymer: poly(vinyl chloride), cellulose, polycaproamide, polystyrene, cellulose triacetate, nylon-6,6. Số polymer tổng hợp là",
+      "options": [
+        "5.",
+        "2.",
+        "3.",
+        "4."
+      ],
+      "answer": 3,
+      "explain": "Gồm **4 polymer tổng hợp**: poly(vinyl chloride), polycaproamide (nylon-6), polystyrene, nylon-6,6. (Cellulose là thiên nhiên; cellulose triacetate là bán tổng hợp)."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 9.3] Phát biểu nào sau đây **không đúng**?",
+      "options": [
+        "Các polymer không bay hơi.",
+        "Đa số polymer khó hoà tan trong các dung môi thông thường.",
+        "Các polymer không có nhiệt độ nóng chảy xác định.",
+        "Các polymer đều bền vững dưới tác dụng của acid."
+      ],
+      "answer": 3,
+      "explain": "**D không đúng:** Các polymer chứa liên kết ester, amide, glycoside (như tinh bột, cellulose, nylon-6,6, PET...) dễ bị thủy phân trong môi trường acid."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 10.1] Polyethylene (PE) được điều chế từ phản ứng trùng hợp chất nào sau đây?",
+      "options": [
+        "$\\text{CH}_2=\\text{CH}_2$.",
+        "$\\text{CH}_2=\\text{CH}-\\text{CH}_3$.",
+        "$\\text{CH}_2=\\text{CHCl}$.",
+        "$\\text{CH}_3-\\text{CH}_3$."
+      ],
+      "answer": 0,
+      "explain": "PE được điều chế bằng phản ứng trùng hợp ethylene ($\\text{CH}_2=\\text{CH}_2$)."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 10.2] Trùng hợp propylene thu được polymer có tên gọi là",
+      "options": [
+        "polypropylene.",
+        "polyethylene.",
+        "polystyrene.",
+        "poly(vinyl chloride)."
+      ],
+      "answer": 0,
+      "explain": "Trùng hợp propylene ($\\text{CH}_2=\\text{CH}-\\text{CH}_3$) thu được **polypropylene (PP)**."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 10.3] Trùng hợp vinyl chloride thu được polymer có tên gọi là",
+      "options": [
+        "poly(vinyl chloride).",
+        "polypropylene.",
+        "polyethylene.",
+        "polystyrene."
+      ],
+      "answer": 0,
+      "explain": "Trùng hợp vinyl chloride ($\\text{CH}_2=\\text{CHCl}$) thu được **poly(vinyl chloride) (PVC)**."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 10.4] Poly(vinyl acetate) là polymer được điều chế bằng phản ứng trùng hợp",
+      "options": [
+        "$\\text{C}_2\\text{H}_5\\text{COO}-\\text{CH}=\\text{CH}_2$.",
+        "$\\text{CH}_2=\\text{CH}-\\text{COO}-\\text{C}_2\\text{H}_5$.",
+        "$\\text{CH}_3\\text{COO}-\\text{CH}=\\text{CH}_2$.",
+        "$\\text{CH}_2=\\text{CH}-\\text{COO}-\\text{CH}_3$."
+      ],
+      "answer": 2,
+      "explain": "Vinyl acetate có công thức $\\text{CH}_3\\text{COO}-\\text{CH}=\\text{CH}_2$."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 10.5] Quá trình cộng hợp liên tiếp nhiều phân tử nhỏ giống nhau hoặc tương tự nhau (monomer) tạo thành phân tử lớn (polymer) được gọi là phản ứng",
+      "options": [
+        "thuỷ phân.",
+        "trùng hợp.",
+        "trùng ngưng.",
+        "xà phòng hoá."
+      ],
+      "answer": 1,
+      "explain": "Đó là định nghĩa của **phản ứng trùng hợp** (không giải phóng phân tử nhỏ)."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 10.6] Chất **không** có khả năng tham gia phản ứng trùng hợp là",
+      "options": [
+        "styrene.",
+        "toluene.",
+        "propene.",
+        "isoprene."
+      ],
+      "answer": 1,
+      "explain": "**Toluene** ($\\text{C}_6\\text{H}_5\\text{CH}_3$) không có liên kết bội ngoài vòng benzene hay vòng kém bền nên không tham gia phản ứng trùng hợp."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 10.7] Polymer nào sau đây được tổng hợp bằng phản ứng trùng hợp?",
+      "options": [
+        "Polysaccharide.",
+        "Poly(vinyl chloride).",
+        "Poly(ethylene terephthalate).",
+        "Nylon-6,6."
+      ],
+      "answer": 1,
+      "explain": "**Poly(vinyl chloride) (PVC)** điều chế bằng trùng hợp $\\text{CH}_2=\\text{CHCl}$ (PET và nylon-6,6 điều chế bằng trùng ngưng)."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 10.8] Quá trình kết hợp nhiều phân tử nhỏ (monomer) thành phân tử lớn (polymer) đồng thời giải phóng những phân tử nhỏ khác (thí dụ $\\text{H}_2\\text{O}$) được gọi là phản ứng",
+      "options": [
+        "trùng ngưng.",
+        "trùng hợp.",
+        "xà phòng hóa.",
+        "thủy phân."
+      ],
+      "answer": 0,
+      "explain": "Đó là định nghĩa của **phản ứng trùng ngưng**."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 10.9] Loại polymer nào sau đây được điều chế bằng phản ứng trùng ngưng?",
+      "options": [
+        "PVC.",
+        "Cao su buna.",
+        "PS.",
+        "Nylon-6,6."
+      ],
+      "answer": 3,
+      "explain": "**Nylon-6,6** được điều chế bằng phản ứng đồng trùng ngưng hexamethylenediamine và adipic acid (tách $\\text{H}_2\\text{O}$)."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 10.10] Polymer nào sau đây được điều chế bằng phản ứng trùng ngưng?",
+      "options": [
+        "Poly(ethylene terephthalate).",
+        "Polyacrylonitrile.",
+        "Polystyrene.",
+        "Poly(methyl methacrylate)."
+      ],
+      "answer": 0,
+      "explain": "**Poly(ethylene terephthalate) (PET)** được điều chế bằng phản ứng trùng ngưng terephthalic acid với ethylene glycol."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 10.11] Polymer nào sau đây được điều chế bằng phản ứng trùng ngưng?",
+      "options": [
+        "Poly(vinyl chloride).",
+        "Polyethylene.",
+        "Poly(hexamethylene adipamide).",
+        "Polybuta-1,3-diene."
+      ],
+      "answer": 2,
+      "explain": "**Poly(hexamethylene adipamide)** chính là **nylon-6,6**, điều chế bằng phản ứng trùng ngưng."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 10.12] Phát biểu nào sau đây **đúng**?",
+      "options": [
+        "Trùng hợp buta-1,3-diene thu được polybuta-1,3-diene.",
+        "Amylopectin có cấu trúc mạch polymer không phân nhánh.",
+        "Tơ cellulose acetate và tơ visco đều là tơ tổng hợp.",
+        "Polystyrene được điều chế bằng phản ứng trùng ngưng styrene."
+      ],
+      "answer": 0,
+      "explain": "**A đúng.** (B sai: amylopectin phân nhánh; C sai: bán tổng hợp; D sai: trùng hợp styrene)."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 11.1] Phát biểu nào sau đây là **đúng**?",
+      "options": [
+        "Chất dẻo là những polymer có tính đàn hồi.",
+        "Những vật liệu có tính dẻo đều là chất dẻo.",
+        "Chất dẻo là những polymer có tính dẻo.",
+        "Chất dẻo là những polymer có khối lượng phân tử rất lớn."
+      ],
+      "answer": 2,
+      "explain": "Theo định nghĩa, **chất dẻo là những vật liệu polymer có tính dẻo** (bị biến dạng dưới tác dụng của nhiệt, áp lực và vẫn giữ nguyên biến dạng khi thôi tác dụng)."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 11.2] PE là một polymer thông dụng, dùng làm chất dẻo (màng bọc thực phẩm, túi nylon, bao gói, chai lọ...). PE được điều chế từ monomer nào sau đây?",
+      "options": [
+        "Ethylene.",
+        "Propylene.",
+        "Styrene.",
+        "Vinyl chloride."
+      ],
+      "answer": 0,
+      "explain": "PE (polyethylene) được điều chế từ **ethylene** ($\\text{CH}_2=\\text{CH}_2$)."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 11.3] Polymer X là chất rắn trong suốt, có khả năng cho ánh sáng truyền qua tốt nên được dùng để chế tạo thuỷ tinh hữu cơ. Tên gọi của X là",
+      "options": [
+        "poly(methyl methacrylate).",
+        "poly(phenol formaldehyde).",
+        "polyethylene.",
+        "poly(vinyl chloride)."
+      ],
+      "answer": 0,
+      "explain": "Thủy tinh hữu cơ (plexiglass) là **poly(methyl methacrylate) (PMMA)**."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 11.4] PVC là chất rắn vô định hình, cách điện tốt, bền với acid, được dùng làm vật liệu cách điện, ống dẫn nước, vải che mưa... PVC được tổng hợp trực tiếp từ monomer nào sau đây?",
+      "options": [
+        "Acrylonitrile.",
+        "Vinyl chloride.",
+        "Vinyl acetate.",
+        "Propylene."
+      ],
+      "answer": 1,
+      "explain": "PVC được tổng hợp bằng cách trùng hợp **vinyl chloride** ($\\text{CH}_2=\\text{CHCl}$)."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 11.5] Polystyrene (PS) là chất nhiệt dẻo thường dùng sản xuất li, chén dùng một lần hoặc hộp đựng thức ăn. Ở trên $80^\\circ\\text{C}$, PS mềm, dính nên tránh hâm nóng thức ăn trong hộp PS. Monomer dùng để điều chế PS là",
+      "options": [
+        "$\\text{C}_6\\text{H}_5\\text{CH}=\\text{CH}_2$.",
+        "$\\text{CH}_2=\\text{CHCH}=\\text{CH}_2$.",
+        "$\\text{CH}_2=\\text{CH}_2$.",
+        "$\\text{CH}_2=\\text{CHCH}_3$."
+      ],
+      "answer": 0,
+      "explain": "PS được điều chế từ **styrene** ($\\text{C}_6\\text{H}_5\\text{CH}=\\text{CH}_2$)."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 11.6] Polymer thu được khi trùng hợp ethylene là",
+      "options": [
+        "polybuta-1,3-diene.",
+        "poly(vinyl chloride).",
+        "polyethylene.",
+        "polypropylene."
+      ],
+      "answer": 2,
+      "explain": "Trùng hợp ethylene thu được **polyethylene (PE)**."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 11.7] Trùng hợp vinyl chloride tạo thành polymer nào sau đây?",
+      "options": [
+        "Polybuta-1,3-diene.",
+        "Polyethylene.",
+        "Poly(vinyl chloride).",
+        "Polycaproamide."
+      ],
+      "answer": 2,
+      "explain": "Trùng hợp vinyl chloride tạo **poly(vinyl chloride) (PVC)**."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 11.8] Chất dẻo nào sau đây chứa chlorine?",
+      "options": [
+        "PE.",
+        "PVC.",
+        "PS.",
+        "PPF."
+      ],
+      "answer": 1,
+      "explain": "**PVC** (poly(vinyl chloride)) có mắt xích $-\\text{CH}_2-\\text{CHCl}-$ chứa nguyên tố chlorine."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 11.9] Trùng hợp styrene thu được polymer có kí hiệu viết tắt là",
+      "options": [
+        "PE.",
+        "PP.",
+        "PVC.",
+        "PS."
+      ],
+      "answer": 3,
+      "explain": "Polystyrene viết tắt là **PS**."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 11.10] Nhựa poly(phenol formaldehyde) được điều chế bằng cách đun nóng phenol với dung dịch",
+      "options": [
+        "$\\text{CH}_3\\text{COOH}$ trong môi trường acid.",
+        "$\\text{CH}_3\\text{CHO}$ trong môi trường acid.",
+        "$\\text{HCOOH}$ trong môi trường acid.",
+        "$\\text{HCHO}$ trong môi trường acid."
+      ],
+      "answer": 3,
+      "explain": "Nhựa PPF điều chế bằng phản ứng trùng ngưng **phenol** với **formaldehyde ($\\text{HCHO}$)** trong môi trường acid."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 11.11] Polymer nào sau đây được dùng làm chất dẻo?",
+      "options": [
+        "Polybuta-1,3-diene.",
+        "Poly(methyl methacrylate).",
+        "Polyacrylonitrile.",
+        "Cellulose."
+      ],
+      "answer": 1,
+      "explain": "**Poly(methyl methacrylate) (PMMA)** dùng làm chất dẻo (thủy tinh hữu cơ). Polybuta-1,3-diene làm cao su; polyacrylonitrile và cellulose làm tơ."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 11.12] Polymer nào có tính cách điện tốt, bền được dùng làm ống dẫn nước, vải che mưa, vật liệu điện,…?",
+      "options": [
+        "Cao su thiên nhiên.",
+        "Poly(vinyl chloride).",
+        "Polyethylene.",
+        "Thủy tinh hữu cơ."
+      ],
+      "answer": 1,
+      "explain": "Đó là các ứng dụng điển hình của **poly(vinyl chloride) (PVC)**."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 11.13] Polymer nào sau đây **không** dùng để chế tạo chất dẻo?",
+      "options": [
+        "Poly(phenol formaldehyde).",
+        "Poly(methyl methacrylate).",
+        "Polyethylene.",
+        "Polybuta-1,3-diene."
+      ],
+      "answer": 3,
+      "explain": "**Polybuta-1,3-diene** có tính đàn hồi, dùng để chế tạo **cao su** (cao su buna)."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 11.14] Chọn định nghĩa đúng về vật liệu composite:",
+      "options": [
+        "Vật liệu composite là những polymer có tính dẻo.",
+        "Vật liệu composite là những polymer có tính đàn hồi.",
+        "Vật liệu composite là loại vật liệu được tổ hợp từ hai hay nhiều vật liệu khác nhau tạo nên vật liệu mới có các tính chất tương tự so với vật liệu ban đầu.",
+        "Vật liệu composite là loại vật liệu được tổ hợp từ hai hay nhiều vật liệu khác nhau tạo nên vật liệu mới có các tính chất vượt trội so với vật liệu ban đầu."
+      ],
+      "answer": 3,
+      "explain": "Vật liệu composite được tổ hợp từ hai hay nhiều vật liệu khác nhau, tạo ra vật liệu mới có **tính chất vượt trội** so với từng vật liệu thành phần."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 11.15] Vật liệu composite thường bao gồm hai thành phần nào sau đây?",
+      "options": [
+        "Dạng cốt sợi và dạng cốt hạt.",
+        "Vật liệu cứng và vật liệu mềm.",
+        "Vật liệu cốt và vật liệu móng.",
+        "Vật liệu cốt và vật liệu nền."
+      ],
+      "answer": 3,
+      "explain": "Composite gồm 2 thành phần chính: **vật liệu cốt** (tăng độ bền cơ học) và **vật liệu nền** (gắn kết các vật liệu cốt)."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 11.16] Thành phần chủ yếu của vật liệu nền là",
+      "options": [
+        "polymer.",
+        "sợi carbon.",
+        "sợi vải.",
+        "bột nhôm."
+      ],
+      "answer": 0,
+      "explain": "Vật liệu nền trong composite polymer chủ yếu là **polymer** (nhựa nhiệt dẻo hoặc nhựa nhiệt rắn); sợi carbon, sợi vải, bột nhôm là vật liệu cốt."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 11.17] Vật liệu composite **không** có ứng dụng nào sau đây?",
+      "options": [
+        "Làm tấm ốp trang trí nhà, cánh cửa, ván lát sàn.",
+        "Sản xuất thân, vỏ máy bay, tàu thuyền.",
+        "Sản xuất gỗ nhựa, bê tông nhựa.",
+        "Sản xuất túi nylon, bao gói, màng bọc thực phẩm."
+      ],
+      "answer": 3,
+      "explain": "Túi nylon, bao gói, màng bọc thực phẩm được làm từ chất dẻo thông thường (như **PE, PP**), không dùng vật liệu composite."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 12.1] Polyacrylonitrile được điều chế trực tiếp từ monomer nào sau đây?",
+      "options": [
+        "$\\text{CH}_2=\\text{CH}-\\text{Cl}$.",
+        "$\\text{CH}_2=\\text{CH}_2$.",
+        "$\\text{CH}_2=\\text{CH}-\\text{CN}$.",
+        "$\\text{CH}_2=\\text{CH}-\\text{CH}=\\text{CH}_2$."
+      ],
+      "answer": 2,
+      "explain": "Acrylonitrile (vinyl cyanide) có công thức $\\text{CH}_2=\\text{CH}-\\text{CN}$, trùng hợp tạo polyacrylonitrile (tơ nitron/olon)."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 12.2] Loại tơ nào sau đây được điều chế bằng phản ứng trùng hợp?",
+      "options": [
+        "Tơ nitron.",
+        "Tơ visco.",
+        "Tơ cellulose acetate.",
+        "Tơ nylon-6,6."
+      ],
+      "answer": 0,
+      "explain": "**Tơ nitron** (olon) được điều chế bằng phản ứng trùng hợp acrylonitrile."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 12.3] Tơ tằm và nylon-6,6 đều",
+      "options": [
+        "có cùng phân tử khối.",
+        "thuộc loại tơ tổng hợp.",
+        "thuộc loại tơ thiên nhiên.",
+        "chứa các loại nguyên tố giống nhau ở trong phân tử."
+      ],
+      "answer": 3,
+      "explain": "Tơ tằm (protein) và nylon-6,6 (polyamide) đều chứa 4 nguyên tố **C, H, O, N** (và đều có nhóm $-\\text{CO}-\\text{NH}-$)."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 12.4] Sợi visco thuộc loại",
+      "options": [
+        "polymer trùng ngưng.",
+        "polymer bán tổng hợp.",
+        "polymer thiên nhiên.",
+        "polymer tổng hợp."
+      ],
+      "answer": 1,
+      "explain": "Tơ visco và tơ cellulose acetate chế hóa học từ cellulose thiên nhiên nên thuộc loại **polymer bán tổng hợp** (nhân tạo)."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 12.5] Nylon-6,6 là một loại",
+      "options": [
+        "tơ acetate.",
+        "tơ polyamide.",
+        "polyester.",
+        "tơ visco."
+      ],
+      "answer": 1,
+      "explain": "Nylon-6,6 có nhiều nhóm amide ($-\\text{CO}-\\text{NH}-$) trong mạch nên thuộc loại **tơ polyamide**."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 12.6] Tơ nào sau đây thuộc loại tơ thiên nhiên?",
+      "options": [
+        "Tơ nitron.",
+        "Tơ tằm.",
+        "Tơ nylon-6,6.",
+        "Tơ nylon-6."
+      ],
+      "answer": 1,
+      "explain": "**Tơ tằm** (cùng bông, len) là tơ thiên nhiên."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 12.7] Tơ nào sau đây thuộc loại tơ nhân tạo (bán tổng hợp)?",
+      "options": [
+        "Tơ nitron.",
+        "Tơ tằm.",
+        "Tơ capron.",
+        "Tơ cellulose acetate."
+      ],
+      "answer": 3,
+      "explain": "**Tơ cellulose acetate** (và tơ visco) là tơ bán tổng hợp / nhân tạo."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 12.8] Tơ nào sau đây thuộc loại tơ tổng hợp?",
+      "options": [
+        "Tơ tằm.",
+        "Tơ capron.",
+        "Tơ visco.",
+        "Tơ cellulose acetate."
+      ],
+      "answer": 1,
+      "explain": "**Tơ capron** (nylon-6) là tơ tổng hợp."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 12.9] Cho các loại tơ: bông, tơ capron, tơ cellulose acetate, tơ tằm, tơ nitron, nylon-6,6. Số tơ tổng hợp là",
+      "options": [
+        "5.",
+        "2.",
+        "3.",
+        "4."
+      ],
+      "answer": 2,
+      "explain": "Gồm **3 tơ tổng hợp**: tơ capron, tơ nitron, nylon-6,6. (Bông, tơ tằm là thiên nhiên; cellulose acetate là bán tổng hợp)."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 12.10] Phát biểu nào sau đây **sai**?",
+      "options": [
+        "Tơ nitron thuộc loại tơ tổng hợp.",
+        "Tơ nylon-6,6 thuộc loại tơ tổng hợp.",
+        "Tơ visco thuộc loại tơ thiên nhiên.",
+        "Tơ acetate thuộc loại tơ bán tổng hợp."
+      ],
+      "answer": 2,
+      "explain": "**C sai** vì tơ visco là **tơ bán tổng hợp** (nhân tạo), không phải tơ thiên nhiên."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 12.11] Phát biểu nào sau đây là **đúng**?",
+      "options": [
+        "Sợi bông, tơ tằm thuộc loại polymer thiên nhiên.",
+        "Tơ visco, tơ cellulose acetate đều thuộc loại tơ tổng hợp.",
+        "Polyethylene và poly(vinyl chloride) là sản phẩm của phản ứng trùng ngưng.",
+        "Tơ nylon-6,6 được điều chế từ hexamethylenediamine và acetic acid."
+      ],
+      "answer": 0,
+      "explain": "**A đúng.** (B sai: bán tổng hợp; C sai: trùng hợp; D sai: adipic acid, không phải acetic acid)."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 12.12] Trùng hợp hydrocarbon nào sau đây tạo ra polymer dùng để sản xuất cao su buna?",
+      "options": [
+        "But-2-ene.",
+        "Penta-1,3-diene.",
+        "Buta-1,3-diene.",
+        "2-methylbuta-1,3-diene."
+      ],
+      "answer": 2,
+      "explain": "Cao su buna được điều chế bằng cách trùng hợp **buta-1,3-diene** ($\\text{CH}_2=\\text{CH}-\\text{CH}=\\text{CH}_2$)."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 12.13] Cao su isoprene được tổng hợp từ monomer nào sau đây?",
+      "options": [
+        "$\\text{CH}_2=\\text{C}(\\text{CH}_3)\\text{CH}=\\text{CH}_2$.",
+        "$\\text{CH}_3\\text{CH}=\\text{C}=\\text{CH}_2$.",
+        "$(\\text{CH}_3)_2\\text{C}=\\text{C}=\\text{CH}_2$.",
+        "$\\text{CH}_2=\\text{CHCH}=\\text{CH}_2$."
+      ],
+      "answer": 0,
+      "explain": "Isoprene (2-methylbuta-1,3-diene) có công thức $\\text{CH}_2=\\text{C}(\\text{CH}_3)-\\text{CH}=\\text{CH}_2$."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 12.14] Cao su buna-N được tổng hợp bằng cách đồng trùng hợp buta-1,3-diene với chất nào sau đây?",
+      "options": [
+        "Isoprene.",
+        "Sodium.",
+        "Acrylonitrile.",
+        "Styrene."
+      ],
+      "answer": 2,
+      "explain": "Cao su buna-N điều chế từ buta-1,3-diene và **acrylonitrile** ($\\text{CH}_2=\\text{CH}-\\text{CN}$); còn buna-S là với styrene."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 12.15] Qua nghiên cứu thực nghiệm cho thấy cao su thiên nhiên là polymer của monomer nào sau đây?",
+      "options": [
+        "Buta-1,2-diene.",
+        "Buta-1,3-diene.",
+        "2-methylbuta-1,3-diene.",
+        "Buta-1,4-diene."
+      ],
+      "answer": 2,
+      "explain": "Cao su thiên nhiên là polyisoprene (monomer là isoprene hay **2-methylbuta-1,3-diene**)."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 12.16] Chất nào sau đây có khả năng trùng hợp thành cao su?",
+      "options": [
+        "$\\text{CH}_2=\\text{C}(\\text{CH}_3)\\text{CH}=\\text{CH}_2$.",
+        "$\\text{CH}_3-\\text{C}(\\text{CH}_3)=\\text{C}=\\text{CH}_2$.",
+        "$\\text{CH}_3-\\text{CH}_3$.",
+        "$\\text{CH}_3-\\text{CH}=\\text{CH}-\\text{CH}_3$."
+      ],
+      "answer": 0,
+      "explain": "**Isoprene** ($\\text{CH}_2=\\text{C}(\\text{CH}_3)\\text{CH}=\\text{CH}_2$) là alkadiene liên hợp, trùng hợp tạo cao su isoprene."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 12.17] Dãy gồm các chất được dùng để tổng hợp cao su Buna-S là",
+      "options": [
+        "$\\text{CH}_2=\\text{C}(\\text{CH}_3)-\\text{CH}=\\text{CH}_2$, $\\text{C}_6\\text{H}_5\\text{CH}=\\text{CH}_2$.",
+        "$\\text{CH}_2=\\text{CH}-\\text{CH}=\\text{CH}_2$, $\\text{C}_6\\text{H}_5\\text{CH}=\\text{CH}_2$.",
+        "$\\text{CH}_2=\\text{CH}-\\text{CH}=\\text{CH}_2$, sulfur (S).",
+        "$\\text{CH}_2=\\text{CH}-\\text{CH}=\\text{CH}_2$, $\\text{CH}_3-\\text{CH}=\\text{CH}_2$."
+      ],
+      "answer": 1,
+      "explain": "Cao su Buna-S được tổng hợp bằng cách đồng trùng hợp **buta-1,3-diene** và **styrene** ($\\text{C}_6\\text{H}_5\\text{CH}=\\text{CH}_2$)."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 12.18] Nhà tiên phong Charles Goodyear khám phá ra phương pháp kết hợp giữa nguyên tố sulfur (S) với cao su để tạo ra một loại cao su có cấu trúc dạng mạch không gian, làm tăng cao tính bền cơ học, khả năng chịu ma sát, va chạm. Loại cao su này có tên là",
+      "options": [
+        "cao su buna-S.",
+        "cao su buna-N.",
+        "cao su buna.",
+        "cao su lưu hóa."
+      ],
+      "answer": 3,
+      "explain": "Quá trình xử lí cao su với sulfur tạo cầu nối disulfide ($-\\text{S}-\\text{S}-$) hình thành mạng không gian gọi là **cao su lưu hóa**."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 12.19] Keo dán là vật liệu polymer có",
+      "options": [
+        "khả năng kết dính hai mảnh vật liệu rắn với nhau.",
+        "khả năng tạo liên kết hydrogen giữa các vật liệu được kết dính.",
+        "thành phần gồm vật liệu cốt và vật liệu nền là chất kết dính.",
+        "khả năng kết dính khi thêm chất đóng rắn."
+      ],
+      "answer": 0,
+      "explain": "Keo dán là vật liệu polymer có khả năng **kết dính hai mảnh vật liệu rắn giống nhau hoặc khác nhau** mà không làm biến đổi bản chất các vật liệu được kết dính."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 12.20] Tơ polyamide là những polymer tổng hợp có nhiều nhóm",
+      "options": [
+        "amide $-\\text{CO}-\\text{NH}-$ trong phân tử.",
+        "$-\\text{CO}-$ trong phân tử.",
+        "$-\\text{NH}-$ trong phân tử.",
+        "$-\\text{CH(CN)}-$ trong phân tử."
+      ],
+      "answer": 0,
+      "explain": "Tơ polyamide (nylon-6, nylon-6,6...) chứa nhiều nhóm **amide $-\\text{CO}-\\text{NH}-$** trong mạch."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 15.1] Một đoạn polyethylene (PE) có phân tử khối bằng $5600$. Biết mắt xích của PE là $-\\text{CH}_2-\\text{CH}_2-$. Hệ số polymer hóa của đoạn PE trên là",
+      "options": [
+        "100",
+        "150",
+        "200",
+        "250"
+      ],
+      "answer": 2,
+      "explain": "$M_{\\text{mắt xích}} = 28 \\Rightarrow n = \\frac{5600}{28} = 200$."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 15.2] Một đoạn poly(vinyl chloride) (PVC) có phân tử khối bằng $12500$. Biết mắt xích của PVC là $-\\text{CH}_2-\\text{CHCl}-$. Hệ số polymer hóa của PVC là",
+      "options": [
+        "100",
+        "150",
+        "200",
+        "250"
+      ],
+      "answer": 2,
+      "explain": "$M_{\\text{mắt xích}} = 24 + 3 + 35{,}5 = 62{,}5 \\Rightarrow n = \\frac{12500}{62{,}5} = 200$."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 15.3] Một đoạn polypropylene (PP) có phân tử khối bằng $12600$. Mắt xích của PP có công thức $\\text{C}_3\\text{H}_6$. Hệ số polymer hóa của PP là",
+      "options": [
+        "200",
+        "250",
+        "300",
+        "350"
+      ],
+      "answer": 2,
+      "explain": "$M_{\\text{C}_3\\text{H}_6} = 42 \\Rightarrow n = \\frac{12600}{42} = 300$."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 15.4] Một đoạn polystyrene (PS) có phân tử khối bằng $31200$. Mắt xích của PS có công thức $\\text{C}_8\\text{H}_8$. Hệ số polymer hóa của đoạn PS là",
+      "options": [
+        "200",
+        "250",
+        "300",
+        "400"
+      ],
+      "answer": 2,
+      "explain": "$M_{\\text{C}_8\\text{H}_8} = 104 \\Rightarrow n = \\frac{31200}{104} = 300$."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 15.5] Một đoạn poly(methyl methacrylate) (PMMA) có phân tử khối bằng $25000$. Mắt xích PMMA có công thức $\\text{C}_5\\text{H}_8\\text{O}_2$. Hệ số polymer hóa của đoạn PMMA là",
+      "options": [
+        "200",
+        "225",
+        "250",
+        "275"
+      ],
+      "answer": 2,
+      "explain": "$M_{\\text{C}_5\\text{H}_8\\text{O}_2} = 100 \\Rightarrow n = \\frac{25000}{100} = 250$."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 15.6] Một đoạn polyacrylonitrile (PAN) có phân tử khối bằng $15900$. Mắt xích của PAN có công thức $\\text{C}_3\\text{H}_3\\text{N}$. Hệ số polymer hóa của PAN là",
+      "options": [
+        "250",
+        "300",
+        "350",
+        "400"
+      ],
+      "answer": 1,
+      "explain": "$M_{\\text{C}_3\\text{H}_3\\text{N}} = 53 \\Rightarrow n = \\frac{15900}{53} = 300$."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 15.7] Một đoạn polybuta-1,3-diene có phân tử khối bằng $16200$. Mắt xích của polymer có công thức $\\text{C}_4\\text{H}_6$. Hệ số polymer hóa là",
+      "options": [
+        "250",
+        "280",
+        "300",
+        "320"
+      ],
+      "answer": 2,
+      "explain": "$M_{\\text{C}_4\\text{H}_6} = 54 \\Rightarrow n = \\frac{16200}{54} = 300$."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 15.8] Một đoạn polyisoprene có phân tử khối bằng $20400$. Mắt xích của polyisoprene có công thức $\\text{C}_5\\text{H}_8$. Hệ số polymer hóa của đoạn polymer là",
+      "options": [
+        "250",
+        "300",
+        "350",
+        "400"
+      ],
+      "answer": 1,
+      "explain": "$M_{\\text{C}_5\\text{H}_8} = 68 \\Rightarrow n = \\frac{20400}{68} = 300$."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 15.9] Một đoạn nylon-6,6 có phân tử khối bằng $45200$. Mắt xích của nylon-6,6 có công thức $\\text{C}_{12}\\text{H}_{22}\\text{N}_2\\text{O}_2$. Hệ số polymer hóa của đoạn nylon-6,6 là",
+      "options": [
+        "100",
+        "150",
+        "200",
+        "250"
+      ],
+      "answer": 2,
+      "explain": "$M_{\\text{C}_{12}\\text{H}_{22}\\text{N}_2\\text{O}_2} = 144 + 22 + 28 + 32 = 226 \\Rightarrow n = \\frac{45200}{226} = 200$."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 15.10] Một đoạn poly(ethylene terephthalate) (PET) có phân tử khối bằng $38400$. Mắt xích của PET có công thức $\\text{C}_{10}\\text{H}_8\\text{O}_4$. Hệ số polymer hóa của đoạn PET là",
+      "options": [
+        "150",
+        "180",
+        "200",
+        "240"
+      ],
+      "answer": 2,
+      "explain": "$M_{\\text{C}_{10}\\text{H}_8\\text{O}_4} = 120 + 8 + 64 = 192 \\Rightarrow n = \\frac{38400}{192} = 200$."
+    },
+    {
+      "type": "tf",
+      "question": "[P2 - Câu 3.1] Tính chất vật lí của polymer thường phụ thuộc vào cấu tạo. Hầu hết polymer là những chất rắn, không bay hơi, không nóng chảy hoặc nóng chảy ở một khoảng nhiệt độ khá rộng.",
+      "statements": [
+        {
+          "text": "Các polymer khi nóng chảy tạo thành chất lỏng nhớt, khi để nguội sẽ rắn lại được gọi là chất nhiệt dẻo (PE, PVC, PP,…).",
+          "answer": true
+        },
+        {
+          "text": "Một số polymer khi đun nóng không nóng chảy mà bị phân hủy được gọi là chất nhiệt rắn (PPF,…).",
+          "answer": true
+        },
+        {
+          "text": "Polymer thường tan được trong nước, alcohol,… và các dung môi thích hợp.",
+          "answer": false
+        },
+        {
+          "text": "Cao su thiên nhiên tan được trong các dung môi hữu cơ như xăng, toluene, xylene,... thu được dung dịch dạng keo (nhựa vá săm).",
+          "answer": true
+        }
+      ],
+      "explain": "**a, b, d) Đúng.** **c) Sai:** Đa số polymer **không tan trong nước** và các dung môi thông thường."
+    },
+    {
+      "type": "tf",
+      "question": "[P2 - Câu 3.2] Polymer có thể tham gia các phản ứng giữ nguyên mạch, phân cắt mạch hoặc tăng mạch.",
+      "statements": [
+        {
+          "text": "Poly(vinyl acetate) bị thủy phân trong môi trường kiềm thu được poly(vinyl alcohol) thuộc loại phản ứng cắt mạch polymer.",
+          "answer": false
+        },
+        {
+          "text": "Các polymer có nhóm chức trong mạch dễ bị thủy phân, chẳng hạn tinh bột, cellulose, capron, nylon-6,6,... Phản ứng này thuộc loại phản ứng cắt mạch polymer.",
+          "answer": true
+        },
+        {
+          "text": "Polystyrene bị nhiệt phân thu được styrene thuộc loại phản ứng cắt mạch polymer.",
+          "answer": true
+        },
+        {
+          "text": "Quá trình lưu hóa cao su xảy ra khi đun nóng cao su với sulfur thu được polymer có cấu trúc mạng không gian thuộc loại phản ứng tăng mạch polymer.",
+          "answer": true
+        }
+      ],
+      "explain": "**a) Sai:** Thủy phân nhánh ester của poly(vinyl acetate) thành nhóm $-\\text{OH}$ không làm đứt mạch chính carbon $\\Rightarrow$ **phản ứng giữ nguyên mạch**. **b, c, d) Đúng.**"
+    },
+    {
+      "type": "tf",
+      "question": "[P2 - Câu 3.3] Polymer thường được tổng hợp theo hai phương pháp phổ biến là phương pháp trùng hợp và phương pháp trùng ngưng. Trùng hợp là quá trình kết hợp nhiều phân tử nhỏ giống nhau hay tương tự nhau (monomer) tạo thành phân tử có phân tử khối lớn (polymer).",
+      "statements": [
+        {
+          "text": "Điều kiện về cấu tạo để monomer có thể tham gia trùng hợp là trong phân tử phải có các liên kết bội như $\\text{CH}_2=\\text{CH}_2, \\text{CH}_2=\\text{CHCl},\\dots$ hoặc vòng như caprolactam.",
+          "answer": true
+        },
+        {
+          "text": "Poly(methyl methacrylate) được điều chế bằng phản ứng trùng hợp methyl methacrylate.",
+          "answer": true
+        },
+        {
+          "text": "PS, PE, PVC, tơ nitron, tơ nylon-6,6, cao su buna là các polymer được điều chế bằng phản ứng trùng hợp.",
+          "answer": false
+        },
+        {
+          "text": "Trùng hợp caprolactam thu được tơ nylon-6.",
+          "answer": true
+        }
+      ],
+      "explain": "**a, b, d) Đúng.** **c) Sai:** Tơ **nylon-6,6** được điều chế bằng phản ứng **trùng ngưng**, không phải trùng hợp."
+    },
+    {
+      "type": "short",
+      "question": "[P3 - Câu 1.1] Cho các chất: $\\text{CH}_2=\\text{CH}_2$, $\\text{CH}_2=\\text{CH}-\\text{CH}_3$, $\\text{CH}_2=\\text{CHCl}$, $\\text{C}_6\\text{H}_5\\text{CH}=\\text{CH}_2$, $\\text{HO}-\\text{CH}_2-\\text{CH}_2-\\text{OH}$ và $\\text{NH}_2-\\text{CH}_2-\\text{COOH}$. Có bao nhiêu chất có thể dùng làm monomer để điều chế polymer bằng phản ứng trùng hợp?",
+      "answer": [
+        "4"
+      ],
+      "explain": "Gồm **4 chất** chứa liên kết đôi $\\text{C}=\\text{C}$: $\\text{CH}_2=\\text{CH}_2$, $\\text{CH}_2=\\text{CH}-\\text{CH}_3$, $\\text{CH}_2=\\text{CHCl}$, $\\text{C}_6\\text{H}_5\\text{CH}=\\text{CH}_2$."
+    },
+    {
+      "type": "short",
+      "question": "[P3 - Câu 1.2] Cho các polymer: polyethylene (PE), poly(vinyl chloride) (PVC), polystyrene (PS), poly(methyl methacrylate) (PMMA), nylon-6,6, poly(ethylene terephthalate) (PET) và nhựa phenol–formaldehyde. Có bao nhiêu polymer trong danh sách được điều chế chủ yếu bằng phản ứng trùng ngưng?",
+      "answer": [
+        "3"
+      ],
+      "explain": "Gồm **3 polymer** trùng ngưng: **nylon-6,6**, **PET**, và **nhựa phenol–formaldehyde (PPF)**."
+    },
+    {
+      "type": "short",
+      "question": "[P3 - Câu 1.3] Xét các hệ monomer sau: (1) ethylene; (2) vinyl acetate; (3) styrene; (4) adipic acid và hexamethylenediamine; (5) terephthalic acid và ethylene glycol; (6) $\\text{H}_2\\text{N}-(\\text{CH}_2)_5-\\text{COOH}$. Có bao nhiêu hệ tạo polymer bằng phản ứng trùng ngưng?",
+      "answer": [
+        "3"
+      ],
+      "explain": "Gồm **3 hệ**: (4) tạo nylon-6,6, (5) tạo PET, và (6) tạo nylon-6 (tách $\\text{H}_2\\text{O}$)."
+    },
+    {
+      "type": "short",
+      "question": "[P3 - Câu 1.4] Từ các monomer/hệ monomer: $\\text{CH}_2=\\text{CH}_2$; $\\text{CF}_2=\\text{CF}_2$; $\\text{CH}_2=\\text{C}(\\text{CH}_3)\\text{COOCH}_3$; $\\text{HO}-\\text{CH}_2-\\text{CH}_2-\\text{OH} + \\text{HOOC}-\\text{C}_6\\text{H}_4-\\text{COOH}$; $\\text{H}_2\\text{N}-(\\text{CH}_2)_5-\\text{COOH}$. Có bao nhiêu polymer được tạo thành bằng phản ứng trùng hợp?",
+      "answer": [
+        "3"
+      ],
+      "explain": "Gồm **3 polymer** trùng hợp: từ $\\text{CH}_2=\\text{CH}_2$ (PE), $\\text{CF}_2=\\text{CF}_2$ (teflon/PTFE), và $\\text{CH}_2=\\text{C}(\\text{CH}_3)\\text{COOCH}_3$ (PMMA)."
+    },
+    {
+      "type": "short",
+      "question": "[P3 - Câu 1.5] Cho các chất: $\\text{CH}_2=\\text{CH}_2$, $\\text{CH}_2=\\text{CH}-\\text{CH}_3$, $\\text{CH}_2=\\text{CCl}_2$, $\\text{C}_6\\text{H}_5\\text{CH}=\\text{CH}_2$, $\\text{HOCH}_2\\text{CH}_2\\text{OH}$, $\\text{NH}_2\\text{CH}_2\\text{COOH}$, $\\text{CH}_3\\text{COOH}$. Có bao nhiêu chất có khả năng tự trùng hợp theo cơ chế cộng để tạo polymer?",
+      "answer": [
+        "4"
+      ],
+      "explain": "Gồm **4 chất** có liên kết đôi $\\text{C}=\\text{C}$: $\\text{CH}_2=\\text{CH}_2$, $\\text{CH}_2=\\text{CH}-\\text{CH}_3$, $\\text{CH}_2=\\text{CCl}_2$, $\\text{C}_6\\text{H}_5\\text{CH}=\\text{CH}_2$."
+    },
+    {
+      "type": "short",
+      "question": "[P3 - Câu 1.6] Cho các polymer: PE, PVC, PS, PTFE, PMMA, PET, nylon-6,6 và nhựa phenol–formaldehyde. Có bao nhiêu polymer được điều chế chủ yếu bằng phản ứng trùng hợp?",
+      "answer": [
+        "5"
+      ],
+      "explain": "Gồm **5 polymer** trùng hợp: **PE, PVC, PS, PTFE, PMMA**."
+    },
+    {
+      "type": "short",
+      "question": "[P3 - Câu 1.7] Cho các polymer: polyethylene (PE), polypropylene (PP), poly(vinyl chloride) (PVC), polystyrene (PS), poly(methyl methacrylate) (PMMA), nylon-6,6, polyethylene terephthalate (PET), nhựa phenol–formaldehyde. Có bao nhiêu polymer được điều chế chủ yếu bằng phản ứng trùng hợp?",
+      "answer": [
+        "5"
+      ],
+      "explain": "Gồm **5 polymer** trùng hợp: **PE, PP, PVC, PS, PMMA**."
+    },
+    {
+      "type": "short",
+      "question": "[P3 - Câu 1.8] Cho các chất: $\\text{CH}_2=\\text{CH}_2$, $\\text{CH}_2=\\text{CHCl}$, $\\text{CH}_2=\\text{C}(\\text{CH}_3)\\text{COOCH}_3$, $\\text{C}_6\\text{H}_5\\text{CH}=\\text{CH}_2$, $\\text{H}_2\\text{N}(\\text{CH}_2)_6\\text{NH}_2$, $\\text{HOOC}(\\text{CH}_2)_4\\text{COOH}$, $\\text{HOCH}_2\\text{CH}_2\\text{OH}$. Có bao nhiêu chất có thể trực tiếp làm monomer của phản ứng trùng hợp theo cơ chế cộng vào liên kết $\\pi$?",
+      "answer": [
+        "4"
+      ],
+      "explain": "Gồm **4 chất**: $\\text{CH}_2=\\text{CH}_2$, $\\text{CH}_2=\\text{CHCl}$, $\\text{CH}_2=\\text{C}(\\text{CH}_3)\\text{COOCH}_3$, $\\text{C}_6\\text{H}_5\\text{CH}=\\text{CH}_2$."
+    },
+    {
+      "type": "short",
+      "question": "[P3 - Câu 1.9] Xét các quá trình tạo polymer sau: (1) ethylene $\\rightarrow$ PE; (2) vinyl chloride $\\rightarrow$ PVC; (3) ethylene glycol + terephthalic acid $\\rightarrow$ PET; (4) hexamethylenediamine + adipic acid $\\rightarrow$ nylon-6,6; (5) acrylonitrile $\\rightarrow$ polyacrylonitrile. Có bao nhiêu quá trình là phản ứng trùng hợp?",
+      "answer": [
+        "3"
+      ],
+      "explain": "Gồm **3 quá trình** trùng hợp: **(1), (2), (5)**. Các quá trình (3) và (4) là trùng ngưng."
+    },
+    {
+      "type": "short",
+      "question": "[P3 - Câu 1.10] Cho các polymer: PE, PP, PVC, PS, PMMA, polyacrylonitrile, PET, nylon-6,6, nhựa phenol–formaldehyde và polybutadiene. Có bao nhiêu polymer trong dãy được tổng hợp bằng phản ứng trùng hợp?",
+      "answer": [
+        "7"
+      ],
+      "explain": "Gồm **7 polymer** trùng hợp: **PE, PP, PVC, PS, PMMA, polyacrylonitrile, polybutadiene** (loại 3 chất trùng ngưng: PET, nylon-6,6, PPF)."
+    },
+    {
+      "type": "short",
+      "question": "[P3 - Câu 3.1] Một cơ sở sản xuất túi HDPE cần làm $80.000$ túi hình chữ nhật kích thước $25\\text{ cm} \\times 35\\text{ cm}$. Mỗi túi gồm hai mặt, bề dày mỗi lớp nhựa là $0{,}018\\text{ cm}$. Khối lượng riêng của HDPE là $0{,}95\\text{ g/cm}^3$. Hiệu suất trùng hợp ethylene thành HDPE là $65\\%$ và hiệu suất gia công nhựa thành túi là $94\\%$. Khối lượng ethylene cần dùng là bao nhiêu tấn? (Làm tròn đến hàng phần trăm)",
+      "answer": [
+        "3.92",
+        "3.92tấn",
+        "3.92tan"
+      ],
+      "explain": "Thể tích nhựa 1 túi: $V_1 = 25 \\times 35 \\times 2 \\times 0{,}018 = 31{,}5\\text{ cm}^3$. Tổng khối lượng HDPE: $m_{\\text{HDPE}} = 80000 \\times 31{,}5 \\times 0{,}95 = 2{,}394\\times 10^6\\text{ g} = 2{,}394\\text{ tấn}$. Khối lượng ethylene cần dùng: $m = \\frac{2{,}394}{0{,}65 \\times 0{,}94} \\approx 3{,}92\\text{ tấn}$."
+    },
+    {
+      "type": "short",
+      "question": "[P3 - Câu 3.2] Một nhà kính cần phủ $1.500\\text{ m}^2$ màng polyethylene (PE) dày $0{,}12\\text{ mm}$. Khối lượng riêng của PE là $0{,}92\\text{ g/cm}^3$. Hiệu suất tạo màng là $97\\%$ và hiệu suất trùng hợp ethylene là $88\\%$. Tính khối lượng ethylene cần dùng (kg, làm tròn đến hàng đơn vị).",
+      "answer": [
+        "194",
+        "194kg"
+      ],
+      "explain": "Đổi $S = 1500 \\times 10^4\\text{ cm}^2$, $h = 0{,}012\\text{ cm} \\Rightarrow V = 1{,}8\\times 10^5\\text{ cm}^3$. $m_{\\text{PE}} = 1{,}8\\times 10^5 \\times 0{,}92 = 165600\\text{ g} = 165{,}6\\text{ kg}$. Khối lượng ethylene: $m = \\frac{165{,}6}{0{,}97 \\times 0{,}88} \\approx 194\\text{ kg}$."
+    },
+    {
+      "type": "short",
+      "question": "[P3 - Câu 3.3] Một nhà máy sản xuất $12.000$ ống PVC, mỗi ống dài $1{,}50\\text{ m}$, đường kính ngoài $2{,}40\\text{ cm}$ và bề dày thành ống $0{,}15\\text{ cm}$. Khối lượng riêng của PVC là $1{,}40\\text{ g/cm}^3$. Hiệu suất gia công ống là $93\\%$ và hiệu suất trùng hợp vinyl chloride là $84\\%$. Tính khối lượng vinyl chloride cần dùng (lấy $\\pi = 3{,}1416$, làm tròn đến hàng phần trăm tấn).",
+      "answer": [
+        "3.42",
+        "3.42tấn",
+        "3.42tan"
+      ],
+      "explain": "Bán kính ngoài $R = 1{,}20\\text{ cm}$, bán kính trong $r = 1{,}20 - 0{,}15 = 1{,}05\\text{ cm}$, dài $L = 150\\text{ cm}$. $V_1 = 3{,}1416 \\times (1{,}20^2 - 1{,}05^2) \\times 150 \\approx 159{,}0435\\text{ cm}^3$. $m_{\\text{PVC}} = 12000 \\times 159{,}0435 \\times 1{,}40 \\approx 2{,}6719\\text{ tấn}$. $m_{\\text{VC}} = \\frac{2{,}6719}{0{,}93 \\times 0{,}84} \\approx 3{,}42\\text{ tấn}$."
+    },
+    {
+      "type": "short",
+      "question": "[P3 - Câu 3.4] Một dây chuyền sản xuất $60.000$ chai PET, mỗi chai có khối lượng $28\\text{ g}$. Hiệu suất tạo chai từ PET là $93\\%$ và hiệu suất phản ứng trùng ngưng tạo PET là $90\\%$. PET được điều chế từ terephthalic acid ($M = 166\\text{ g/mol}$) và ethylene glycol; mắt xích PET có $M = 192\\text{ g/mol}$. Tính khối lượng terephthalic acid tối thiểu cần dùng (kg, làm tròn đến hàng đơn vị).",
+      "answer": [
+        "1735",
+        "1.735",
+        "1735kg",
+        "1.735kg"
+      ],
+      "explain": "Khối lượng PET trong chai: $m_{\\text{chai}} = 60000 \\times 28 = 1680\\text{ kg}$. Khối lượng nhựa PET cần cấp: $m_{\\text{PET}} = \\frac{1680}{0{,}93}\\text{ kg}$. Khối lượng terephthalic acid: $m_{\\text{acid}} = \\frac{1680}{0{,}93} \\times \\frac{166}{192} \\times \\frac{1}{0{,}90} \\approx 1735\\text{ kg}$."
+    },
+    {
+      "type": "short",
+      "question": "[P3 - Câu 3.5] Từ khí thiên nhiên, polybuta-1,3-diene được sản xuất theo sơ đồ: $\\text{CH}_4 \\rightarrow \\text{C}_2\\text{H}_2 \\rightarrow \\text{C}_4\\text{H}_4 \\rightarrow \\text{C}_4\\text{H}_6 \\rightarrow$ polybuta-1,3-diene (tỉ lệ mol $4\\text{ mol CH}_4$ tạo $1\\text{ mol C}_4\\text{H}_6$). Để sản xuất $4{,}20\\text{ tấn}$ polybuta-1,3-diene, hiệu suất toàn quá trình là $58\\%$, khí thiên nhiên chứa $94\\%\\text{ CH}_4$ theo thể tích. Ở $25^\\circ\\text{C}, 1\\text{ bar}$, $1\\text{ mol}$ khí chiếm $24{,}79\\text{ L}$. Tính thể tích khí thiên nhiên cần dùng ($\\text{m}^3$, làm tròn đến hàng đơn vị).",
+      "answer": [
+        "14146",
+        "14.146",
+        "14146m3",
+        "14.146m3",
+        "14146m³",
+        "14.146m³"
+      ],
+      "explain": "Số mol mắt xích $\\text{C}_4\\text{H}_6$ ($M = 54$): $n = \\frac{4{,}20\\times 10^6}{54}\\text{ mol}$. Số mol $\\text{CH}_4$ cần dùng: $n_{\\text{CH}_4} = \\frac{4 \\times n}{0{,}58}$. Thể tích khí thiên nhiên: $V = \\frac{n_{\\text{CH}_4} \\times 24{,}79}{0{,}94 \\times 1000} \\approx 14146\\text{ m}^3$."
+    },
+    {
+      "type": "short",
+      "question": "[P3 - Câu 3.6] Một cơ sở sản xuất tấm PMMA trong suốt có tổng diện tích $420\\text{ m}^2$, bề dày $5{,}0\\text{ mm}$. Khối lượng riêng của PMMA là $1{,}18\\text{ g/cm}^3$. Hiệu suất gia công tấm là $95\\%$ và hiệu suất trùng hợp methyl methacrylate thành PMMA là $91\\%$. Tính khối lượng methyl methacrylate cần dùng (kg, làm tròn đến hàng đơn vị).",
+      "answer": [
+        "2866",
+        "2.866",
+        "2866kg",
+        "2.866kg"
+      ],
+      "explain": "Đổi $S = 420\\times 10^4\\text{ cm}^2$, $h = 0{,}5\\text{ cm} \\Rightarrow V = 2{,}1\\times 10^6\\text{ cm}^3$. $m_{\\text{PMMA}} = 2{,}1\\times 10^6 \\times 1{,}18 = 2478\\text{ kg}$. Khối lượng monomer cần dùng: $m = \\frac{2478}{0{,}95 \\times 0{,}91} \\approx 2866\\text{ kg}$."
+    }
+  ]
+}

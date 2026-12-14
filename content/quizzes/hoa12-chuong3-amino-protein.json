@@ -1,0 +1,743 @@
+{
+  "title": "Hóa 12 — Ôn tập HK1 (Phần 1: Amino acid, Peptide, Protein & Enzyme)",
+  "description": "55 câu hỏi (48 Trắc nghiệm + 7 Đúng/Sai) bám sát đề cương ôn thi cuối HK1, kèm lời giải chi tiết.",
+  "questions": [
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 1.1] Amino acid chứa nhóm chức nào sau đây?",
+      "options": [
+        "Chỉ có nhóm amine.",
+        "Chỉ có nhóm carboxyl.",
+        "Cả nhóm amine và nhóm carboxyl.",
+        "Cả nhóm amine và nhóm hydroxyl."
+      ],
+      "answer": 2,
+      "explain": "Amino acid là hợp chất hữu cơ tạp chức, phân tử chứa đồng thời **nhóm amino ($-\\text{NH}_2$)** và **nhóm carboxyl ($-\\text{COOH}$)**."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 1.2] Chất nào sau đây là amino acid?",
+      "options": [
+        "$\\text{HOCH}_2\\text{COOH}$.",
+        "$\\text{CH}_3\\text{COOH}$.",
+        "$\\text{CH}_3\\text{NH}_2$.",
+        "$\\text{H}_2\\text{NCH}_2\\text{COOH}$."
+      ],
+      "answer": 3,
+      "explain": "$\\text{H}_2\\text{NCH}_2\\text{COOH}$ (glycine) chứa đồng thời nhóm $-\\text{NH}_2$ và $-\\text{COOH}$."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 1.3] Chất nào dưới đây **không** phải là amino acid?",
+      "options": [
+        "Lysine.",
+        "Glycine.",
+        "Aniline.",
+        "Glutamic acid."
+      ],
+      "answer": 2,
+      "explain": "**Aniline** ($\\text{C}_6\\text{H}_5\\text{NH}_2$) là arylamine, không có nhóm $-\\text{COOH}$ nên không phải amino acid."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 1.4] Số nhóm amino và số nhóm carboxyl có trong một phân tử glutamic acid tương ứng là",
+      "options": [
+        "1 và 2.",
+        "1 và 1.",
+        "2 và 1.",
+        "2 và 2."
+      ],
+      "answer": 0,
+      "explain": "Glutamic acid có công thức $\\text{HOOC}-[\\text{CH}_2]_2-\\text{CH}(\\text{NH}_2)-\\text{COOH}$: gồm **1 nhóm $-\\text{NH}_2$** và **2 nhóm $-\\text{COOH}$**."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 1.5] Số nhóm carboxyl ($-\\text{COOH}$) trong phân tử alanine là",
+      "options": [
+        "3.",
+        "4.",
+        "2.",
+        "1."
+      ],
+      "answer": 3,
+      "explain": "Alanine là $\\text{CH}_3\\text{CH}(\\text{NH}_2)\\text{COOH}$, chỉ có **1 nhóm $-\\text{COOH}$**."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 1.6] Hợp chất $\\text{H}_2\\text{NCH}_2\\text{COOH}$ có tên là",
+      "options": [
+        "valine.",
+        "lysine.",
+        "alanine.",
+        "glycine."
+      ],
+      "answer": 3,
+      "explain": "$\\text{H}_2\\text{NCH}_2\\text{COOH}$ có tên thông thường là **glycine** (Gly, $M = 75$)."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 1.7] Số nhóm amino ($-\\text{NH}_2$) trong phân tử alanine là",
+      "options": [
+        "4.",
+        "2.",
+        "3.",
+        "1."
+      ],
+      "answer": 3,
+      "explain": "Alanine ($\\text{CH}_3\\text{CH}(\\text{NH}_2)\\text{COOH}$) có **1 nhóm $-\\text{NH}_2$**."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 1.8] Amino acid có phân tử khối nhỏ nhất là",
+      "options": [
+        "Glycine.",
+        "Alanine.",
+        "Valine.",
+        "Lysine."
+      ],
+      "answer": 0,
+      "explain": "**Glycine** ($\\text{H}_2\\text{NCH}_2\\text{COOH}$, $M = 75$) là amino acid đơn giản và có phân tử khối nhỏ nhất (Ala: 89, Val: 117, Lys: 146)."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 1.9] Trong các tên gọi dưới đây, tên nào **không** phù hợp với hợp chất $\\text{CH}_3\\text{CH}(\\text{NH}_2)\\text{COOH}$?",
+      "options": [
+        "2-aminopropanoic acid.",
+        "$\\alpha$-aminopropionic acid.",
+        "Aniline.",
+        "Alanine."
+      ],
+      "answer": 2,
+      "explain": "**Aniline** là $\\text{C}_6\\text{H}_5\\text{NH}_2$, không phải $\\text{CH}_3\\text{CH}(\\text{NH}_2)\\text{COOH}$ (alanine)."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 1.10] Trong các tên gọi dưới đây, tên nào **không** phù hợp với chất $\\text{H}_2\\text{N}[\\text{CH}_2]_4\\text{CH}(\\text{NH}_2)\\text{COOH}$?",
+      "options": [
+        "1,5-diaminohexanoic acid.",
+        "2,6-diaminohexanoic acid.",
+        "$\\alpha,\\varepsilon$-diaminocaproic acid.",
+        "Lysine."
+      ],
+      "answer": 0,
+      "explain": "Đánh số mạch chính bắt đầu từ C của nhóm $-\\text{COOH}$ là vị trí số 1 $\\Rightarrow$ hai nhóm $-\\text{NH}_2$ nằm ở vị trí **2 và 6** (2,6-diaminohexanoic acid), không phải 1,5."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 1.11] Cho các chất hữu cơ: $\\text{CH}_3\\text{CH}(\\text{CH}_3)\\text{NH}_2$ (X) và $\\text{CH}_3\\text{CH}(\\text{NH}_2)\\text{COOH}$ (Y). Tên thay thế của X và Y lần lượt là",
+      "options": [
+        "propan-1-amine và 2-aminopropanoic acid.",
+        "propan-1-amine và aminoethanoic acid.",
+        "propan-2-amine và aminoethanoic acid.",
+        "propan-2-amine và 2-aminopropanoic acid."
+      ],
+      "answer": 3,
+      "explain": "X có nhóm $-\\text{NH}_2$ gắn ở C số 2 mạch 3C $\\Rightarrow$ **propan-2-amine**; Y có mạch 3C, $-\\text{NH}_2$ ở C số 2 $\\Rightarrow$ **2-aminopropanoic acid**."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 1.12] Ở điều kiện thường, chất nào sau đây là chất rắn?",
+      "options": [
+        "Dimethylamine.",
+        "Ethylamine.",
+        "Glycine.",
+        "Methylamine."
+      ],
+      "answer": 2,
+      "explain": "**Glycine** (amino acid) tồn tại dạng ion lưỡng cực nên là **chất rắn kết tinh** ở điều kiện thường; các amine mạch ngắn (methylamine, dimethylamine, ethylamine) là chất khí."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 1.13] Nguyên nhân chủ yếu dẫn đến tính tan của amino acid trong nước là do",
+      "options": [
+        "phân tử phân cực mạnh nên dễ tan trong nước.",
+        "cấu tạo lưỡng cực của phân tử, có tính kị nước nên ít tan trong nước.",
+        "năng lượng liên kết của phân tử lớn, khó phá vỡ nên ít tan trong nước.",
+        "hình thành liên kết hydrogen với nước nên dễ tan trong nước."
+      ],
+      "answer": 0,
+      "explain": "Do tồn tại ở dạng ion lưỡng cực ($\\text{H}_3\\text{N}^+-\\text{R}-\\text{COO}^-$), phân tử amino acid **phân cực mạnh** nên tương tác tốt với nước và dễ tan trong nước."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 1.14] Ở điều kiện thường, trạng thái tồn tại của amino acid là",
+      "options": [
+        "thể lỏng.",
+        "thể khí.",
+        "thể rắn.",
+        "thể rắn và lỏng."
+      ],
+      "answer": 2,
+      "explain": "Ở điều kiện thường, các amino acid là **chất rắn** kết tinh, nhiệt độ nóng chảy cao."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 2.1] Amino acid **không** có loại phản ứng nào sau đây?",
+      "options": [
+        "Phản ứng với acid và base.",
+        "Phản ứng ester hoá.",
+        "Phản ứng trùng ngưng.",
+        "Phản ứng thuỷ phân."
+      ],
+      "answer": 3,
+      "explain": "Amino acid là đơn vị cơ bản cấu tạo nên peptide/protein nên **không tham gia phản ứng thủy phân**."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 2.2] Tính lưỡng tính của amino acid thể hiện qua phản ứng với",
+      "options": [
+        "acid mạnh, base mạnh.",
+        "acid, kim loại kiềm.",
+        "alcohol trong môi trường acid mạnh.",
+        "$\\text{Cu(OH)}_2$, loại phản ứng màu biuret."
+      ],
+      "answer": 0,
+      "explain": "Tính lưỡng tính thể hiện khi vừa tác dụng với **acid mạnh** (nhờ nhóm $-\\text{NH}_2$) vừa tác dụng với **base mạnh** (nhờ nhóm $-\\text{COOH}$)."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 2.3] Aminoacetic acid ($\\text{H}_2\\text{N}-\\text{CH}_2-\\text{COOH}$) tác dụng được với dung dịch nào sau đây?",
+      "options": [
+        "$\\text{NaNO}_3$.",
+        "$\\text{NaCl}$.",
+        "$\\text{HCl}$.",
+        "$\\text{Na}_2\\text{SO}_4$."
+      ],
+      "answer": 2,
+      "explain": "Glycine tác dụng với acid $\\text{HCl}$ tạo muối $\\text{ClH}_3\\text{N}-\\text{CH}_2-\\text{COOH}$."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 3.1] Dung dịch nào sau đây **không** làm đổi màu quỳ tím?",
+      "options": [
+        "$\\text{NaOH}$.",
+        "$\\text{H}_2\\text{NCH}_2\\text{COOH}$.",
+        "$\\text{HCl}$.",
+        "$\\text{CH}_3\\text{NH}_2$."
+      ],
+      "answer": 1,
+      "explain": "$\\text{H}_2\\text{NCH}_2\\text{COOH}$ có 1 nhóm $-\\text{NH}_2$ và 1 nhóm $-\\text{COOH}$ nên môi trường gần trung tính, **không đổi màu quỳ tím**."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 3.2] Dung dịch nào sau đây làm quỳ tím đổi thành màu xanh?",
+      "options": [
+        "Dung dịch glycine.",
+        "Dung dịch lysine.",
+        "Dung dịch alanine.",
+        "Dung dịch valine."
+      ],
+      "answer": 1,
+      "explain": "**Lysine** có 2 nhóm $-\\text{NH}_2$ và 1 nhóm $-\\text{COOH}$ $\\Rightarrow$ môi trường base $\\Rightarrow$ làm quỳ tím hóa **xanh**."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 3.3] Dung dịch chất nào sau đây làm quỳ tím chuyển thành màu hồng?",
+      "options": [
+        "Glutamic acid.",
+        "Glycine.",
+        "Alanine.",
+        "Valine."
+      ],
+      "answer": 0,
+      "explain": "**Glutamic acid** có 2 nhóm $-\\text{COOH}$ và 1 nhóm $-\\text{NH}_2$ $\\Rightarrow$ môi trường acid $\\Rightarrow$ làm quỳ tím hóa **đỏ/hồng**."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 3.4] Để phân biệt 3 dung dịch: $\\text{H}_2\\text{NCH}_2\\text{COOH}$; $\\text{CH}_3\\text{COOH}$; $\\text{C}_2\\text{H}_5\\text{NH}_2$, chỉ cần dùng một thuốc thử là",
+      "options": [
+        "dung dịch $\\text{NaOH}$.",
+        "dung dịch $\\text{HCl}$.",
+        "sodium kim loại.",
+        "quỳ tím."
+      ],
+      "answer": 3,
+      "explain": "Dùng **quỳ tím**: $\\text{H}_2\\text{NCH}_2\\text{COOH}$ không đổi màu; $\\text{CH}_3\\text{COOH}$ hóa đỏ; $\\text{C}_2\\text{H}_5\\text{NH}_2$ hóa xanh."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 4.1] Phát biểu nào sau đây đúng?",
+      "options": [
+        "Phân tử dipeptide có 2 liên kết peptide.",
+        "Phân tử tripeptide có 3 liên kết peptide.",
+        "Trong phân tử peptide mạch hở, số liên kết peptide bao giờ cũng bằng số gốc $\\alpha$-amino acid.",
+        "Trong phân tử peptide mạch hở chứa $n$ gốc $\\alpha$-amino acid, số liên kết peptide bằng $(n - 1)$."
+      ],
+      "answer": 3,
+      "explain": "Peptide mạch hở tạo từ $n$ gốc $\\alpha$-amino acid có đúng **$(n - 1)$ liên kết peptide** ($-\\text{CO}-\\text{NH}-$)."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 4.2] Chất nào sau đây thuộc loại tripeptide?",
+      "options": [
+        "Glucose.",
+        "Saccharose.",
+        "Gly-Ala.",
+        "Gly-Ala-Gly."
+      ],
+      "answer": 3,
+      "explain": "**Gly-Ala-Gly** cấu tạo từ 3 gốc $\\alpha$-amino acid nên là tripeptide."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 4.3] Chất nào sau đây là dipeptide?",
+      "options": [
+        "Gly-Ala-Gly.",
+        "Ala-Gly-Gly.",
+        "Gly-Ala-Ala.",
+        "Gly-Ala."
+      ],
+      "answer": 3,
+      "explain": "**Gly-Ala** cấu tạo từ 2 gốc $\\alpha$-amino acid nên là dipeptide."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 4.4] Số liên kết peptide trong phân tử peptide Gly-Ala-Val-Gly là",
+      "options": [
+        "2.",
+        "4.",
+        "3.",
+        "1."
+      ],
+      "answer": 2,
+      "explain": "Tetrapeptide gồm 4 gốc $\\alpha$-amino acid $\\Rightarrow$ có $4 - 1 = 3$ liên kết peptide."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 4.5] Số liên kết peptide trong phân tử peptide Gly-Ala-Gly là",
+      "options": [
+        "4.",
+        "3.",
+        "1.",
+        "2."
+      ],
+      "answer": 3,
+      "explain": "Tripeptide gồm 3 gốc $\\alpha$-amino acid $\\Rightarrow$ có $3 - 1 = 2$ liên kết peptide."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 4.6] Hợp chất nào sau đây thuộc loại dipeptide?",
+      "options": [
+        "$\\text{H}_2\\text{NCH}_2\\text{CONHCH}_2\\text{CONHCH}_2\\text{COOH}$.",
+        "$\\text{H}_2\\text{NCH}_2\\text{CONHCH}(\\text{CH}_3)\\text{COOH}$.",
+        "$\\text{H}_2\\text{NCH}_2\\text{CH}_2\\text{CONHCH}_2\\text{CH}_2\\text{COOH}$.",
+        "$\\text{H}_2\\text{NCH}_2\\text{CH}_2\\text{CONHCH}_2\\text{COOH}$."
+      ],
+      "answer": 1,
+      "explain": "**B** là Gly-Ala, tạo bởi 2 gốc $\\alpha$-amino acid. (A là tripeptide; C và D chứa gốc $\\beta$-amino acid nên không phải peptide)."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 4.7] Trong phân tử Ala-Gly, amino acid đầu N chứa nhóm",
+      "options": [
+        "$-\\text{NH}_2$.",
+        "$-\\text{COOH}$.",
+        "$-\\text{NO}_2$.",
+        "$-\\text{CHO}$."
+      ],
+      "answer": 0,
+      "explain": "Amino acid đầu N (bên trái) còn tự do nhóm **$-\\text{NH}_2$**; amino acid đầu C (bên phải) còn tự do nhóm $-\\text{COOH}$."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 4.8] Amino acid đầu N và amino acid đầu C trong phân tử peptide Ala-Gly-Val-Gly-Val lần lượt là",
+      "options": [
+        "Val và Ala.",
+        "Ala và Gly.",
+        "Val và Gly.",
+        "Ala và Val."
+      ],
+      "answer": 3,
+      "explain": "Viết theo chiều từ đầu N sang đầu C $\\Rightarrow$ đầu N là **Ala**, đầu C là **Val**."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 4.9] Peptide X có công thức cấu tạo như sau: $\\text{H}_2\\text{N}-[\\text{CH}_2]_4-\\text{CH}(\\text{NH}_2)\\text{CO}-\\text{NHCH}_2-\\text{CO}-\\text{NH}-\\text{CH}(\\text{CH}_3)-\\text{COOH}$. Amino acid đầu N và đầu C tương ứng là",
+      "options": [
+        "Lys và Gly.",
+        "Gly và Ala.",
+        "Ala và Gly.",
+        "Lys và Ala."
+      ],
+      "answer": 3,
+      "explain": "X có cấu tạo là **Lys-Gly-Ala** $\\Rightarrow$ đầu N là **Lys**, đầu C là **Ala**."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 4.10] Số nguyên tử carbon trong phân tử Gly-Ala là",
+      "options": [
+        "7.",
+        "5.",
+        "4.",
+        "6."
+      ],
+      "answer": 1,
+      "explain": "Gly có 2C, Ala có 3C $\\Rightarrow$ phân tử Gly-Ala có $2 + 3 = 5$ nguyên tử carbon."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 4.11] Dipeptide X có công thức: $\\text{H}_2\\text{NCH}_2\\text{CONHCH}(\\text{CH}_3)\\text{COOH}$. Tên viết tắt của X là",
+      "options": [
+        "Gly-Val.",
+        "Gly-Ala.",
+        "Ala-Gly.",
+        "Ala-Val."
+      ],
+      "answer": 1,
+      "explain": "Gốc đầu N là $\\text{H}_2\\text{NCH}_2\\text{CO}-$ (Gly), gốc đầu C là $-\\text{NHCH}(\\text{CH}_3)\\text{COOH}$ (Ala) $\\Rightarrow$ **Gly-Ala**."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 5.1] Tính chất hoá học nào **không** đặc trưng với loại hợp chất peptide?",
+      "options": [
+        "Phản ứng thủy phân trong môi trường acid.",
+        "Phản ứng màu biuret.",
+        "Phản ứng ester hoá.",
+        "Phản ứng thủy phân trong môi trường base."
+      ],
+      "answer": 2,
+      "explain": "Hai tính chất đặc trưng của peptide là **phản ứng thủy phân** (trong acid, base, enzyme) và **phản ứng màu biuret** (từ tripeptide trở lên). Phản ứng ester hóa không phải tính chất đặc trưng của peptide."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 5.2] Dung dịch Ala-Gly phản ứng được với dung dịch nào sau đây?",
+      "options": [
+        "$\\text{HCl}$.",
+        "$\\text{KNO}_3$.",
+        "$\\text{NaCl}$.",
+        "$\\text{NaNO}_3$."
+      ],
+      "answer": 0,
+      "explain": "Peptide bị thủy phân trong dung dịch acid ($\\text{HCl}$) tạo thành các muối ammonium của $\\alpha$-amino acid."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 5.3] Peptide nào sau đây **không** có phản ứng màu biuret?",
+      "options": [
+        "Ala-Gly.",
+        "Ala-Ala-Gly-Gly.",
+        "Ala-Gly-Gly.",
+        "Gly-Ala-Gly."
+      ],
+      "answer": 0,
+      "explain": "Phản ứng màu biuret chỉ xảy ra với peptide có từ **2 liên kết peptide trở lên** (từ tripeptide). **Ala-Gly** là dipeptide (chỉ có 1 liên kết peptide) nên không phản ứng."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 5.4] Chất nào sau đây **không** phản ứng với $\\text{NaOH}$ trong dung dịch?",
+      "options": [
+        "Gly-Ala.",
+        "Glycine.",
+        "Methylamine.",
+        "Methyl formate."
+      ],
+      "answer": 2,
+      "explain": "**Methylamine** ($\\text{CH}_3\\text{NH}_2$) có tính base nên không tác dụng với dung dịch $\\text{NaOH}$."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 5.5] Thủy phân hoàn toàn 1 mol pentapeptide X mạch hở, thu được 3 mol glycine, 1 mol alanine và 1 mol valine. Mặt khác, thủy phân không hoàn toàn X, thu được hỗn hợp sản phẩm trong đó có Ala-Gly, Gly-Ala, Gly-Gly-Val. Cấu tạo của X là",
+      "options": [
+        "Gly-Ala-Gly-Gly-Val.",
+        "Ala-Gly-Gly-Val-Gly.",
+        "Gly-Gly-Val-Gly-Ala.",
+        "Gly-Gly-Ala-Gly-Val."
+      ],
+      "answer": 0,
+      "explain": "X chứa các đoạn: **Gly-Ala**, **Ala-Gly** $\\Rightarrow$ phải có cụm `Gly-Ala-Gly`; lại có đoạn **Gly-Gly-Val** $\\Rightarrow$ ghép chung 1 Gly ở giữa được **Gly-Ala-Gly-Gly-Val** (đủ 3 Gly, 1 Ala, 1 Val)."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 6.1] Protein nào sau đây có trong lòng trắng trứng?",
+      "options": [
+        "Fibroin.",
+        "Albumin.",
+        "Keratin.",
+        "Hemoglobin."
+      ],
+      "answer": 1,
+      "explain": "**Albumin** là protein hình cầu có trong lòng trắng trứng, tan được trong nước tạo dung dịch keo."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 6.2] Phát biểu nào sau đây **sai**?",
+      "options": [
+        "Các protein hình sợi không tan trong nước cũng như các dung môi thông thường.",
+        "Các protein dạng hình cầu có thể tan được trong nước tạo thành dung dịch keo.",
+        "Các protein dạng hình sợi hoặc hình cầu đều không tan được trong nước.",
+        "Albumin (có ở lòng trắng trứng) là protein dạng hình cầu nên tan được trong nước tạo dung dịch keo."
+      ],
+      "answer": 2,
+      "explain": "**C sai** vì protein dạng hình cầu (như albumin, hemoglobin) tan được trong nước tạo dung dịch keo."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 7.1] Sản phẩm cuối cùng của quá trình thủy phân các protein đơn giản nhờ chất xúc tác thích hợp là",
+      "options": [
+        "ester.",
+        "$\\alpha$-amino acid.",
+        "carboxylic acid.",
+        "$\\beta$-amino acid."
+      ],
+      "answer": 1,
+      "explain": "Thủy phân hoàn toàn protein đơn giản thu được hỗn hợp các **$\\alpha$-amino acid**."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 7.2] Chất có phản ứng màu biuret là",
+      "options": [
+        "chất béo.",
+        "protein.",
+        "tinh bột.",
+        "saccharose."
+      ],
+      "answer": 1,
+      "explain": "**Protein** có nhiều liên kết peptide nên hòa tan $\\text{Cu(OH)}_2$ trong môi trường kiềm tạo phức màu tím đặc trưng (phản ứng màu biuret)."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 7.3] Sự kết tủa protein bằng nhiệt độ được gọi là",
+      "options": [
+        "sự trùng ngưng protein.",
+        "sự ngưng tụ protein.",
+        "sự phân hủy protein.",
+        "sự đông tụ protein."
+      ],
+      "answer": 3,
+      "explain": "Sự biến đổi cấu trúc làm protein kết tủa dưới tác dụng của nhiệt, acid, base hoặc muối kim loại nặng gọi là **sự đông tụ protein**."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 7.4] Khi nhỏ acid $\\text{HNO}_3$ đậm đặc vào dung dịch lòng trắng trứng đun nóng hỗn hợp thấy xuất hiện ……(1)……, cho copper(II) hydroxide vào dung dịch lòng trắng trứng thấy màu ……(2)…… xuất hiện.",
+      "options": [
+        "(1) kết tủa màu vàng, (2) xanh.",
+        "(1) kết tủa màu xanh, (2) vàng.",
+        "(1) kết tủa màu trắng, (2) tím.",
+        "(1) kết tủa màu vàng, (2) tím."
+      ],
+      "answer": 3,
+      "explain": "Protein + $\\text{HNO}_3$ đặc $\\rightarrow$ **kết tủa màu vàng** (nitro hóa vòng thơm + đông tụ); Protein + $\\text{Cu(OH)}_2$ (trong $\\text{OH}^-$) $\\rightarrow$ dung dịch **màu tím**."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 7.5] Khi đun nóng protein trong dung dịch acid hoặc kiềm hoặc dưới tác dụng của các enzyme, protein bị thủy phân thành ……(1)……, cuối cùng thành ……(2)……",
+      "options": [
+        "(1) phân tử protein nhỏ hơn; (2) amino acid.",
+        "(1) chuỗi polypeptide; (2) hỗn hợp các $\\alpha$-amino acid.",
+        "(1) chuỗi polypeptide; (2) amino acid.",
+        "(1) amino acid; (2) chuỗi polypeptide."
+      ],
+      "answer": 1,
+      "explain": "Quá trình thủy phân protein tạo thành các **chuỗi polypeptide** ngắn hơn và cuối cùng thu được **hỗn hợp các $\\alpha$-amino acid**."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 7.6] Khi nấu canh cua thấy các màng “gạch cua” nổi lên là do",
+      "options": [
+        "sự đông tụ lipid.",
+        "sự đông tụ protein.",
+        "phản ứng màu biuret.",
+        "phản ứng thủy phân protein."
+      ],
+      "answer": 1,
+      "explain": "Protein hòa tan trong nước lọc cua bị **đông tụ** khi đun nóng tạo thành các mảng gạch/riêu cua nổi lên."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 7.7] Phát biểu nào sau đây **đúng** khi nói về phản ứng màu biuret?",
+      "options": [
+        "Các amino acid có thể cho phản ứng màu biuret với $\\text{Cu(OH)}_2$.",
+        "Dung dịch của các polypeptide hoà tan $\\text{Cu(OH)}_2$ cho dung dịch có màu tím.",
+        "Các peptide (trừ dipeptide) cho phản ứng màu biuret với $\\text{Cu(OH)}_2$, $\\text{HNO}_3$.",
+        "Phản ứng màu biuret dùng để nhận biết sự có mặt của tinh bột và protein."
+      ],
+      "answer": 1,
+      "explain": "**B đúng.** Các polypeptide (và peptide từ tripeptide trở lên) hòa tan $\\text{Cu(OH)}_2$ trong môi trường kiềm cho phức màu tím đặc trưng."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 7.8] Phát biểu nào sau đây **không đúng**?",
+      "options": [
+        "Thuỷ phân hoàn toàn polypeptide thu được các phân tử $\\alpha$-amino acid.",
+        "Protein tác dụng với $\\text{Cu(OH)}_2$ trong môi trường kiềm tạo dung dịch màu xanh lam.",
+        "Protein có thể bị đông tụ dưới tác dụng của nhiệt, acid hoặc base.",
+        "Protein tác dụng với dung dịch nitric acid đặc tạo thành sản phẩm rắn có màu vàng."
+      ],
+      "answer": 1,
+      "explain": "**B không đúng** vì protein tác dụng với $\\text{Cu(OH)}_2$ trong môi trường kiềm tạo dung dịch **màu tím**, không phải màu xanh lam."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 8.1] Phát biểu nào sau đây **sai** khi nói về enzyme?",
+      "options": [
+        "Phần lớn enzyme là những protein xúc tác cho các phản ứng hóa học và sinh hóa.",
+        "Enzyme có tính chọn lọc cao, mỗi enzyme chỉ xúc tác cho một hoặc một số phản ứng nhất định.",
+        "Tốc độ phản ứng có xúc tác enzyme thường nhanh hơn nhiều lần so với xúc tác hóa học.",
+        "Tốc độ phản ứng có xúc tác enzyme thường chậm hơn nhiều lần so với xúc tác hóa học."
+      ],
+      "answer": 3,
+      "explain": "**D sai** vì xúc tác enzyme có hoạt tính rất mạnh, làm tốc độ phản ứng **nhanh hơn rất nhiều lần** so với xúc tác hóa học thông thường."
+    },
+    {
+      "type": "tf",
+      "question": "[P2 - Câu 1.1] Amino acid là hợp chất hữu cơ tạp chức, trong phân tử chứa đồng thời nhóm amino ($-\\text{NH}_2$) và nhóm carboxyl ($-\\text{COOH}$).",
+      "statements": [
+        {
+          "text": "Amino acid có thể có sẵn trong tự nhiên hoặc được tổng hợp qua quá trình hóa học.",
+          "answer": true
+        },
+        {
+          "text": "Trong phân tử, các amino acid đều chỉ có một nhóm $-\\text{NH}_2$ và một nhóm $-\\text{COOH}$.",
+          "answer": false
+        },
+        {
+          "text": "Các amino acid thiên nhiên hầu hết là các $\\beta$-amino acid.",
+          "answer": false
+        },
+        {
+          "text": "Hợp chất $\\text{HOOCCH}_2\\text{CH}_2\\text{CH}(\\text{NH}_2)\\text{COOH}$ là $\\alpha$-amino acid.",
+          "answer": true
+        }
+      ],
+      "explain": "**a) Đúng.** **b) Sai:** Có thể chứa nhiều hơn 1 nhóm (VD: Lys có 2 $-\\text{NH}_2$, Glu có 2 $-\\text{COOH}$). **c) Sai:** Amino acid thiên nhiên hầu hết là **$\\alpha$-amino acid**. **d) Đúng:** Nhóm $-\\text{NH}_2$ gắn ở carbon vị trí $\\alpha$ (C số 2) so với $-\\text{COOH}$ (glutamic acid)."
+    },
+    {
+      "type": "tf",
+      "question": "[P2 - Câu 1.2] Các phát biểu về cấu tạo của amino acid:",
+      "statements": [
+        {
+          "text": "Chúng luôn chứa đồng thời nhóm amino và nhóm carboxyl.",
+          "answer": true
+        },
+        {
+          "text": "Số nhóm carboxyl luôn nhiều hơn số nhóm amino.",
+          "answer": false
+        },
+        {
+          "text": "Luôn tồn tại chủ yếu ở dạng ion lưỡng cực.",
+          "answer": true
+        },
+        {
+          "text": "Trong Glu, số nhóm carboxyl nhiều hơn số nhóm amino.",
+          "answer": true
+        }
+      ],
+      "explain": "**a, c, d) Đúng.** **b) Sai:** Số nhóm $-\\text{COOH}$ có thể bằng (Gly, Ala, Val) hoặc ít hơn (Lys) số nhóm $-\\text{NH}_2$."
+    },
+    {
+      "type": "tf",
+      "question": "[P2 - Câu 1.3] Đặt dung dịch gồm glycine, lysine và glutamic acid ở $\\text{pH} = 6$ vào trong điện trường để khảo sát hiện tượng điện di.",
+      "statements": [
+        {
+          "text": "Cả 3 chất trên trong phân tử chỉ chứa 1 nhóm $-\\text{NH}_2$ và 1 nhóm $-\\text{COOH}$.",
+          "answer": false
+        },
+        {
+          "text": "Ở $\\text{pH} = 6$, ion tồn tại chủ yếu đối với Gly là ion lưỡng cực nên không di chuyển.",
+          "answer": true
+        },
+        {
+          "text": "Ở $\\text{pH} = 6$, ion tồn tại chủ yếu đối với Lys là cation, sẽ di chuyển về cực âm.",
+          "answer": true
+        },
+        {
+          "text": "Ở $\\text{pH} = 6$, ion tồn tại chủ yếu đối với Glu là anion, sẽ di chuyển về cực dương.",
+          "answer": true
+        }
+      ],
+      "explain": "**a) Sai:** Lys có 2 $-\\text{NH}_2$, Glu có 2 $-\\text{COOH}$. **b) Đúng:** $\\text{pI}_{\\text{Gly}} \\approx 6{,}0 \\Rightarrow$ tồn tại chủ yếu dạng ion lưỡng cực trung hòa điện. **c) Đúng:** $\\text{pI}_{\\text{Lys}} \\approx 9{,}7 > 6 \\Rightarrow$ tạo cation, về cực âm (cathode). **d) Đúng:** $\\text{pI}_{\\text{Glu}} \\approx 3{,}2 < 6 \\Rightarrow$ tạo anion, về cực dương (anode)."
+    },
+    {
+      "type": "tf",
+      "question": "[P2 - Câu 1.4] Cho các amino acid có công thức sau: (1) $\\text{H}_2\\text{NCH}(\\text{CH}_3)\\text{COOH}$ và (2) $\\text{H}_2\\text{N}[\\text{CH}_2]_4\\text{CH}(\\text{NH}_2)\\text{COOH}$.",
+      "statements": [
+        {
+          "text": "Cả hai amino acid trên đều là $\\alpha$-amino acid.",
+          "answer": true
+        },
+        {
+          "text": "Kí hiệu của các amino acid trên là: (1) Ala; (2) Lys.",
+          "answer": true
+        },
+        {
+          "text": "Có thể phân biệt 2 amino acid trên bằng quỳ tím.",
+          "answer": true
+        },
+        {
+          "text": "Đặt amino acid (1) và (2) ở $\\text{pH} = 6{,}0$ vào một điện trường, (1) không bị dịch chuyển; (2) dịch chuyển về phía điện cực dương.",
+          "answer": false
+        }
+      ],
+      "explain": "**a, b) Đúng.** **c) Đúng:** Ala không đổi màu quỳ tím, Lys làm quỳ hóa xanh. **d) Sai:** Ở $\\text{pH} = 6{,}0$, Lys mang điện tích dương (cation) nên dịch chuyển về phía **điện cực âm**, không phải cực dương."
+    },
+    {
+      "type": "tf",
+      "question": "[P2 - Câu 2.1] Tiến hành thí nghiệm theo các bước sau:<br>Bước 1: Cho vào hai ống nghiệm (1) và (2), mỗi ống 2 mL dung dịch lòng trắng trứng.<br>Bước 2: Đun nóng ống nghiệm (1) trên ngọn lửa đèn cồn trong 2 – 3 phút.<br>Bước 3: Thêm vài giọt dung dịch $\\text{HNO}_3$ đặc vào ống nghiệm (2).",
+      "statements": [
+        {
+          "text": "Ở bước 2, lòng trắng trứng bị đông tụ khi đun trên đèn cồn.",
+          "answer": true
+        },
+        {
+          "text": "Ở bước 3, lòng trắng trứng tác dụng với dung dịch $\\text{HNO}_3$ đặc tạo thành hợp chất rắn có màu vàng. Phản ứng này gọi là phản ứng màu biuret.",
+          "answer": false
+        },
+        {
+          "text": "Protein có thể bị đông tụ dưới tác dụng của nhiệt, acid, base hoặc ion kim loại nặng.",
+          "answer": true
+        },
+        {
+          "text": "Ở bước 3, màu vàng của sản phẩm là do phản ứng nitro hóa vòng thơm có trong protein.",
+          "answer": true
+        }
+      ],
+      "explain": "**a, c, d) Đúng.** **b) Sai:** Phản ứng với $\\text{HNO}_3$ đặc tạo màu vàng là phản ứng màu xanthoprotein (nitro hóa nhân thơm), **không phải** phản ứng màu biuret (với $\\text{Cu(OH)}_2/\\text{OH}^-$)."
+    },
+    {
+      "type": "tf",
+      "question": "[P2 - Câu 2.2] Tiến hành thí nghiệm theo các bước sau:<br>Bước 1: Nhỏ vài giọt lòng trắng trứng vào cốc chứa khoảng 30 mL nước sạch.<br>Bước 2: Đun từ từ đến sôi hỗn hợp trên ngọn lửa đèn cồn.",
+      "statements": [
+        {
+          "text": "Ở bước 2, lòng trắng trứng bị đông tụ khi đun trên đèn cồn do xảy ra phản ứng thủy phân protein thành các $\\alpha$-amino acid.",
+          "answer": false
+        },
+        {
+          "text": "Sự đông tụ xảy ra ở bước 2 do cấu trúc ban đầu của protein bị biến đổi.",
+          "answer": true
+        },
+        {
+          "text": "Khi nấu canh cua thì thấy các mảng “riêu cua” nổi lên là do phản ứng đông tụ protein.",
+          "answer": true
+        },
+        {
+          "text": "Ở bước 2, nếu nhỏ vào vài giọt giấm ăn vẫn xảy ra hiện tượng đông tụ lòng trắng trứng.",
+          "answer": true
+        }
+      ],
+      "explain": "**a) Sai:** Đun nóng chỉ làm biến đổi cấu trúc không gian (đông tụ), không phải phản ứng thủy phân. **b, c, d) Đúng** (giấm ăn chứa $\\text{CH}_3\\text{COOH}$ cũng gây đông tụ protein)."
+    },
+    {
+      "type": "tf",
+      "question": "[P2 - Câu 2.3] Tiến hành thí nghiệm theo các bước sau:<br>Bước 1: Lấy khoảng 2 mL lòng trắng trứng vào ống nghiệm.<br>Bước 2: Thêm tiếp 2 mL dung dịch $\\text{HNO}_3$ đặc, lắc đều hỗn hợp, sau đó để yên ống nghiệm trong khoảng 1 – 2 phút.",
+      "statements": [
+        {
+          "text": "Ở bước 2, lòng trắng trứng tác dụng với dung dịch $\\text{HNO}_3$ đặc tạo thành hợp chất rắn có màu vàng.",
+          "answer": true
+        },
+        {
+          "text": "Ở bước 2, màu vàng của sản phẩm là do phản ứng nitro hóa vòng thơm có trong protein.",
+          "answer": true
+        },
+        {
+          "text": "Nếu thay dung dịch nitric acid (ở bước 2) bằng dung dịch hydrochloric acid cũng có hiện tượng tương tự.",
+          "answer": false
+        },
+        {
+          "text": "Màu vàng của sản phẩm ở bước 2 là do cấu trúc ban đầu của protein bị biến đổi.",
+          "answer": false
+        }
+      ],
+      "explain": "**a, b) Đúng.** **c) Sai:** $\\text{HCl}$ chỉ làm đông tụ trắng, không nitro hóa tạo màu vàng. **d) Sai:** Sự biến đổi cấu trúc gây đông tụ (tạo chất rắn), còn **màu vàng** là do phản ứng nitro hóa các gốc amino acid chứa vòng benzene."
+    }
+  ]
+}

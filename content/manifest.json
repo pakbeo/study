@@ -5,6 +5,12 @@
       "title": "Tổng hợp kiến thức HK1 (Bài 7 – Bài 13)",
       "desc": "Cấu trúc NST, Mendel & Mở rộng, Liên kết – Hoán vị gene, Đột biến NST, Di truyền người.",
       "file": "sinh12-hk1-bai7-13.md"
+    },
+    {
+      "subject": "Hóa 12",
+      "title": "Tổng hợp kiến thức cuối HK1 (Chương 3 – 4 – 5)",
+      "desc": "Amino acid – Peptide – Protein – Enzyme, Polymer & Vật liệu polymer, Thế điện cực chuẩn & Pin điện hóa.",
+      "file": "hoa12-hk1-tong-hop.md"
     }
   ],
   "quizzes": [
@@ -19,6 +25,24 @@
       "title": "Đề ôn tập HK1 — Phần 2 (Bài 11 – Bài 13)",
       "desc": "33 câu đầy đủ 3 dạng: Liên kết & Hoán vị gene, Đột biến NST, Di truyền người.",
       "file": "sinh12-bai11-13.json"
+    },
+    {
+      "subject": "Hóa 12",
+      "title": "Ôn thi cuối HK1 — Phần 1: Amino acid, Peptide & Protein",
+      "desc": "55 câu (48 Trắc nghiệm + 7 Đúng/Sai) kèm lời giải chi tiết.",
+      "file": "hoa12-chuong3-amino-protein.json"
+    },
+    {
+      "subject": "Hóa 12",
+      "title": "Ôn thi cuối HK1 — Phần 2: Polymer & Vật liệu Polymer",
+      "desc": "81 câu đủ 3 dạng: Lý thuyết polymer, hệ số polymer hóa & bài toán thực tế.",
+      "file": "hoa12-chuong4-polymer.json"
+    },
+    {
+      "subject": "Hóa 12",
+      "title": "Ôn thi cuối HK1 — Phần 3: Thế điện cực & Pin điện hóa",
+      "desc": "48 câu đủ 3 dạng (có sơ đồ pin Galvani minh họa), quy tắc alpha & tính sức điện động.",
+      "file": "hoa12-chuong5-pin-dien.json"
     }
   ]
 }

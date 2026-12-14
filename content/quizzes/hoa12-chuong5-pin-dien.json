@@ -1,0 +1,541 @@
+{
+  "title": "Hóa 12 — Ôn tập HK1 (Phần 3: Thế điện cực chuẩn & Pin điện hóa)",
+  "description": "48 câu hỏi đầy đủ 3 dạng: So sánh tính oxi hóa – khử, Quy tắc alpha, Sơ đồ pin Galvani và bài toán tính sức điện động chuẩn.",
+  "questions": [
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 13.1] Cho các cặp oxi hóa – khử của các kim loại và thế điện cực chuẩn tương ứng:<table style='text-align:center;font-weight:400;font-size:0.9rem;'><tr><th>Cặp oxi hóa – khử</th><td>$\\text{Li}^+/\\text{Li}$</td><td>$\\text{Mg}^{2+}/\\text{Mg}$</td><td>$\\text{Zn}^{2+}/\\text{Zn}$</td><td>$\\text{Ag}^+/\\text{Ag}$</td></tr><tr><th>$E^\\circ$ (V)</th><td>$-3{,}040$</td><td>$-2{,}356$</td><td>$-0{,}762$</td><td>$+0{,}799$</td></tr></table>Kim loại có tính khử mạnh nhất là",
+      "options": [
+        "Mg.",
+        "Zn.",
+        "Ag.",
+        "Li."
+      ],
+      "answer": 3,
+      "explain": "Thế điện cực chuẩn $E^\\circ$ càng nhỏ thì dạng khử (kim loại) có tính khử càng mạnh. $E^\\circ_{\\text{Li}^+/\\text{Li}} = -3{,}040\\text{ V}$ nhỏ nhất $\\Rightarrow$ **Li** có tính khử mạnh nhất."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 13.2] Cho biết các thế điện cực chuẩn sau:<table style='text-align:center;font-weight:400;font-size:0.9rem;'><tr><th>Cặp oxi hóa – khử</th><td>$\\text{Cu}^{2+}/\\text{Cu}$</td><td>$\\text{Ag}^+/\\text{Ag}$</td><td>$\\text{Fe}^{2+}/\\text{Fe}$</td><td>$\\text{Ni}^{2+}/\\text{Ni}$</td></tr><tr><th>$E^\\circ$ (V)</th><td>$+0{,}340$</td><td>$+0{,}799$</td><td>$-0{,}44$</td><td>$-0{,}257$</td></tr></table>Dãy sắp xếp các ion kim loại theo chiều tăng dần tính oxi hóa là",
+      "options": [
+        "$\\text{Fe}^{2+}; \\text{Ni}^{2+}; \\text{Cu}^{2+}; \\text{Ag}^+$.",
+        "$\\text{Cu}^{2+}; \\text{Ag}^+; \\text{Ni}^{2+}; \\text{Fe}^{2+}$.",
+        "$\\text{Ag}^+; \\text{Fe}^{2+}; \\text{Cu}^{2+}; \\text{Ni}^{2+}$.",
+        "$\\text{Ag}^+; \\text{Cu}^{2+}; \\text{Ni}^{2+}; \\text{Fe}^{2+}$."
+      ],
+      "answer": 0,
+      "explain": "$E^\\circ$ càng lớn thì ion kim loại có tính oxi hóa càng mạnh. Sắp theo $E^\\circ$ tăng dần ($-0{,}44 < -0{,}257 < +0{,}340 < +0{,}799$): **$\\text{Fe}^{2+} < \\text{Ni}^{2+} < \\text{Cu}^{2+} < \\text{Ag}^+$**."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 13.3] Cho biết các thế điện cực chuẩn sau:<table style='text-align:center;font-weight:400;font-size:0.9rem;'><tr><th>Cặp oxi hóa – khử</th><td>$2\\text{H}^+/\\text{H}_2$</td><td>$\\text{Cu}^{2+}/\\text{Cu}$</td><td>$\\text{Fe}^{2+}/\\text{Fe}$</td><td>$\\text{Ag}^+/\\text{Ag}$</td></tr><tr><th>$E^\\circ$ (V)</th><td>$0{,}0$</td><td>$+0{,}340$</td><td>$-0{,}44$</td><td>$+0{,}799$</td></tr></table>Dãy sắp xếp các cation theo chiều tăng dần tính oxi hóa là",
+      "options": [
+        "$\\text{Fe}^{2+}; \\text{H}^+; \\text{Cu}^{2+}; \\text{Ag}^+$.",
+        "$\\text{Ag}^+; \\text{Cu}^{2+}; \\text{H}^+; \\text{Fe}^{2+}$.",
+        "$\\text{H}^+; \\text{Fe}^{2+}; \\text{Ag}^+; \\text{Cu}^{2+}$.",
+        "$\\text{H}^+; \\text{Cu}^{2+}; \\text{Fe}^{2+}; \\text{Ag}^+$."
+      ],
+      "answer": 0,
+      "explain": "Thứ tự $E^\\circ$ tăng dần: $-0{,}44 < 0{,}0 < +0{,}340 < +0{,}799 \\Rightarrow$ **$\\text{Fe}^{2+}; \\text{H}^+; \\text{Cu}^{2+}; \\text{Ag}^+$**."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 13.4] Cho biết các thế điện cực chuẩn sau:<table style='text-align:center;font-weight:400;font-size:0.9rem;'><tr><th>Cặp oxi hóa – khử</th><td>$\\text{Zn}^{2+}/\\text{Zn}$</td><td>$\\text{K}^+/\\text{K}$</td><td>$\\text{Hg}^{2+}/\\text{Hg}$</td><td>$\\text{Mg}^{2+}/\\text{Mg}$</td></tr><tr><th>$E^\\circ$ (V)</th><td>$-0{,}762$</td><td>$-2{,}924$</td><td>$+0{,}853$</td><td>$-2{,}356$</td></tr></table>Dãy sắp xếp các kim loại theo chiều tăng dần tính khử là",
+      "options": [
+        "$\\text{K} < \\text{Mg} < \\text{Zn} < \\text{Hg}$.",
+        "$\\text{Mg} < \\text{K} < \\text{Hg} < \\text{Zn}$.",
+        "$\\text{Hg} < \\text{Zn} < \\text{Mg} < \\text{K}$.",
+        "$\\text{Hg} < \\text{Mg} < \\text{Zn} < \\text{K}$."
+      ],
+      "answer": 2,
+      "explain": "Tính khử tăng dần ứng với $E^\\circ$ giảm dần ($+0{,}853 > -0{,}762 > -2{,}356 > -2{,}924$): **$\\text{Hg} < \\text{Zn} < \\text{Mg} < \\text{K}$**."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 14.1] Cho thế điện cực chuẩn của các cặp oxi hóa – khử $\\text{Fe}^{2+}/\\text{Fe}, \\text{Na}^+/\\text{Na}, \\text{Ag}^+/\\text{Ag}, \\text{Mg}^{2+}/\\text{Mg}, \\text{Cu}^{2+}/\\text{Cu}$ lần lượt là $-0{,}44\\text{ V}; -2{,}713\\text{ V}; +0{,}799\\text{ V}; -2{,}353\\text{ V}; +0{,}340\\text{ V}$. Ở điều kiện chuẩn, kim loại $\\text{Cu}$ khử được ion kim loại nào sau đây?",
+      "options": [
+        "$\\text{Na}^+$.",
+        "$\\text{Mg}^{2+}$.",
+        "$\\text{Ag}^+$.",
+        "$\\text{Fe}^{2+}$."
+      ],
+      "answer": 2,
+      "explain": "Kim loại $\\text{Cu}$ ($E^\\circ = +0{,}340\\text{ V}$) chỉ khử được ion của cặp có $E^\\circ > +0{,}340\\text{ V}$, tức là **$\\text{Ag}^+$** ($+0{,}799\\text{ V}$)."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 14.2] Cho biết $E^\\circ_{\\text{Ag}^+/\\text{Ag}} = +0{,}80\\text{ V}$; $E^\\circ_{\\text{Hg}^{2+}/\\text{Hg}} = +0{,}85\\text{ V}$. Phản ứng hóa học nào sau đây xảy ra được?",
+      "options": [
+        "$\\text{Hg} + \\text{Ag}^+ \\rightarrow \\text{Hg}^{2+} + \\text{Ag}$.",
+        "$\\text{Hg}^{2+} + 2\\text{Ag} \\rightarrow \\text{Hg} + 2\\text{Ag}^+$.",
+        "$\\text{Hg}^{2+} + \\text{Ag}^+ \\rightarrow \\text{Hg} + \\text{Ag}$.",
+        "$\\text{Hg} + \\text{Ag} \\rightarrow \\text{Hg}^{2+} + \\text{Ag}^+$."
+      ],
+      "answer": 1,
+      "explain": "Vì $E^\\circ_{\\text{Ag}^+/\\text{Ag}} < E^\\circ_{\\text{Hg}^{2+}/\\text{Hg}}$, theo quy tắc $\\alpha$: chất oxi hóa mạnh hơn ($\\text{Hg}^{2+}$) tác dụng với chất khử mạnh hơn ($\\text{Ag}$) $\\Rightarrow \\text{Hg}^{2+} + 2\\text{Ag} \\rightarrow \\text{Hg} + 2\\text{Ag}^+$."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 16.1] Nếu thế khử chuẩn của điện cực dương là $0{,}80\\text{ V}$ và thế khử chuẩn của điện cực âm là $-0{,}76\\text{ V}$ thì sức điện động chuẩn của pin Galvani tạo từ hai điện cực trên là bao nhiêu?",
+      "options": [
+        "$1{,}56\\text{ V}$.",
+        "$-1{,}56\\text{ V}$.",
+        "$0{,}04\\text{ V}$.",
+        "$-0{,}04\\text{ V}$."
+      ],
+      "answer": 0,
+      "explain": "$E^\\circ_{\\text{pin}} = E^\\circ_{\\text{cathode}} - E^\\circ_{\\text{anode}} = 0{,}80 - (-0{,}76) = 1{,}56\\text{ V}$."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 16.2] Lắp ráp pin điện hóa $\\text{Fe} - \\text{Sn}$ ở điều kiện chuẩn. Cho biết $E^\\circ(\\text{Fe}^{2+}/\\text{Fe}) = -0{,}44\\text{ V}$ và $E^\\circ(\\text{Sn}^{2+}/\\text{Sn}) = -0{,}137\\text{ V}$. Sức điện động chuẩn của pin điện hóa trên là",
+      "options": [
+        "$-0{,}577\\text{ V}$.",
+        "$0{,}303\\text{ V}$.",
+        "$0{,}577\\text{ V}$.",
+        "$-0{,}303\\text{ V}$."
+      ],
+      "answer": 1,
+      "explain": "$E^\\circ_{\\text{pin}} = (-0{,}137) - (-0{,}44) = 0{,}303\\text{ V}$."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 16.3] Cho $E^\\circ(\\text{Ag}^+/\\text{Ag}) = +0{,}80\\text{ V}$; $E^\\circ(\\text{Sn}^{2+}/\\text{Sn}) = -0{,}14\\text{ V}$. Suất điện động chuẩn của pin điện hóa $\\text{Sn} - \\text{Ag}$ là",
+      "options": [
+        "$0{,}66\\text{ V}$.",
+        "$0{,}79\\text{ V}$.",
+        "$0{,}94\\text{ V}$.",
+        "$1{,}09\\text{ V}$."
+      ],
+      "answer": 2,
+      "explain": "$E^\\circ_{\\text{pin}} = 0{,}80 - (-0{,}14) = 0{,}94\\text{ V}$."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 16.4] Phản ứng hóa học xảy ra trong pin điện hóa: $2\\text{Cr} + 3\\text{Cu}^{2+} \\rightarrow 2\\text{Cr}^{3+} + 3\\text{Cu}$. Biết $E^\\circ(\\text{Cu}^{2+}/\\text{Cu}) = +0{,}34\\text{ V}$; $E^\\circ(\\text{Cr}^{3+}/\\text{Cr}) = -0{,}74\\text{ V}$. $E^\\circ$ của pin điện hóa là",
+      "options": [
+        "$0{,}40\\text{ V}$.",
+        "$1{,}08\\text{ V}$.",
+        "$1{,}25\\text{ V}$.",
+        "$2{,}5\\text{ V}$."
+      ],
+      "answer": 1,
+      "explain": "$E^\\circ_{\\text{pin}} = 0{,}34 - (-0{,}74) = 1{,}08\\text{ V}$."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 16.5] Phản ứng hóa học xảy ra trong pin điện hóa: $2\\text{Au}^{3+} + 3\\text{Ni} \\rightarrow 2\\text{Au} + 3\\text{Ni}^{2+}$. Biết $E^\\circ(\\text{Au}^{3+}/\\text{Au}) = +1{,}50\\text{ V}$; $E^\\circ(\\text{Ni}^{2+}/\\text{Ni}) = -0{,}26\\text{ V}$. $E^\\circ$ của pin điện hóa là",
+      "options": [
+        "$3{,}75\\text{ V}$.",
+        "$2{,}25\\text{ V}$.",
+        "$1{,}76\\text{ V}$.",
+        "$1{,}25\\text{ V}$."
+      ],
+      "answer": 2,
+      "explain": "$E^\\circ_{\\text{pin}} = 1{,}50 - (-0{,}26) = 1{,}76\\text{ V}$."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 16.6] Phản ứng hóa học xảy ra trong pin điện hóa: $2\\text{Cr} + 3\\text{Ni}^{2+} \\rightarrow 2\\text{Cr}^{3+} + 3\\text{Ni}$. Biết $E^\\circ(\\text{Cr}^{3+}/\\text{Cr}) = -0{,}74\\text{ V}$; $E^\\circ(\\text{Ni}^{2+}/\\text{Ni}) = -0{,}26\\text{ V}$. $E^\\circ$ của pin điện hóa là",
+      "options": [
+        "$1{,}0\\text{ V}$.",
+        "$0{,}48\\text{ V}$.",
+        "$0{,}78\\text{ V}$.",
+        "$0{,}96\\text{ V}$."
+      ],
+      "answer": 1,
+      "explain": "$E^\\circ_{\\text{pin}} = (-0{,}26) - (-0{,}74) = 0{,}48\\text{ V}$."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 16.7] Suất điện động chuẩn của pin điện hóa được tạo thành từ cặp oxi hóa – khử $\\text{Au}^{3+}/\\text{Au}$ và $\\text{Sn}^{2+}/\\text{Sn}$ là bao nhiêu? Biết $E^\\circ(\\text{Au}^{3+}/\\text{Au}) = +1{,}50\\text{ V}$; $E^\\circ(\\text{Sn}^{2+}/\\text{Sn}) = -0{,}14\\text{ V}$.",
+      "options": [
+        "$1{,}24\\text{ V}$.",
+        "$1{,}46\\text{ V}$.",
+        "$1{,}64\\text{ V}$.",
+        "$0{,}98\\text{ V}$."
+      ],
+      "answer": 2,
+      "explain": "$E^\\circ_{\\text{pin}} = 1{,}50 - (-0{,}14) = 1{,}64\\text{ V}$."
+    },
+    {
+      "type": "short",
+      "question": "[P1 - Câu 16.8] Lắp ráp pin điện hóa $\\text{Sn} - \\text{Cu}$ ở điều kiện chuẩn. Cho biết $E^\\circ(\\text{Sn}^{2+}/\\text{Sn}) = -0{,}137\\text{ V}$ và $E^\\circ(\\text{Cu}^{2+}/\\text{Cu}) = +0{,}340\\text{ V}$. Sức điện động chuẩn của pin điện hóa trên là bao nhiêu volt (V)? (Làm tròn kết quả đến hàng phần trăm)",
+      "answer": [
+        "0.48",
+        "0.48v"
+      ],
+      "explain": "$E^\\circ_{\\text{pin}} = 0{,}340 - (-0{,}137) = 0{,}477 \\approx 0{,}48\\text{ V}$."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 16.9] Cho pin điện hóa $\\text{Fe} - \\text{Cu}$. Biết $E^\\circ(\\text{Fe}^{2+}/\\text{Fe}) = -0{,}44\\text{ V}$ và $E^\\circ(\\text{Cu}^{2+}/\\text{Cu}) = +0{,}34\\text{ V}$. Sức điện động chuẩn của pin điện hóa $\\text{Fe} - \\text{Cu}$ là",
+      "options": [
+        "$1{,}66\\text{ V}$.",
+        "$0{,}10\\text{ V}$.",
+        "$0{,}78\\text{ V}$.",
+        "$0{,}92\\text{ V}$."
+      ],
+      "answer": 2,
+      "explain": "$E^\\circ_{\\text{pin}} = 0{,}34 - (-0{,}44) = 0{,}78\\text{ V}$."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 16.10] Cho pin điện hóa $\\text{Al} - \\text{Pb}$. Biết $E^\\circ(\\text{Al}^{3+}/\\text{Al}) = -1{,}66\\text{ V}$ và $E^\\circ(\\text{Pb}^{2+}/\\text{Pb}) = -0{,}13\\text{ V}$. Sức điện động chuẩn của pin điện hóa $\\text{Al} - \\text{Pb}$ là",
+      "options": [
+        "$1{,}79\\text{ V}$.",
+        "$-1{,}79\\text{ V}$.",
+        "$-1{,}53\\text{ V}$.",
+        "$1{,}53\\text{ V}$."
+      ],
+      "answer": 3,
+      "explain": "$E^\\circ_{\\text{pin}} = (-0{,}13) - (-1{,}66) = 1{,}53\\text{ V}$."
+    },
+    {
+      "type": "short",
+      "question": "[P1 - Câu 16.11] Cho pin điện hóa $\\text{Al} - \\text{Cu}$. Biết $E^\\circ(\\text{Al}^{3+}/\\text{Al}) = -1{,}66\\text{ V}$ và $E^\\circ(\\text{Cu}^{2+}/\\text{Cu}) = +0{,}34\\text{ V}$. Tính sức điện động chuẩn (V) của pin điện hóa $\\text{Al} - \\text{Cu}$.",
+      "answer": [
+        "2",
+        "2.0",
+        "2.00",
+        "2v",
+        "2.0v",
+        "2.00v"
+      ],
+      "explain": "$E^\\circ_{\\text{pin}} = 0{,}34 - (-1{,}66) = 2{,}00\\text{ V}$."
+    },
+    {
+      "type": "short",
+      "question": "[P1 - Câu 16.12] Một pin Galvani được lắp ghép từ hai điện cực tạo bởi hai cặp oxi hóa – khử là $\\text{Pb}^{2+}/\\text{Pb}$ ($E^\\circ = -0{,}126\\text{ V}$) và $\\text{Fe}^{3+}/\\text{Fe}^{2+}$ ($E^\\circ = +0{,}771\\text{ V}$). Sức điện động chuẩn của pin Galvani trên là bao nhiêu volt (V)? (Làm tròn kết quả đến hàng phần trăm)",
+      "answer": [
+        "0.9",
+        "0.90",
+        "0.9v",
+        "0.90v"
+      ],
+      "explain": "$E^\\circ_{\\text{pin}} = 0{,}771 - (-0{,}126) = 0{,}897 \\approx 0{,}90\\text{ V}$."
+    },
+    {
+      "type": "short",
+      "question": "[P1 - Câu 16.13] Lắp ráp pin điện hóa $\\text{Ni} - \\text{Pb}$ ở điều kiện chuẩn. Cho biết $E^\\circ(\\text{Ni}^{2+}/\\text{Ni}) = -0{,}257\\text{ V}$ và $E^\\circ(\\text{Pb}^{2+}/\\text{Pb}) = -0{,}126\\text{ V}$. Sức điện động chuẩn của pin điện hóa trên là bao nhiêu volt (V)? (Làm tròn kết quả đến hàng phần trăm)",
+      "answer": [
+        "0.13",
+        "0.13v"
+      ],
+      "explain": "$E^\\circ_{\\text{pin}} = (-0{,}126) - (-0{,}257) = 0{,}131 \\approx 0{,}13\\text{ V}$."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 16.14] Thiết lập pin điện hóa ở điều kiện chuẩn gồm hai điện cực tạo bởi các cặp oxi hóa – khử $\\text{Ni}^{2+}/\\text{Ni}$ ($E^\\circ = -0{,}257\\text{ V}$) và $\\text{Cd}^{2+}/\\text{Cd}$ ($E^\\circ = -0{,}403\\text{ V}$). Sức điện động chuẩn của pin điện hóa trên là",
+      "options": [
+        "$+0{,}146\\text{ V}$.",
+        "$0{,}000\\text{ V}$.",
+        "$-0{,}146\\text{ V}$.",
+        "$+0{,}660\\text{ V}$."
+      ],
+      "answer": 0,
+      "explain": "$E^\\circ_{\\text{pin}} = (-0{,}257) - (-0{,}403) = +0{,}146\\text{ V}$."
+    },
+    {
+      "type": "short",
+      "question": "[P1 - Câu 16.15] Một pin điện hóa được thiết lập từ hai điện cực tạo bởi hai cặp oxi hóa – khử là $\\text{M}^{2+}/\\text{M}$ và $\\text{Ag}^+/\\text{Ag}$. Cho biết $E^\\circ$: $\\text{Fe}^{2+}/\\text{Fe} = -0{,}44\\text{ V}$; $\\text{Ni}^{2+}/\\text{Ni} = -0{,}257\\text{ V}$; $\\text{Sn}^{2+}/\\text{Sn} = -0{,}137\\text{ V}$; $\\text{Cu}^{2+}/\\text{Cu} = +0{,}340\\text{ V}$; $\\text{Ag}^+/\\text{Ag} = +0{,}799\\text{ V}$. Nếu M là một trong các kim loại Fe, Ni, Sn, Cu thì sức điện động chuẩn lớn nhất của pin bằng bao nhiêu volt (V)? (Làm tròn đến hàng phần trăm)",
+      "answer": [
+        "1.24",
+        "1.24v"
+      ],
+      "explain": "$E^\\circ_{\\text{pin}}$ lớn nhất khi $E^\\circ(\\text{M}^{2+}/\\text{M})$ nhỏ nhất $\\Rightarrow$ chọn $\\text{Fe}$ ($-0{,}44\\text{ V}$): $E^\\circ_{\\max} = 0{,}799 - (-0{,}44) = 1{,}239 \\approx 1{,}24\\text{ V}$."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 16.16] Cho các cặp oxi hóa – khử và thế điện cực chuẩn tương ứng: $\\text{Cu}^{2+}/\\text{Cu} = +0{,}34\\text{ V}$; $\\text{Zn}^{2+}/\\text{Zn} = -0{,}762\\text{ V}$; $\\text{Fe}^{2+}/\\text{Fe} = -0{,}44\\text{ V}$; $\\text{Ag}^+/\\text{Ag} = +0{,}799\\text{ V}$. Pin nào dưới đây có sức điện động chuẩn lớn nhất?",
+      "options": [
+        "Pin Zn – Cu.",
+        "Pin Fe – Cu.",
+        "Pin Cu – Ag.",
+        "Pin Fe – Ag."
+      ],
+      "answer": 3,
+      "explain": "Tính từng pin: Zn–Cu $= 1{,}102\\text{ V}$; Fe–Cu $= 0{,}78\\text{ V}$; Cu–Ag $= 0{,}459\\text{ V}$; **Fe–Ag $= 0{,}799 - (-0{,}44) = 1{,}239\\text{ V}$** (lớn nhất trong 4 đáp án)."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 16.17] Cho các thế điện cực chuẩn: $E^\\circ(\\text{Al}^{3+}/\\text{Al}) = -1{,}66\\text{ V}$; $E^\\circ(\\text{Zn}^{2+}/\\text{Zn}) = -0{,}76\\text{ V}$; $E^\\circ(\\text{Pb}^{2+}/\\text{Pb}) = -0{,}13\\text{ V}$; $E^\\circ(\\text{Cu}^{2+}/\\text{Cu}) = +0{,}34\\text{ V}$. Trong các pin sau đây, pin nào có suất điện động chuẩn lớn nhất?",
+      "options": [
+        "Pin Zn – Cu.",
+        "Pin Zn – Pb.",
+        "Pin Al – Zn.",
+        "Pin Pb – Cu."
+      ],
+      "answer": 0,
+      "explain": "**Zn–Cu $= 1{,}10\\text{ V}$**; Zn–Pb $= 0{,}63\\text{ V}$; Al–Zn $= 0{,}90\\text{ V}$; Pb–Cu $= 0{,}47\\text{ V}$."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 16.18] Cho thế điện cực chuẩn của các cặp $\\text{Ag}^+/\\text{Ag}, \\text{Cu}^{2+}/\\text{Cu}, \\text{Pb}^{2+}/\\text{Pb}, \\text{Zn}^{2+}/\\text{Zn}$ lần lượt là $+0{,}80\\text{ V}; +0{,}34\\text{ V}; -0{,}13\\text{ V}; -0{,}76\\text{ V}$. Trong các pin sau, pin nào có suất điện động chuẩn lớn nhất?",
+      "options": [
+        "Pin Pb – Cu.",
+        "Pin Zn – Cu.",
+        "Pin Zn – Ag.",
+        "Pin Pb – Ag."
+      ],
+      "answer": 2,
+      "explain": "Khoảng cách $E^\\circ$ lớn nhất là giữa Zn ($-0{,}76\\text{ V}$) và Ag ($+0{,}80\\text{ V}$) $\\Rightarrow$ **Pin Zn – Ag** ($1{,}56\\text{ V}$)."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 16.19] Cho biết $E^\\circ(\\text{Mg}^{2+}/\\text{Mg}) = -2{,}37\\text{ V}$; $E^\\circ(\\text{Zn}^{2+}/\\text{Zn}) = -0{,}76\\text{ V}$; $E^\\circ(\\text{Pb}^{2+}/\\text{Pb}) = -0{,}13\\text{ V}$ và $E^\\circ(\\text{Cu}^{2+}/\\text{Cu}) = +0{,}34\\text{ V}$. Pin điện hóa có suất điện động chuẩn bằng $1{,}61\\text{ V}$ được cấu tạo bởi hai cặp oxi hóa – khử",
+      "options": [
+        "$\\text{Zn}^{2+}/\\text{Zn}$ và $\\text{Pb}^{2+}/\\text{Pb}$.",
+        "$\\text{Zn}^{2+}/\\text{Zn}$ và $\\text{Cu}^{2+}/\\text{Cu}$.",
+        "$\\text{Pb}^{2+}/\\text{Pb}$ và $\\text{Cu}^{2+}/\\text{Cu}$.",
+        "$\\text{Mg}^{2+}/\\text{Mg}$ và $\\text{Zn}^{2+}/\\text{Zn}$."
+      ],
+      "answer": 3,
+      "explain": "$E^\\circ_{\\text{pin(Mg-Zn)}} = (-0{,}76) - (-2{,}37) = 1{,}61\\text{ V}$."
+    },
+    {
+      "type": "mcq",
+      "question": "[P1 - Câu 16.20] Cho $E^\\circ[\\text{pin(Zn–Cu)}] = 1{,}10\\text{ V}$; $E^\\circ(\\text{Zn}^{2+}/\\text{Zn}) = -0{,}76\\text{ V}$ và $E^\\circ(\\text{Ag}^+/\\text{Ag}) = +0{,}80\\text{ V}$. Suất điện động chuẩn của pin điện hóa $\\text{Cu} - \\text{Ag}$ là",
+      "options": [
+        "$0{,}46\\text{ V}$.",
+        "$0{,}56\\text{ V}$.",
+        "$1{,}14\\text{ V}$.",
+        "$0{,}34\\text{ V}$."
+      ],
+      "answer": 0,
+      "explain": "$E^\\circ(\\text{Cu}^{2+}/\\text{Cu}) = 1{,}10 + (-0{,}76) = +0{,}34\\text{ V} \\Rightarrow E^\\circ_{\\text{pin(Cu-Ag)}} = 0{,}80 - 0{,}34 = 0{,}46\\text{ V}$."
+    },
+    {
+      "type": "short",
+      "question": "[P1 - Câu 16.21] Ở trạng thái chuẩn, pin $\\text{Ni} - \\text{Sn}$ có sức điện động $0{,}12\\text{ V}$, pin $\\text{Zn} - \\text{Cu}$ có sức điện động $1{,}102\\text{ V}$, pin $\\text{Sn} - \\text{Cu}$ có sức điện động $0{,}597\\text{ V}$. Sức điện động chuẩn của pin $\\text{Zn} - \\text{Ni}$ bằng bao nhiêu volt (V, làm tròn đến 2 chữ số sau dấu phẩy)?",
+      "answer": [
+        "0.39",
+        "0.39v",
+        "0.385",
+        "0.385v"
+      ],
+      "explain": "Thứ tự thế điện cực: $\\text{Zn} < \\text{Ni} < \\text{Sn} < \\text{Cu}$. Ta có $E^\\circ_{\\text{Zn-Cu}} = E^\\circ_{\\text{Zn-Ni}} + E^\\circ_{\\text{Ni-Sn}} + E^\\circ_{\\text{Sn-Cu}} \\Rightarrow E^\\circ_{\\text{Zn-Ni}} = 1{,}102 - 0{,}12 - 0{,}597 = 0{,}385 \\approx 0{,}39\\text{ V}$."
+    },
+    {
+      "type": "short",
+      "question": "[P1 - Câu 16.22] Cho pin điện hóa $\\text{Pb} - \\text{Cu}$ có sức điện động chuẩn $E^\\circ[\\text{pin(Pb–Cu)}] = 0{,}47\\text{ V}$, pin $\\text{Zn} - \\text{Cu}$ có sức điện động chuẩn $E^\\circ[\\text{pin(Zn–Cu)}] = 1{,}10\\text{ V}$. Tính sức điện động chuẩn (V) của pin $\\text{Zn} - \\text{Pb}$.",
+      "answer": [
+        "0.63",
+        "0.63v"
+      ],
+      "explain": "$E^\\circ_{\\text{Zn-Pb}} = E^\\circ_{\\text{Zn-Cu}} - E^\\circ_{\\text{Pb-Cu}} = 1{,}10 - 0{,}47 = 0{,}63\\text{ V}$."
+    },
+    {
+      "type": "short",
+      "question": "[P1 - Câu 16.23] Pin $\\text{X} - \\text{Y}$ có sức điện động chuẩn là $1{,}10\\text{ V}$ với hai cặp $\\text{X}^{2+}/\\text{X}$ và $\\text{Y}^{2+}/\\text{Y}$. Pin $\\text{Y} - \\text{Z}$ có sức điện động chuẩn là $0{,}82\\text{ V}$ với hai cặp $\\text{Y}^{2+}/\\text{Y}$ và $\\text{Z}^{2+}/\\text{Z}$. Pin $\\text{X} - \\text{Z}$ có sức điện động chuẩn là bao nhiêu volt (V)? (Làm tròn đến hàng phần trăm)",
+      "answer": [
+        "1.92",
+        "1.92v"
+      ],
+      "explain": "Thứ tự thế điện cực $E^\\circ(\\text{X}) < E^\\circ(\\text{Y}) < E^\\circ(\\text{Z}) \\Rightarrow E^\\circ_{\\text{X-Z}} = 1{,}10 + 0{,}82 = 1{,}92\\text{ V}$."
+    },
+    {
+      "type": "tf",
+      "question": "[P2 - Câu 4.1] Xét pin Galvani tạo bởi hai điện cực kim loại như hình vẽ:<div style='margin:12px 0;text-align:center;'><svg viewBox='0 0 420 210' style='max-width:420px;width:100%;height:auto;background:#ffffff;border-radius:10px;border:1px solid #cbd5e1;padding:6px;' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr41' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M0 0 L10 5 L0 10 z' fill='#1e293b'/></marker></defs><rect x='30' y='95' width='140' height='95' fill='#e2e8f0' opacity='0.65'/><path d='M30 85 L30 190 L170 190 L170 85' fill='none' stroke='#1e3a5f' stroke-width='2.5'/><rect x='250' y='95' width='140' height='95' fill='#e2e8f0' opacity='0.65'/><path d='M250 85 L250 190 L390 190 L390 85' fill='none' stroke='#1e3a5f' stroke-width='2.5'/><rect x='78' y='55' width='24' height='110' fill='#cbd5e1' stroke='#475569' stroke-width='1.5'/><rect x='318' y='55' width='24' height='110' fill='#94a3b8' stroke='#475569' stroke-width='1.5'/><path d='M138 140 L138 78 Q138 68 148 68 L272 68 Q282 68 282 78 L282 140' fill='none' stroke='#64748b' stroke-width='10' stroke-linecap='round'/><path d='M138 140 L138 78 Q138 68 148 68 L272 68 Q282 68 282 78 L282 140' fill='none' stroke='#cbd5e1' stroke-width='5' stroke-linecap='round'/><path d='M90 55 L90 28 L190 28 M230 28 L330 28 L330 55' fill='none' stroke='#64748b' stroke-width='2.5'/><circle cx='210' cy='28' r='19' fill='#ffffff' stroke='#0f172a' stroke-width='2'/><line x1='210' y1='28' x2='222' y2='18' stroke='#0f172a' stroke-width='2' marker-end='url(#arr41)'/><path d='M75 45 Q75 18 115 18 L138 18' fill='none' stroke='#0f172a' stroke-width='2.2' marker-end='url(#arr41)'/><text x='100' y='13' font-family='sans-serif' font-size='14' font-weight='700' fill='#0f172a'>e⁻</text><text x='90' y='74' text-anchor='middle' font-family='sans-serif' font-size='13' font-weight='700' fill='#0f172a'>A</text><text x='330' y='74' text-anchor='middle' font-family='sans-serif' font-size='13' font-weight='700' fill='#0f172a'>E</text><text x='210' y='88' text-anchor='middle' font-family='sans-serif' font-size='13' font-weight='700' fill='#0f172a'>C</text><text x='150' y='182' text-anchor='middle' font-family='sans-serif' font-size='13' font-weight='700' fill='#0f172a'>B</text><text x='272' y='182' text-anchor='middle' font-family='sans-serif' font-size='13' font-weight='700' fill='#0f172a'>D</text></svg></div>",
+      "statements": [
+        {
+          "text": "A là anode, E là cathode, C là cầu muối.",
+          "answer": true
+        },
+        {
+          "text": "Nếu A là $\\text{Zn}$ thì B phải là $\\text{ZnSO}_4$.",
+          "answer": false
+        },
+        {
+          "text": "Nếu C chứa $\\text{KNO}_3$ thì ion $\\text{K}^+$ được chuyển từ C vào D.",
+          "answer": true
+        },
+        {
+          "text": "Chiều dòng điện ở mạch ngoài từ A sang E.",
+          "answer": false
+        }
+      ],
+      "explain": "**a) Đúng:** Electron đi từ A sang E $\\Rightarrow$ A là cực âm (anode), E là cực dương (cathode), C là cầu muối. **b) Sai:** Dung dịch B chỉ cần là muối tan bất kì chứa ion $\\text{Zn}^{2+}$ (như $\\text{Zn(NO}_3)_2$, $\\text{ZnCl}_2$), không bắt buộc là $\\text{ZnSO}_4$. **c) Đúng:** Cation $\\text{K}^+$ di chuyển về phía cathode (ngăn D) để trung hòa điện. **d) Sai:** Chiều dòng điện quy ước ngược chiều dòng electron, tức đi từ **E sang A**."
+    },
+    {
+      "type": "tf",
+      "question": "[P2 - Câu 4.2] Cho pin điện hoá ở điều kiện chuẩn có cấu tạo như sau:<div style='margin:12px 0;text-align:center;'><svg viewBox='0 0 460 220' style='max-width:460px;width:100%;height:auto;background:#ffffff;border-radius:10px;border:1px solid #cbd5e1;padding:6px;' xmlns='http://www.w3.org/2000/svg'><rect x='24' y='110' width='165' height='92' fill='#e2e8f0' opacity='0.6'/><path d='M24 96 L24 202 L189 202 L189 96' fill='none' stroke='#1e3a5f' stroke-width='2.5'/><rect x='271' y='110' width='165' height='92' fill='#e2e8f0' opacity='0.6'/><path d='M271 96 L271 202 L436 202 L436 96' fill='none' stroke='#1e3a5f' stroke-width='2.5'/><rect x='92' y='64' width='12' height='108' rx='4' fill='#64748b' stroke='#1e293b' stroke-width='1.5'/><path d='M345 162 L345 135 Q345 120 358 112 L358 62 L370 62 L370 76 L384 76 L384 85 L370 85 L370 112 Q383 120 383 135 L383 162' fill='#ffffff' fill-opacity='0.8' stroke='#1e293b' stroke-width='1.5'/><line x1='364' y1='26' x2='364' y2='142' stroke='#0f172a' stroke-width='1.8'/><rect x='358' y='138' width='12' height='16' fill='#3b82f6' stroke='#1e3a8a' stroke-width='1.2'/><path d='M148 152 L148 92 Q148 82 158 82 L302 82 Q312 82 312 92 L312 152' fill='none' stroke='#64748b' stroke-width='9' stroke-linecap='round'/><path d='M148 152 L148 92 Q148 82 158 82 L302 82 Q312 82 312 92 L312 152' fill='none' stroke='#cbd5e1' stroke-width='4.5' stroke-linecap='round'/><path d='M98 64 L98 26 L195 26 M265 26 L364 26' fill='none' stroke='#0f172a' stroke-width='2'/><rect x='195' y='12' width='70' height='28' rx='6' fill='#ffffff' stroke='#1e3a5f' stroke-width='2'/><text x='230' y='31' text-anchor='middle' font-family='sans-serif' font-size='13' font-weight='700' fill='#0f172a'>0,76 V</text><text x='62' y='84' font-family='sans-serif' font-size='12' font-weight='600' fill='#0f172a'>Zn(s)</text><text x='32' y='162' font-family='sans-serif' font-size='11' fill='#0f172a'>Zn²⁺(aq)</text><text x='34' y='178' font-family='sans-serif' font-size='11' font-style='italic' fill='#0f172a'>1,0 M</text><text x='230' y='72' text-anchor='middle' font-family='sans-serif' font-size='12' font-style='italic' fill='#0f172a'>Cầu muối</text><text x='388' y='78' font-family='sans-serif' font-size='11' fill='#0f172a'>H₂(g)</text><text x='388' y='92' font-family='sans-serif' font-size='11' fill='#0f172a'>(1 bar)</text><text x='324' y='152' font-family='sans-serif' font-size='11' font-weight='600' fill='#0f172a'>Pt</text><text x='392' y='162' font-family='sans-serif' font-size='11' fill='#0f172a'>H⁺(aq)</text><text x='394' y='178' font-family='sans-serif' font-size='11' font-style='italic' fill='#0f172a'>1,0 M</text></svg></div>",
+      "statements": [
+        {
+          "text": "Sức điện động chuẩn của pin là $0{,}76\\text{ V}$.",
+          "answer": true
+        },
+        {
+          "text": "Tại điện cực âm xảy ra quá trình oxi hoá $\\text{Zn}(s)$ thành ion $\\text{Zn}^{2+}(aq)$.",
+          "answer": true
+        },
+        {
+          "text": "Tại điện cực dương xảy ra quá trình khử ion $\\text{H}^+(aq)$ thành khí $\\text{H}_2(g)$.",
+          "answer": true
+        },
+        {
+          "text": "Phản ứng xảy ra trong pin là: $\\text{H}_2(g) + \\text{Zn}^{2+}(aq) \\rightarrow \\text{Zn}(s) + 2\\text{H}^+(aq)$.",
+          "answer": false
+        }
+      ],
+      "explain": "**a, b, c) Đúng** (vôn kế chỉ $0{,}76\\text{ V}$; $\\text{Zn}$ là anode bị oxi hóa, điện cực hydrogen là cathode xảy ra quá trình khử $\\text{H}^+$). **d) Sai:** Phản ứng đúng trong pin là $\\text{Zn}(s) + 2\\text{H}^+(aq) \\rightarrow \\text{Zn}^{2+}(aq) + \\text{H}_2(g)$."
+    },
+    {
+      "type": "tf",
+      "question": "[P2 - Câu 4.3] Một pin Galvani có cấu tạo như sau:<div style='margin:12px 0;text-align:center;'><svg viewBox='0 0 440 215' style='max-width:440px;width:100%;height:auto;background:#ffffff;border-radius:10px;border:1px solid #cbd5e1;padding:6px;' xmlns='http://www.w3.org/2000/svg'><defs><marker id='arr43' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M0 0 L10 5 L0 10 z' fill='#0f172a'/></marker></defs><rect x='20' y='95' width='400' height='105' fill='#e2e8f0' opacity='0.55'/><path d='M20 82 L20 200 L420 200 L420 82' fill='none' stroke='#1e3a5f' stroke-width='2.5'/><rect x='215' y='95' width='10' height='105' fill='#cbd5e1' stroke='#94a3b8' stroke-width='1' stroke-dasharray='4,3'/><rect x='100' y='62' width='48' height='120' fill='#94a3b8' stroke='#334155' stroke-width='1.5'/><rect x='292' y='62' width='48' height='120' fill='#93c5fd' stroke='#1e3a8a' stroke-width='1.5'/><path d='M124 62 L124 28 L200 28 M240 28 L316 28 L316 62' fill='none' stroke='#64748b' stroke-width='2.5'/><circle cx='220' cy='28' r='20' fill='#ffffff' stroke='#0f172a' stroke-width='2'/><line x1='220' y1='28' x2='233' y2='17' stroke='#0f172a' stroke-width='2' marker-end='url(#arr43)'/><text x='158' y='58' font-family='sans-serif' font-size='13' font-weight='700' fill='#0f172a'>(−)</text><text x='272' y='58' font-family='sans-serif' font-size='13' font-weight='700' fill='#0f172a'>(+)</text><text x='220' y='88' text-anchor='middle' font-family='sans-serif' font-size='12' font-weight='600' fill='#0f172a'>Màng bán thấm</text><text x='124' y='128' text-anchor='middle' font-family='sans-serif' font-size='13' font-weight='700' fill='#0f172a'>Zn(s)</text><text x='316' y='128' text-anchor='middle' font-family='sans-serif' font-size='13' font-weight='700' fill='#0f172a'>Cu(s)</text><text x='28' y='190' font-family='sans-serif' font-size='12' fill='#0f172a'>ZnSO₄(aq)</text><text x='345' y='190' font-family='sans-serif' font-size='12' fill='#0f172a'>CuSO₄(aq)</text></svg></div>Trong đó, màng bán thấm chỉ cho nước và các anion đi qua. Biết thể tích các dung dịch đều là $0{,}50\\text{ L}$ và nồng độ là $1{,}00\\text{ M}$. Cho biết: $E^\\circ_{\\text{Zn}^{2+}/\\text{Zn}} = -0{,}763\\text{ V}$, $E^\\circ_{\\text{Cu}^{2+}/\\text{Cu}} = +0{,}340\\text{ V}$.",
+      "statements": [
+        {
+          "text": "Khối lượng điện cực zinc ($\\text{Zn}$) giảm đúng bằng khối lượng điện cực copper ($\\text{Cu}$) tăng.",
+          "answer": false
+        },
+        {
+          "text": "Nồng độ ion $\\text{SO}_4^{2-}(aq)$ trong dung dịch $\\text{ZnSO}_4$ tăng và trong dung dịch $\\text{CuSO}_4$ giảm dần.",
+          "answer": true
+        },
+        {
+          "text": "Sức điện động chuẩn của pin là $1{,}103\\text{ V}$.",
+          "answer": true
+        },
+        {
+          "text": "Phản ứng chung xảy ra trong pin điện là: $\\text{Zn}(s) + \\text{Cu}^{2+}(aq) \\rightarrow \\text{Zn}^{2+}(aq) + \\text{Cu}(s)$.",
+          "answer": true
+        }
+      ],
+      "explain": "**a) Sai:** Cùng số mol $x$, khối lượng $\\text{Zn}$ giảm $65x$ g còn $\\text{Cu}$ tăng $64x$ g (khác nhau). **b) Đúng:** Anion $\\text{SO}_4^{2-}$ đi qua màng bán thấm từ ngăn $\\text{CuSO}_4$ sang ngăn $\\text{ZnSO}_4$ để cân bằng điện tích. **c) Đúng:** $0{,}340 - (-0{,}763) = 1{,}103\\text{ V}$. **d) Đúng.**"
+    },
+    {
+      "type": "short",
+      "question": "[P3 - Câu 2.1] Cho các thế điện cực chuẩn: $E^\\circ_{\\text{Zn}^{2+}/\\text{Zn}} = -0{,}76\\text{ V}$; $E^\\circ_{\\text{Fe}^{2+}/\\text{Fe}} = -0{,}44\\text{ V}$; $E^\\circ_{\\text{Cu}^{2+}/\\text{Cu}} = +0{,}34\\text{ V}$; $E^\\circ_{\\text{Ag}^+/\\text{Ag}} = +0{,}80\\text{ V}$. Nhúng một thanh $\\text{Zn}$ lần lượt vào các dung dịch $\\text{ZnSO}_4$, $\\text{FeSO}_4$, $\\text{CuSO}_4$ và $\\text{AgNO}_3$. Có bao nhiêu trường hợp xảy ra phản ứng oxi hóa – khử tự diễn biến ở điều kiện chuẩn?",
+      "answer": [
+        "3"
+      ],
+      "explain": "$\\text{Zn}$ ($-0{,}76\\text{ V}$) phản ứng với các dung dịch chứa ion của cặp có $E^\\circ > -0{,}76\\text{ V}$: **$\\text{FeSO}_4, \\text{CuSO}_4, \\text{AgNO}_3$** $\\Rightarrow$ **3 trường hợp**."
+    },
+    {
+      "type": "short",
+      "question": "[P3 - Câu 2.2] Cho $E^\\circ_{\\text{Mg}^{2+}/\\text{Mg}} = -2{,}37\\text{ V}$; $E^\\circ_{\\text{Al}^{3+}/\\text{Al}} = -1{,}66\\text{ V}$; $E^\\circ_{\\text{Zn}^{2+}/\\text{Zn}} = -0{,}76\\text{ V}$; $E^\\circ_{\\text{Fe}^{2+}/\\text{Fe}} = -0{,}44\\text{ V}$; $E^\\circ_{\\text{Cu}^{2+}/\\text{Cu}} = +0{,}34\\text{ V}$. Trong các kim loại $\\text{Mg}, \\text{Al}, \\text{Zn}, \\text{Fe}, \\text{Cu}$, có bao nhiêu kim loại có thể khử ion $\\text{Zn}^{2+}$ thành $\\text{Zn}$ ở điều kiện chuẩn?",
+      "answer": [
+        "2"
+      ],
+      "explain": "Các kim loại có $E^\\circ < -0{,}76\\text{ V}$ là **$\\text{Mg}$ và $\\text{Al}$** $\\Rightarrow$ **2 kim loại**."
+    },
+    {
+      "type": "short",
+      "question": "[P3 - Câu 2.3] Cho $E^\\circ_{\\text{Cu}^{2+}/\\text{Cu}} = +0{,}34\\text{ V}$; $E^\\circ_{\\text{Fe}^{3+}/\\text{Fe}^{2+}} = +0{,}77\\text{ V}$; $E^\\circ_{\\text{Ag}^+/\\text{Ag}} = +0{,}80\\text{ V}$; $E^\\circ_{\\text{Zn}^{2+}/\\text{Zn}} = -0{,}76\\text{ V}$; $E^\\circ_{\\text{Fe}^{2+}/\\text{Fe}} = -0{,}44\\text{ V}$. Cho $\\text{Cu}$ kim loại lần lượt vào các dung dịch $\\text{FeCl}_3$, $\\text{AgNO}_3$, $\\text{ZnSO}_4$ và $\\text{FeSO}_4$. Có bao nhiêu dung dịch phản ứng được với $\\text{Cu}$?",
+      "answer": [
+        "2"
+      ],
+      "explain": "$\\text{Cu}$ ($+0{,}34\\text{ V}$) khử được các ion có $E^\\circ > +0{,}34\\text{ V}$ là **$\\text{Fe}^{3+}$ ($\\text{FeCl}_3$) và $\\text{Ag}^+$ ($\\text{AgNO}_3$)** $\\Rightarrow$ **2 dung dịch**."
+    },
+    {
+      "type": "short",
+      "question": "[P3 - Câu 2.4] Cho $E^\\circ_{\\text{Zn}^{2+}/\\text{Zn}} = -0{,}76\\text{ V}$; $E^\\circ_{\\text{Fe}^{2+}/\\text{Fe}} = -0{,}44\\text{ V}$; $E^\\circ_{\\text{Cu}^{2+}/\\text{Cu}} = +0{,}34\\text{ V}$; $E^\\circ_{\\text{Ag}^+/\\text{Ag}} = +0{,}80\\text{ V}$. Lần lượt cho ba kim loại $\\text{Zn}, \\text{Fe}, \\text{Cu}$ vào từng dung dịch $\\text{FeSO}_4, \\text{CuSO}_4, \\text{AgNO}_3$ (mỗi thí nghiệm thực hiện riêng biệt). Tổng số thí nghiệm có phản ứng oxi hóa – khử xảy ra là bao nhiêu?",
+      "answer": [
+        "6"
+      ],
+      "explain": "$\\text{Zn}$ phản ứng với cả 3 dung dịch (3); $\\text{Fe}$ phản ứng với $\\text{CuSO}_4, \\text{AgNO}_3$ (2); $\\text{Cu}$ phản ứng với $\\text{AgNO}_3$ (1). Tổng $= 3 + 2 + 1 = 6$."
+    },
+    {
+      "type": "short",
+      "question": "[P3 - Câu 2.5] Cho $E^\\circ_{\\text{Fe}^{2+}/\\text{Fe}} = -0{,}44\\text{ V}$; $E^\\circ_{\\text{Pb}^{2+}/\\text{Pb}} = -0{,}13\\text{ V}$; $E^\\circ_{\\text{Cu}^{2+}/\\text{Cu}} = +0{,}34\\text{ V}$; $E^\\circ_{\\text{Ag}^+/\\text{Ag}} = +0{,}80\\text{ V}$; $E^\\circ_{\\text{Zn}^{2+}/\\text{Zn}} = -0{,}76\\text{ V}$. Cho $\\text{Fe}$ kim loại lần lượt vào các dung dịch chứa các ion $\\text{Pb}^{2+}, \\text{Cu}^{2+}, \\text{Ag}^+, \\text{Zn}^{2+}, \\text{Fe}^{2+}$. Có bao nhiêu ion có thể oxi hóa $\\text{Fe}$ thành $\\text{Fe}^{2+}$ ở điều kiện chuẩn?",
+      "answer": [
+        "3"
+      ],
+      "explain": "Các ion thuộc cặp có $E^\\circ > -0{,}44\\text{ V}$ là **$\\text{Pb}^{2+}, \\text{Cu}^{2+}, \\text{Ag}^+$** $\\Rightarrow$ **3 ion**."
+    },
+    {
+      "type": "short",
+      "question": "[P3 - Câu 2.6] Cho $E^\\circ_{\\text{Mg}^{2+}/\\text{Mg}} = -2{,}37\\text{ V}$; $E^\\circ_{\\text{Zn}^{2+}/\\text{Zn}} = -0{,}76\\text{ V}$; $E^\\circ_{\\text{Fe}^{2+}/\\text{Fe}} = -0{,}44\\text{ V}$; $E^\\circ_{\\text{Cu}^{2+}/\\text{Cu}} = +0{,}34\\text{ V}$; $E^\\circ_{\\text{Ag}^+/\\text{Ag}} = +0{,}80\\text{ V}$. Lần lượt cho bốn kim loại $\\text{Mg}, \\text{Zn}, \\text{Fe}, \\text{Cu}$ vào từng dung dịch $\\text{ZnSO}_4, \\text{FeSO}_4, \\text{CuSO}_4, \\text{AgNO}_3$ (mỗi thí nghiệm riêng). Tổng số thí nghiệm xảy ra phản ứng là bao nhiêu?",
+      "answer": [
+        "10"
+      ],
+      "explain": "$\\text{Mg}$ (4), $\\text{Zn}$ (3), $\\text{Fe}$ (2), $\\text{Cu}$ (1) $\\Rightarrow$ Tổng $= 4 + 3 + 2 + 1 = 10$."
+    },
+    {
+      "type": "short",
+      "question": "[P3 - Câu 2.7] Cho bốn cặp oxi hóa – khử: $\\text{Zn}^{2+}/\\text{Zn}$ ($-0{,}76\\text{ V}$), $\\text{Fe}^{2+}/\\text{Fe}$ ($-0{,}44\\text{ V}$), $\\text{Ni}^{2+}/\\text{Ni}$ ($-0{,}25\\text{ V}$), $\\text{Cu}^{2+}/\\text{Cu}$ ($+0{,}34\\text{ V}$). Lần lượt cho mỗi kim loại vào dung dịch muối chứa ion của ba kim loại còn lại. Có tất cả bao nhiêu phản ứng oxi hóa – khử tự xảy ra?",
+      "answer": [
+        "6"
+      ],
+      "explain": "$\\text{Zn}$ (3), $\\text{Fe}$ (2), $\\text{Ni}$ (1), $\\text{Cu}$ (0) $\\Rightarrow$ Tổng $= 3 + 2 + 1 + 0 = 6$ (tương đương $C_4^2 = 6$)."
+    },
+    {
+      "type": "short",
+      "question": "[P3 - Câu 2.8] Kim loại X có $E^\\circ_{\\text{X}^{2+}/\\text{X}} = -0{,}25\\text{ V}$. Cho X lần lượt vào các dung dịch chứa $\\text{Zn}^{2+}$ ($-0{,}76\\text{ V}$), $\\text{Fe}^{2+}$ ($-0{,}44\\text{ V}$), $\\text{Cu}^{2+}$ ($+0{,}34\\text{ V}$) và $\\text{Ag}^+$ ($+0{,}80\\text{ V}$). Có bao nhiêu dung dịch phản ứng được với X?",
+      "answer": [
+        "2"
+      ],
+      "explain": "X phản ứng với các ion có $E^\\circ > -0{,}25\\text{ V}$ gồm **$\\text{Cu}^{2+}$ và $\\text{Ag}^+$** $\\Rightarrow$ **2 dung dịch**."
+    },
+    {
+      "type": "short",
+      "question": "[P3 - Câu 2.9] Cho các kim loại $\\text{Mg}, \\text{Zn}, \\text{Fe}, \\text{Sn}, \\text{Cu}$ với $E^\\circ$ tương ứng của các cặp $\\text{M}^{2+}/\\text{M}$ lần lượt là $-2{,}37; -0{,}76; -0{,}44; -0{,}14; +0{,}34\\text{ V}$. Biết $E^\\circ_{2\\text{H}^+/\\text{H}_2} = 0{,}00\\text{ V}$. Có bao nhiêu kim loại vừa phản ứng được với dung dịch $\\text{HCl}$ loãng vừa phản ứng được với dung dịch $\\text{CuSO}_4$?",
+      "answer": [
+        "4"
+      ],
+      "explain": "Để vừa khử được $\\text{H}^+$ ($0{,}00\\text{ V}$) vừa khử được $\\text{Cu}^{2+}$ ($+0{,}34\\text{ V}$), kim loại cần có $E^\\circ < 0{,}00\\text{ V}$: gồm **$\\text{Mg}, \\text{Zn}, \\text{Fe}, \\text{Sn}$** $\\Rightarrow$ **4 kim loại**."
+    },
+    {
+      "type": "short",
+      "question": "[P3 - Câu 2.10] Cho $\\text{Fe}$ ($E^\\circ_{\\text{Fe}^{2+}/\\text{Fe}} = -0{,}44\\text{ V}$) lần lượt vào các dung dịch chứa $\\text{Ag}^+/\\text{Ag}$ ($+0{,}80\\text{ V}$), $\\text{Fe}^{3+}/\\text{Fe}^{2+}$ ($+0{,}77\\text{ V}$), $\\text{Cu}^{2+}/\\text{Cu}$ ($+0{,}34\\text{ V}$), $\\text{H}^+/\\text{H}_2$ ($0{,}00\\text{ V}$) và $\\text{Zn}^{2+}/\\text{Zn}$ ($-0{,}76\\text{ V}$). Có bao nhiêu trường hợp xảy ra phản ứng oxi hóa – khử?",
+      "answer": [
+        "4"
+      ],
+      "explain": "$\\text{Fe}$ ($-0{,}44\\text{ V}$) phản ứng với **$\\text{Ag}^+, \\text{Fe}^{3+}, \\text{Cu}^{2+}, \\text{H}^+$** (4 trường hợp; không phản ứng với $\\text{Zn}^{2+}$)."
+    },
+    {
+      "type": "short",
+      "question": "[P3 - Câu 4.1] Pin $\\text{X} - \\text{Y}$ có sức điện động chuẩn $0{,}74\\text{ V}$; pin $\\text{Y} - \\text{Z}$ có sức điện động chuẩn $0{,}58\\text{ V}$. Tính sức điện động chuẩn (V) của pin $\\text{X} - \\text{Z}$.",
+      "answer": [
+        "1.32",
+        "1.32v"
+      ],
+      "explain": "Thứ tự $E^\\circ(\\text{X}) < E^\\circ(\\text{Y}) < E^\\circ(\\text{Z}) \\Rightarrow E^\\circ_{\\text{X-Z}} = 0{,}74 + 0{,}58 = 1{,}32\\text{ V}$."
+    },
+    {
+      "type": "short",
+      "question": "[P3 - Câu 4.2] Pin $\\text{Fe} - \\text{Cu}$ có sức điện động chuẩn $0{,}78\\text{ V}$; pin $\\text{Zn} - \\text{Cu}$ có sức điện động chuẩn $1{,}10\\text{ V}$. Tính sức điện động chuẩn (V) của pin $\\text{Zn} - \\text{Fe}$.",
+      "answer": [
+        "0.32",
+        "0.32v"
+      ],
+      "explain": "$E^\\circ_{\\text{Zn-Fe}} = E^\\circ_{\\text{Zn-Cu}} - E^\\circ_{\\text{Fe-Cu}} = 1{,}10 - 0{,}78 = 0{,}32\\text{ V}$."
+    },
+    {
+      "type": "short",
+      "question": "[P3 - Câu 4.3] Cho các sức điện động chuẩn: $E^\\circ_{\\text{pin(T–M)}} = 0{,}52\\text{ V}$; $E^\\circ_{\\text{pin(X–M)}} = 1{,}98\\text{ V}$; $E^\\circ_{\\text{pin(Y–Z)}} = 0{,}28\\text{ V}$; $E^\\circ_{\\text{pin(Z–T)}} = 0{,}35\\text{ V}$. Tính $E^\\circ_{\\text{pin(X–Y)}}$ (V).",
+      "answer": [
+        "0.83",
+        "0.83v"
+      ],
+      "explain": "Thứ tự thế điện cực: $\\text{X} < \\text{Y} < \\text{Z} < \\text{T} < \\text{M}$. Ta có $E^\\circ_{\\text{X-M}} = E^\\circ_{\\text{X-Y}} + E^\\circ_{\\text{Y-Z}} + E^\\circ_{\\text{Z-T}} + E^\\circ_{\\text{T-M}} \\Rightarrow E^\\circ_{\\text{X-Y}} = 1{,}98 - (0{,}28 + 0{,}35 + 0{,}52) = 0{,}83\\text{ V}$."
+    },
+    {
+      "type": "short",
+      "question": "[P3 - Câu 4.4] Pin $\\text{A} - \\text{C}$ có sức điện động chuẩn $1{,}25\\text{ V}$; pin $\\text{B} - \\text{C}$ có sức điện động chuẩn $0{,}62\\text{ V}$. Tính sức điện động chuẩn (V) của pin $\\text{A} - \\text{B}$.",
+      "answer": [
+        "0.63",
+        "0.63v"
+      ],
+      "explain": "$E^\\circ_{\\text{A-B}} = E^\\circ_{\\text{A-C}} - E^\\circ_{\\text{B-C}} = 1{,}25 - 0{,}62 = 0{,}63\\text{ V}$."
+    },
+    {
+      "type": "short",
+      "question": "[P3 - Câu 4.5] Cho $E^\\circ_{\\text{pin(M–N)}} = 0{,}36\\text{ V}$; $E^\\circ_{\\text{pin(N–P)}} = 0{,}47\\text{ V}$; $E^\\circ_{\\text{pin(P–Q)}} = 0{,}29\\text{ V}$. Tính $E^\\circ_{\\text{pin(M–Q)}}$ (V).",
+      "answer": [
+        "1.12",
+        "1.12v"
+      ],
+      "explain": "$E^\\circ_{\\text{M-Q}} = 0{,}36 + 0{,}47 + 0{,}29 = 1{,}12\\text{ V}$."
+    },
+    {
+      "type": "short",
+      "question": "[P3 - Câu 4.6] Cho $E^\\circ_{\\text{pin(R–S)}} = 0{,}44\\text{ V}$; $E^\\circ_{\\text{pin(T–S)}} = 1{,}32\\text{ V}$; $E^\\circ_{\\text{pin(U–R)}} = 0{,}55\\text{ V}$. Tính $E^\\circ_{\\text{pin(T–U)}}$ (V).",
+      "answer": [
+        "0.33",
+        "0.33v"
+      ],
+      "explain": "Thứ tự thế điện cực: $\\text{T} < \\text{U} < \\text{R} < \\text{S}$. Suy ra $E^\\circ_{\\text{T-U}} = E^\\circ_{\\text{T-S}} - E^\\circ_{\\text{U-R}} - E^\\circ_{\\text{R-S}} = 1{,}32 - 0{,}55 - 0{,}44 = 0{,}33\\text{ V}$."
+    }
+  ]
+}
