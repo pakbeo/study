@@ -1,0 +1,320 @@
+{
+  "title": "Sinh 12 — Ôn tập HK1 (Phần 2: Bài 11 – Bài 13)",
+  "description": "33 câu hỏi đầy đủ 3 dạng (Trắc nghiệm 4 lựa chọn, Đúng/Sai, Trả lời ngắn) thuộc Bài 11, 12, 13.",
+  "questions": [
+    {
+      "type": "mcq",
+      "question": "[Bài 11 - P.I] Cơ sở tế bào học của hiện tượng liên kết gene hoàn toàn là",
+      "options": [
+        "các gene quy định các tính trạng nằm trên cùng một nhiễm sắc thể và không xảy ra trao đổi chéo giữa chúng.",
+        "các gene nằm trên các cặp nhiễm sắc thể tương đồng khác nhau.",
+        "sự trao đổi đoạn giữa hai nhiễm sắc thể không tương đồng.",
+        "sự phân li độc lập của các cặp nhiễm sắc thể trong giảm phân I."
+      ],
+      "answer": 0,
+      "explain": "Liên kết gene hoàn toàn xảy ra khi các gene nằm **trên cùng một NST và không xảy ra trao đổi chéo** giữa chúng trong giảm phân."
+    },
+    {
+      "type": "mcq",
+      "question": "[Bài 11 - P.I] Trong thí nghiệm của Morgan, phép lai phân tích ruồi đực $F_1$ cho kết quả khác với phép lai phân tích ruồi cái $F_1$. Nguyên nhân của hiện tượng trên là",
+      "options": [
+        "Ruồi giấm đực và ruồi giấm cái $F_1$ xảy ra hiện tượng hoán vị với tần số khác nhau.",
+        "Sự biểu hiện tính trạng màu sắc thân và kích thước cánh ở ruồi giấm phụ thuộc vào giới tính.",
+        "Gene quy định tính trạng màu sắc thân và kích thước cánh nằm trên NST giới tính.",
+        "Hiện tượng hoán vị gene ở ruồi giấm chỉ xảy ra ở một giới."
+      ],
+      "answer": 3,
+      "explain": "Ở ruồi giấm, **hoán vị gene chỉ xảy ra ở giới cái**, không xảy ra ở giới đực."
+    },
+    {
+      "type": "mcq",
+      "question": "[Bài 11 - P.I] Vì sao phép lai phân tích trong thí nghiệm của Morgan giúp dễ dàng phát hiện các giao tử tái tổ hợp?",
+      "options": [
+        "Phép lai phân tích ít tạo biến dị tổ hợp.",
+        "Kết quả đời con phụ thuộc vào tỉ lệ giao tử của cơ thể được lai phân tích.",
+        "Đời con chỉ biểu hiện các kiểu hình tái tổ hợp.",
+        "Đời con chỉ biểu hiện các kiểu hình lặn."
+      ],
+      "answer": 1,
+      "explain": "Cơ thể đồng hợp lặn chỉ tạo 1 loại giao tử lặn nên tỉ lệ kiểu hình đời con phản ánh trực tiếp **tỉ lệ các loại giao tử của cơ thể đem lai phân tích**."
+    },
+    {
+      "type": "mcq",
+      "question": "[Bài 11 - P.I] Cho cơ thể có kiểu gene $\\frac{AB}{ab}$ giảm phân bình thường xảy ra hoán vị gene với tần số $f = 20\\%$. Tỉ lệ loại giao tử liên kết $AB$ được tạo ra là",
+      "options": ["10%.", "20%.", "40%.", "80%."],
+      "answer": 2,
+      "explain": "$AB$ là giao tử liên kết nên có tỉ lệ $\\frac{1 - f}{2} = \\frac{1 - 0{,}2}{2} = 0{,}4 = 40\\%$."
+    },
+    {
+      "type": "mcq",
+      "question": "[Bài 11 - P.I] Trên một nhiễm sắc thể của ruồi giấm, xét ba gene $A, B, C$ theo đúng trật tự tuyến tính. Biết tần số hoán vị gene giữa $A$ và $B$ là $12\\%$, giữa $B$ và $C$ là $18\\%$. Khoảng cách trên bản đồ di truyền giữa hai gene $A$ và $C$ là",
+      "options": ["6 cM.", "15 cM.", "30 cM.", "36 cM."],
+      "answer": 2,
+      "explain": "Do 3 gene xếp theo đúng trật tự $A - B - C$ nên khoảng cách $d(A, C) = d(A, B) + d(B, C) = 12 + 18 = 30\\text{ cM}$."
+    },
+    {
+      "type": "mcq",
+      "question": "[Bài 11 - P.I] Quá trình giảm phân bình thường ở cơ thể dị hợp tử về 2 cặp gene ($A, a$ và $B, b$) đã tạo ra 4 loại giao tử, trong đó loại giao tử $AB$ chiếm $10\\%$. Theo lí thuyết, kiểu gene của cơ thể này và khoảng cách giữa 2 gene đang xét là",
+      "options": [
+        "$\\frac{Ab}{aB}$ và $10\\text{ cM}$.",
+        "$\\frac{AB}{ab}$ và $10\\text{ cM}$.",
+        "$\\frac{Ab}{aB}$ và $20\\text{ cM}$.",
+        "$\\frac{AB}{ab}$ và $20\\text{ cM}$."
+      ],
+      "answer": 2,
+      "explain": "Vì giao tử $AB = 10\\% < 25\\%$ nên $AB$ là giao tử hoán vị $\\Rightarrow$ kiểu gene dị hợp chéo $\\frac{Ab}{aB}$ và tần số hoán vị $f = 2 \\times 10\\% = 20\\%$ (tương ứng khoảng cách $20\\text{ cM}$)."
+    },
+    {
+      "type": "tf",
+      "question": "[Bài 11 - P.II] Khi phân tích thí nghiệm của T.H. Morgan về liên kết gene và hoán vị gene ở ruồi giấm, mỗi nhận định sau đây là Đúng hay Sai?",
+      "statements": [
+        { "text": "Ở ruồi giấm, hoán vị gene chỉ xảy ra ở giới cái mà không xảy ra ở giới đực.", "answer": true },
+        { "text": "Khi lai phân tích ruồi đực $F_1$ dị hợp hai cặp gene ($\\frac{BV}{bv} \\times \\frac{bv}{bv}$), đời con chỉ thu được 2 loại kiểu hình với tỉ lệ $1 : 1$.", "answer": true },
+        { "text": "Tần số hoán vị gene luôn lớn hơn hoặc bằng $50\\%$ vì sự trao đổi chéo xảy ra ở tất cả các tế bào sinh dục.", "answer": false },
+        { "text": "Số nhóm gene liên kết ở mỗi loài sinh vật thường bằng số nhiễm sắc thể trong bộ đơn bội ($n$) của loài đó.", "answer": true }
+      ],
+      "explain": "**a, b, d) Đúng.** **c) Sai:** Tần số hoán vị gene luôn **không vượt quá $50\\%$** ($f \\le 50\\%$) vì trao đổi chéo chỉ diễn ra giữa 2 trong 4 chromatid và không xảy ra ở tất cả các tế bào."
+    },
+    {
+      "type": "tf",
+      "question": "[Bài 11 - P.II] Về bản đồ di truyền và tần số hoán vị gene, mỗi phát biểu sau đây là Đúng hay Sai?",
+      "statements": [
+        { "text": "Bản đồ di truyền là sơ đồ phân bố các gene trên các nhiễm sắc thể của một loài.", "answer": true },
+        { "text": "Đơn vị đo khoảng cách giữa các gene trên bản đồ di truyền là centiMorgan (cM), với $1\\text{ cM}$ tương ứng với $1\\%$ tần số hoán vị gene.", "answer": true },
+        { "text": "Hai gene nằm càng gần nhau trên cùng một nhiễm sắc thể thì lực liên kết càng yếu, tần số hoán vị gene càng lớn.", "answer": false },
+        { "text": "Việc lập bản đồ di truyền giúp các nhà chọn giống dự đoán trước tính chất di truyền của các tính trạng và rút ngắn thời gian chọn tạo giống mới.", "answer": true }
+      ],
+      "explain": "**a, b, d) Đúng.** **c) Sai:** Hai gene nằm càng gần nhau thì lực liên kết **càng mạnh** và tần số hoán vị gene **càng nhỏ**."
+    },
+    {
+      "type": "tf",
+      "question": "[Bài 11 - P.II] Xét hai cặp gene $A, a$ và $B, b$ cùng nằm trên một cặp nhiễm sắc thể tương đồng. Mỗi phát biểu sau đây là Đúng hay Sai?",
+      "statements": [
+        { "text": "Cơ thể dị hợp đều có kiểu gene $\\frac{AB}{ab}$, còn cơ thể dị hợp chéo có kiểu gene $\\frac{Ab}{aB}$.", "answer": true },
+        { "text": "Nếu xảy ra hoán vị gene với tần số $f$, cơ thể $\\frac{Ab}{aB}$ tạo ra hai loại giao tử liên kết là $Ab$ và $aB$ với tỉ lệ mỗi loại bằng $(1 - f)/2$.", "answer": true },
+        { "text": "Nếu không có hoán vị gene, cơ thể $\\frac{AB}{ab}$ giảm phân bình thường tạo ra 4 loại giao tử với tỉ lệ bằng nhau.", "answer": false },
+        { "text": "Sự trao đổi chéo giữa hai chromatid cùng nguồn (hai chromatid chị em) trong cặp nhiễm sắc thể kép tương đồng tạo ra các giao tử hoán vị.", "answer": false }
+      ],
+      "explain": "**a, b) Đúng.** **c) Sai:** Không có hoán vị thì $\\frac{AB}{ab}$ chỉ tạo **2 loại giao tử** ($AB, ab$) với tỉ lệ $1:1$. **d) Sai:** Phải là trao đổi chéo giữa hai chromatid **khác nguồn (không chị em)** mới tạo giao tử hoán vị."
+    },
+    {
+      "type": "short",
+      "question": "[Bài 11 - P.III] Một cơ thể thực vật có kiểu gene $\\frac{Ab}{aB}$ tiến hành giảm phân bình thường với tần số hoán vị gene là $32\\%$. Tỉ lệ loại giao tử mang hai allele trội ($AB$) được tạo ra là bao nhiêu phần trăm?",
+      "answer": ["16", "16%"],
+      "explain": "Với kiểu gene $\\frac{Ab}{aB}$, giao tử $AB$ là giao tử hoán vị nên có tỉ lệ $= \\frac{f}{2} = \\frac{32\\%}{2} = 16\\%$."
+    },
+    {
+      "type": "short",
+      "question": "[Bài 11 - P.III] Một cơ thể có kiểu gene $\\frac{AB}{ab}$. Quá trình giảm phân tạo giao tử đã tạo ra giao tử $Ab$ chiếm tỉ lệ $5\\%$. Theo lí thuyết, tần số hoán vị gene là bao nhiêu phần trăm?",
+      "answer": ["10", "10%"],
+      "explain": "$Ab$ là giao tử hoán vị nên tần số hoán vị $f = 2 \\times 5\\% = 10\\%$."
+    },
+    {
+      "type": "short",
+      "question": "[Bài 11 - P.III] Một cơ thể có kiểu gene $\\frac{Mn}{mN}$. Quá trình giảm phân tạo giao tử $MN$ và $mN$ với tổng tỉ lệ là bao nhiêu? (Thể hiện đáp án dưới dạng số thập phân, làm tròn đến 1 chữ số sau dấu phẩy)",
+      "answer": ["0.5"],
+      "explain": "Giao tử $MN$ (hoán vị) chiếm $\\frac{f}{2}$, giao tử $mN$ (liên kết) chiếm $\\frac{1-f}{2}$. Tổng tỉ lệ $= \\frac{f}{2} + \\frac{1-f}{2} = 0{,}5$ (dù có hay không có hoán vị)."
+    },
+    {
+      "type": "mcq",
+      "question": "[Bài 12 - P.I] Những biến đổi làm thay đổi cấu trúc hoặc số lượng nhiễm sắc thể trong tế bào được gọi là",
+      "options": ["đột biến gene.", "đột biến nhiễm sắc thể.", "thường biến.", "biến dị tổ hợp."],
+      "answer": 1,
+      "explain": "Đột biến làm thay đổi cấu trúc hoặc số lượng NST gọi là **đột biến nhiễm sắc thể**."
+    },
+    {
+      "type": "mcq",
+      "question": "[Bài 12 - P.I] Dạng đột biến cấu trúc nhiễm sắc thể nào sau đây làm một đoạn nhiễm sắc thể bị đứt ra, quay ngược $180^\\circ$ rồi nối lại vào vị trí cũ?",
+      "options": ["Mất đoạn.", "Lặp đoạn.", "Đảo đoạn.", "Chuyển đoạn."],
+      "answer": 2,
+      "explain": "Đoạn NST bị đứt, quay ngược $180^\\circ$ rồi gắn lại vị trí cũ là **đảo đoạn**."
+    },
+    {
+      "type": "mcq",
+      "question": "[Bài 12 - P.I] Thể đột biến mà trong tế bào sinh dưỡng có sự tăng lên một số nguyên lần bộ nhiễm sắc thể đơn bội của một loài ($3n, 4n, 5n, ...$) được gọi là",
+      "options": ["thể lệch bội.", "thể tự đa bội.", "thể dị đa bội.", "thể khảm."],
+      "answer": 1,
+      "explain": "Tăng một số nguyên lần bộ NST đơn bội của **cùng một loài** (lớn hơn $2n$) gọi là **thể tự đa bội**."
+    },
+    {
+      "type": "mcq",
+      "question": "[Bài 12 - P.I] Dạng đột biến cấu trúc nhiễm sắc thể nào sau đây thường được ứng dụng để loại bỏ khỏi nhiễm sắc thể những gene không mong muốn ở một số giống cây trồng?",
+      "options": [
+        "Mất đoạn nhỏ.",
+        "Lặp đoạn lớn.",
+        "Chuyển đoạn giữa các nhiễm sắc thể không tương đồng.",
+        "Đảo đoạn chứa tâm động."
+      ],
+      "answer": 0,
+      "explain": "**Mất đoạn nhỏ** ít ảnh hưởng sức sống và được ứng dụng để loại bỏ các gene không mong muốn."
+    },
+    {
+      "type": "mcq",
+      "question": "[Bài 12 - P.I] Phát biểu nào sau đây đúng về cơ chế phát sinh đột biến cấu trúc nhiễm sắc thể?",
+      "options": [
+        "NST bị đứt gãy rồi tái cấu trúc bất thường hoặc rối loạn trao đổi chéo NST.",
+        "NST nhân đôi nhưng không phân li trong quá trình phân bào.",
+        "NST phân li độc lập trong quá trình giảm phân tạo giao tử.",
+        "Sự bắt cặp nhầm của các nucleotide trong quá trình tái bản DNA."
+      ],
+      "answer": 0,
+      "explain": "Đột biến cấu trúc NST phát sinh do **NST bị đứt gãy rồi tái cấu trúc bất thường hoặc do trao đổi chéo không cân/rối loạn trao đổi chéo**. (Ý B là đột biến số lượng NST, ý D là đột biến gene)."
+    },
+    {
+      "type": "mcq",
+      "question": "[Bài 12 - P.I] Trong hình thành loài nhờ cơ chế lai xa và đa bội hóa, lúa mì *Triticum monococcum* (hệ gene $AA, 2n = 14$) lai với lúa mì hoang dại *Aegilops speltoides* (hệ gene $BB, 2n = 14$) được con lai (hệ gene $AB, 2n = 14$), bị bất thụ; gấp đôi bộ NST của lúa lai tạo lúa mì *Triticum dicoccum* (hệ gene $AABB, 4n = 28$). Lúa mì *Triticum dicoccum* được gọi là",
+      "options": ["thể dị đa bội.", "thể tam bội.", "thể lục bội.", "thể đa bội chẵn."],
+      "answer": 0,
+      "explain": "Cơ thể mang bộ NST lưỡng bội của hai loài khác nhau ($AABB$) hình thành qua lai xa và đa bội hóa gọi là **thể dị đa bội** (song nhị bội)."
+    },
+    {
+      "type": "mcq",
+      "question": "[Bài 12 - P.I] Để tăng năng suất cây trồng người ta có thể tạo ra các giống cây tam bội. Có bao nhiêu loài cây sau đây phù hợp nhất cho việc tạo giống theo phương pháp đa bội đó?<br>(1) Ngô.   (2) Đậu tương.   (3) Củ cải đường.   (4) Lúa đại mạch.<br>(5) Dưa hấu.   (6) Nho.   (7) Ổi.   (8) Dâu tằm.",
+      "options": ["3", "4", "5", "6"],
+      "answer": 2,
+      "explain": "Cây tam bội ($3n$) thường bất thụ, không hạt nên chỉ phù hợp với cây thu hoạch quả không hạt hoặc cơ quan sinh dưỡng: **(3) Củ cải đường, (5) Dưa hấu, (6) Nho, (7) Ổi, (8) Dâu tằm** $\\rightarrow$ **5 loài**. Không áp dụng cho cây lấy hạt (ngô, đậu tương, lúa đại mạch)."
+    },
+    {
+      "type": "mcq",
+      "question": "[Bài 12 - P.I] Các cơ thể lai xa thường bất thụ, nguyên nhân chủ yếu là do",
+      "options": [
+        "không có sự tương hợp về cấu tạo cơ quan sinh sản với các cá thể cùng loài.",
+        "bộ NST của bố và mẹ có số lượng NST khác nhau.",
+        "cơ thể bố và mẹ mang các allele khác nhau của cùng 1 gene.",
+        "cơ thể lai xa không thực hiện được quá trình giảm phân do không có cặp NST tương đồng."
+      ],
+      "answer": 3,
+      "explain": "Con lai xa mang 2 bộ NST đơn bội của 2 loài khác nhau nên **không có cặp NST tương đồng**, dẫn đến không thể tiếp hợp và giảm phân bình thường."
+    },
+    {
+      "type": "mcq",
+      "question": "[Bài 12 - P.I] Trường hợp nào sau đây có thể tạo ra hợp tử phát triển thành người mang hội chứng Down?",
+      "options": [
+        "Giao tử mang hai NST số 23 kết hợp với giao tử bình thường.",
+        "Giao tử mang hai NST số 21 kết hợp với giao tử bình thường.",
+        "Giao tử không chứa NST số 21 kết hợp với giao tử bình thường.",
+        "Giao tử chứa nhiễm sắc thể số 22 mất đoạn kết hợp với giao tử bình thường."
+      ],
+      "answer": 1,
+      "explain": "Người mắc hội chứng Down là thể ba ở cặp NST số 21 (có **3 NST số 21**), hình thành khi **giao tử mang hai NST số 21** thụ tinh với giao tử bình thường mang 1 NST số 21."
+    },
+    {
+      "type": "tf",
+      "question": "[Bài 12 - P.II] Khi tìm hiểu về các dạng đột biến cấu trúc nhiễm sắc thể và ví dụ minh họa, mỗi phát biểu sau đây là Đúng hay Sai?",
+      "statements": [
+        { "text": "Ở người, mất một đoạn vai ngắn của NST số 5 gây ra hội chứng tiếng mèo kêu.", "answer": true },
+        { "text": "Đột biến lặp đoạn ở ruồi giấm làm giảm số lượng mắt đơn dẫn đến mắt nhỏ hơn bình thường.", "answer": true },
+        { "text": "Đảo đoạn nhiễm sắc thể luôn làm tăng gấp đôi số lượng gene trên nhiễm sắc thể đó.", "answer": false },
+        { "text": "Chuyển đoạn NST có thể xảy ra trên cùng một NST hoặc giữa các NST không tương đồng.", "answer": true }
+      ],
+      "explain": "**a, b, d) Đúng.** **c) Sai:** Đảo đoạn chỉ thay đổi trật tự sắp xếp của các gene, **không làm thay đổi số lượng gene** trên NST."
+    },
+    {
+      "type": "tf",
+      "question": "[Bài 12 - P.II] Khi tìm hiểu về các dạng đột biến số lượng nhiễm sắc thể, mỗi nhận định sau đây là Đúng hay Sai?",
+      "statements": [
+        { "text": "Lệch bội là sự thay đổi số lượng nhiễm sắc thể chỉ xảy ra ở một hoặc một số cặp nhiễm sắc thể tương đồng.", "answer": true },
+        { "text": "Người mắc hội chứng Turner có bộ nhiễm sắc thể giới tính là $XO$ ($2n - 1 = 45$).", "answer": true },
+        { "text": "Cây lúa mì hiện đại (*Triticum aestivum*) mang bộ nhiễm sắc thể lục bội ($6n = 42$) được hình thành qua con đường lai xa và đa bội hóa (dị đa bội).", "answer": true },
+        { "text": "Thể tam bội ($3n$) thường được tạo ra để sản xuất các giống cây ăn quả không hạt như dưa hấu không hạt, nho không hạt.", "answer": true }
+      ],
+      "explain": "Cả **4 nhận định đều Đúng** theo lý thuyết về lệch bội, tự đa bội và dị đa bội."
+    },
+    {
+      "type": "tf",
+      "question": "[Bài 12 - P.II] Khi nói về khái niệm và phân loại đột biến NST, mỗi phát biểu sau đây là Đúng hay Sai?",
+      "statements": [
+        { "text": "Đột biến NST gồm hai nhóm lớn là đột biến cấu trúc NST và đột biến số lượng NST.", "answer": true },
+        { "text": "Đột biến cấu trúc NST có 4 dạng cơ bản: mất đoạn, lặp đoạn, đảo đoạn và chuyển đoạn.", "answer": true },
+        { "text": "Thể đa bội lẻ ($3n, 5n$) thường có khả năng sinh sản hữu tính bình thường và cho nhiều hạt hơn.", "answer": false },
+        { "text": "Các tác nhân lí, hóa học trong môi trường như tia phóng xạ, hóa chất colchicine có thể gây ra đột biến NST.", "answer": true }
+      ],
+      "explain": "**a, b, d) Đúng.** **c) Sai:** Thể đa bội lẻ ($3n, 5n$) thường **bất thụ** (không có khả năng sinh sản hữu tính bình thường) nên tạo quả không hạt."
+    },
+    {
+      "type": "tf",
+      "question": "[Bài 12 - P.II] Phân tích tác hại và hậu quả của một số dạng đột biến cấu trúc NST đối với sinh vật, mỗi nhận định sau đây là Đúng hay Sai?",
+      "statements": [
+        { "text": "Mất đoạn lớn ở NST thường gây chết hoặc giảm sức sống nghiêm trọng vì làm mất nhiều gene thiết yếu của cơ thể.", "answer": true },
+        { "text": "Chuyển đoạn tương hỗ giữa NST số 9 và số 22 ở người có thể gây ra bệnh ung thư máu ác tính.", "answer": true },
+        { "text": "Đảo đoạn NST có thể làm giảm khả năng sinh sản của thể đột biến do tạo ra các giao tử mang NST mất đoạn hoặc lặp đoạn nếu có trao đổi chéo xảy ra trong vùng đảo đoạn.", "answer": true },
+        { "text": "Tất cả các đột biến cấu trúc NST đều có hại và không bao giờ đóng vai trò gì trong quá trình tiến hóa hình thành loài mới.", "answer": false }
+      ],
+      "explain": "**a, b, c) Đúng.** **d) Sai:** Đột biến cấu trúc NST cung cấp nguồn nguyên liệu cho tiến hóa; đặc biệt đảo đoạn và chuyển đoạn góp phần tạo cách li sinh sản và hình thành loài mới."
+    },
+    {
+      "type": "tf",
+      "question": "[Bài 12 - P.II] Bộ nhiễm sắc thể (NST) của một loài thực vật lưỡng bội gồm có 5 cặp NST (kí hiệu I, II, III, IV, V). Khảo sát một quần thể của loài này, người ta phát hiện 6 thể đột biến với số lượng NST ở từng cặp như bảng sau:<table style='border-collapse:collapse;margin:10px 0;font-weight:400;font-size:0.92rem;text-align:center;'><tr><th style='border:1px solid #cbd5e1;padding:4px 8px;'>Thể ĐB</th><th style='border:1px solid #cbd5e1;padding:4px 8px;'>I</th><th style='border:1px solid #cbd5e1;padding:4px 8px;'>II</th><th style='border:1px solid #cbd5e1;padding:4px 8px;'>III</th><th style='border:1px solid #cbd5e1;padding:4px 8px;'>IV</th><th style='border:1px solid #cbd5e1;padding:4px 8px;'>V</th></tr><tr><td style='border:1px solid #cbd5e1;padding:4px 8px;'>1</td><td style='border:1px solid #cbd5e1;padding:4px 8px;'>3</td><td style='border:1px solid #cbd5e1;padding:4px 8px;'>3</td><td style='border:1px solid #cbd5e1;padding:4px 8px;'>3</td><td style='border:1px solid #cbd5e1;padding:4px 8px;'>3</td><td style='border:1px solid #cbd5e1;padding:4px 8px;'>3</td></tr><tr><td style='border:1px solid #cbd5e1;padding:4px 8px;'>2</td><td style='border:1px solid #cbd5e1;padding:4px 8px;'>3</td><td style='border:1px solid #cbd5e1;padding:4px 8px;'>2</td><td style='border:1px solid #cbd5e1;padding:4px 8px;'>2</td><td style='border:1px solid #cbd5e1;padding:4px 8px;'>2</td><td style='border:1px solid #cbd5e1;padding:4px 8px;'>2</td></tr><tr><td style='border:1px solid #cbd5e1;padding:4px 8px;'>3</td><td style='border:1px solid #cbd5e1;padding:4px 8px;'>2</td><td style='border:1px solid #cbd5e1;padding:4px 8px;'>1</td><td style='border:1px solid #cbd5e1;padding:4px 8px;'>2</td><td style='border:1px solid #cbd5e1;padding:4px 8px;'>2</td><td style='border:1px solid #cbd5e1;padding:4px 8px;'>2</td></tr><tr><td style='border:1px solid #cbd5e1;padding:4px 8px;'>4</td><td style='border:1px solid #cbd5e1;padding:4px 8px;'>2</td><td style='border:1px solid #cbd5e1;padding:4px 8px;'>2</td><td style='border:1px solid #cbd5e1;padding:4px 8px;'>4</td><td style='border:1px solid #cbd5e1;padding:4px 8px;'>2</td><td style='border:1px solid #cbd5e1;padding:4px 8px;'>2</td></tr><tr><td style='border:1px solid #cbd5e1;padding:4px 8px;'>5</td><td style='border:1px solid #cbd5e1;padding:4px 8px;'>4</td><td style='border:1px solid #cbd5e1;padding:4px 8px;'>4</td><td style='border:1px solid #cbd5e1;padding:4px 8px;'>4</td><td style='border:1px solid #cbd5e1;padding:4px 8px;'>4</td><td style='border:1px solid #cbd5e1;padding:4px 8px;'>4</td></tr><tr><td style='border:1px solid #cbd5e1;padding:4px 8px;'>6</td><td style='border:1px solid #cbd5e1;padding:4px 8px;'>1</td><td style='border:1px solid #cbd5e1;padding:4px 8px;'>2</td><td style='border:1px solid #cbd5e1;padding:4px 8px;'>2</td><td style='border:1px solid #cbd5e1;padding:4px 8px;'>2</td><td style='border:1px solid #cbd5e1;padding:4px 8px;'>1</td></tr></table>",
+      "statements": [
+        { "text": "Có 4 thể đột biến lệch bội.", "answer": true },
+        { "text": "Có 3 thể đột biến đa bội.", "answer": false },
+        { "text": "Dạng đột biến 1 có thể được hình thành do đột biến không phân li toàn bộ NST trong lần phân bào đầu tiên của hợp tử.", "answer": false },
+        { "text": "Dạng đột biến 2 có thể được hình thành do sự thụ tinh giữa giao tử ($n$) và giao tử ($n + 1$).", "answer": true }
+      ],
+      "explain": "Phân loại: Thể **1** ($3n$) và **5** ($4n$) là đa bội (2 thể); Thể **2** ($2n+1$), **3** ($2n-1$), **4** ($2n+2$), **6** ($2n-1-1$) là lệch bội (4 thể). **a) Đúng.** **b) Sai** (chỉ có 2 thể đa bội). **c) Sai:** Không phân li toàn bộ NST lần nguyên phân đầu của hợp tử $2n$ tạo thể tứ bội $4n$ (dạng 5), không tạo thể tam bội $3n$ (dạng 1). **d) Đúng:** $(n) + (n+1) = 2n+1$."
+    },
+    {
+      "type": "tf",
+      "question": "[Bài 12 - P.II] Cho hai loài thực vật lưỡng bội: loài thứ nhất có kiểu gene $AA$ ($2n = 12$) và loài thứ hai có kiểu gene $bb$ ($2n = 16$). Người ta lai hai loài này với nhau rồi gây đa bội hóa con lai, thu được thể dị đa bội có kiểu gene $AAbb$. Khi nói về thể dị đa bội này các nhận định sau đây là đúng hay sai?",
+      "statements": [
+        { "text": "Số lượng nhiễm sắc thể trong tế bào sinh dưỡng của thể dị đa bội $AAbb$ là 28.", "answer": true },
+        { "text": "Trong tế bào sinh dưỡng của thể dị đa bội $AAbb$, các nhiễm sắc thể tồn tại thành 14 cặp tương đồng.", "answer": true },
+        { "text": "Thể dị đa bội $AAbb$ mang các allele của cả hai loài bố mẹ nên có thể biểu hiện tính trạng của cả hai loài.", "answer": true },
+        { "text": "Nếu đem thể dị đa bội $AAbb$ tự thụ phấn thì đời con luôn có kiểu gene đồng hợp giống hệt bố mẹ ở cả hai cặp gene.", "answer": true }
+      ],
+      "explain": "Con lai xa có $n_1 + n_2 = 6 + 8 = 14$ NST ($Ab$); đa bội hóa tạo $AAbb$ gồm $2n_1 + 2n_2 = 12 + 16 = 28$ NST xếp thành **14 cặp tương đồng** (6 cặp của loài 1 và 8 cặp của loài 2), giảm phân chỉ cho 1 loại giao tử $Ab$ nên tự thụ phấn tạo $100\\%\\ AAbb$. Cả **4 nhận định đều Đúng**."
+    },
+    {
+      "type": "mcq",
+      "question": "[Bài 13 - P.I] Lĩnh vực khoa học vận dụng những hiểu biết về di truyền học người vào y học nhằm giải thích, chẩn đoán, phòng ngừa và điều trị các bệnh, tật di truyền ở người được gọi là",
+      "options": ["di truyền y học.", "di truyền quần thể.", "sinh thái học nhân văn.", "công nghệ lên men."],
+      "answer": 0,
+      "explain": "Vận dụng di truyền học người vào chẩn đoán, phòng ngừa, điều trị bệnh tật di truyền là **di truyền y học**."
+    },
+    {
+      "type": "mcq",
+      "question": "[Bài 13 - P.I] Phương pháp nghiên cứu di truyền người thông qua việc theo dõi sự di truyền của một tính trạng nhất định trên những người thuộc cùng một dòng họ qua nhiều thế hệ được gọi là",
+      "options": [
+        "phương pháp nghiên cứu phả hệ.",
+        "phương pháp nghiên cứu phân tử.",
+        "phương pháp nghiên cứu trẻ đồng sinh.",
+        "phương pháp nghiên cứu tế bào học."
+      ],
+      "answer": 0,
+      "explain": "Theo dõi một tính trạng qua nhiều thế hệ trong cùng dòng họ là **phương pháp nghiên cứu phả hệ**."
+    },
+    {
+      "type": "mcq",
+      "question": "[Bài 13 - P.I] Chẩn đoán, cung cấp thông tin về khả năng mắc các loại bệnh di truyền ở đời con của các gia đình đã có bệnh này, từ đó cho lời khuyên trong việc kết hôn, sinh đẻ, đề phòng và hạn chế hậu quả xấu cho đời sau, là nhiệm vụ của ngành nào sau đây?",
+      "options": ["Di truyền Y học.", "Di truyền học.", "Di truyền học người.", "Di truyền Y học tư vấn."],
+      "answer": 3,
+      "explain": "Nhiệm vụ dự đoán xác suất mắc bệnh ở đời con và đưa lời khuyên kết hôn, sinh đẻ thuộc về **Di truyền Y học tư vấn**."
+    },
+    {
+      "type": "mcq",
+      "question": "[Bài 13 - P.I] Trong các phát biểu sau đây về vai trò của di truyền người, có bao nhiêu phát biểu không đúng?<br>(1) Cung cấp hiểu biết quy luật di truyền của các tính trạng qua các thế hệ ở người.<br>(2) Cung cấp cơ sở xác định các rối loạn di truyền và đặc điểm di truyền của rối loạn.<br>(3) Cung cấp cơ sở cho y học cá nhân hóa.<br>(4) Cung cấp cơ sở cho di truyền y học tư vấn.<br>(5) Cung cấp cơ sở nghiên cứu di truyền quần thể người.<br>(6) Cung cấp cơ sở để nghiên cứu biến đổi gene và nhân bản vô tính loài người.",
+      "options": ["2.", "3.", "4.", "1."],
+      "answer": 3,
+      "explain": "Chỉ có **1** phát biểu không đúng là **(6)** vì nghiên cứu biến đổi gene phôi người và nhân bản vô tính loài người bị cấm về mặt đạo đức sinh học."
+    },
+    {
+      "type": "mcq",
+      "question": "[Bài 13 - P.I] Ứng dụng nào sau đây là thành tựu của liệu pháp gene?",
+      "options": [
+        "Tạo ra giống bò lai BBB, hướng thịt, thích nghi tốt với điều kiện Việt Nam.",
+        "Tạo ra chủng vi khuẩn E. coli chuyển gene insulin.",
+        "Tạo ra các cơ thể lợn mang gene người, dùng làm nguồn cung cấp nội tạng cấy ghép.",
+        "Dùng virus chuyển gene RPE65 vào tế bào của người bệnh để chữa bệnh mù do đột biến gene."
+      ],
+      "answer": 3,
+      "explain": "**Liệu pháp gene** là kĩ thuật đưa gene bình thường vào tế bào người bệnh để thay thế/bù đắp cho gene bị lỗi (VD: dùng vector virus đưa gene *RPE65* chữa bệnh mù bẩm sinh)."
+    },
+    {
+      "type": "mcq",
+      "question": "[Bài 13 - P.I] Khi nói về các phương pháp bảo vệ vốn gene loài người, có bao nhiêu phương pháp sau đây đúng?<br>(1) Bảo vệ môi trường, hạn chế các tác nhân đột biến.<br>(2) Có lối sống lành mạnh, hạn chế tiếp xúc với các tác nhân độc hại.<br>(3) Tránh kết hôn gần.<br>(4) Không nên sinh con khi tuổi đã quá cao.<br>(5) Tư vấn tiền hôn nhân, sàng lọc trước sinh đầy đủ.",
+      "options": ["2", "3", "4", "5"],
+      "answer": 3,
+      "explain": "Cả **5** biện pháp trên đều góp phần hạn chế phát sinh đột biến mới và giảm tỉ lệ sinh con mắc bệnh di truyền, bảo vệ vốn gene loài người."
+    }
+  ]
+}
