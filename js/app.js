@@ -1,13 +1,126 @@
 const appEl = document.getElementById("app");
 const copyBtn = document.getElementById("copy-link-btn");
+const themeBtn = document.getElementById("theme-toggle");
+const topBtn = document.getElementById("back-to-top");
+
 let manifest = { notes: [], quizzes: [] };
 let activeSubject = "Tất cả";
+let searchQuery = "";
+
+const SUN_ICON = `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>`;
+const MOON_ICON = `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>`;
+
+function applyTheme(theme) {
+  document.documentElement.setAttribute("data-theme", theme);
+  themeBtn.innerHTML = theme === "dark" ? SUN_ICON : MOON_ICON;
+  localStorage.setItem("studyhub_theme", theme);
+}
+
+applyTheme(localStorage.getItem("studyhub_theme") || "light");
+
+themeBtn.onclick = () => {
+  const cur = document.documentElement.getAttribute("data-theme");
+  applyTheme(cur === "dark" ? "light" : "dark");
+};
+
+window.addEventListener("scroll", () => {
+  topBtn.classList.toggle("show", window.scrollY > 360);
+});
+topBtn.onclick = () => window.scrollTo({ top: 0, behavior: "smooth" });
 
 copyBtn.onclick = async () => {
   await navigator.clipboard.writeText(window.location.href);
-  copyBtn.textContent = "Đã copy link!";
-  setTimeout(() => (copyBtn.textContent = "Copy link trang này"), 1500);
+  const span = copyBtn.querySelector("span");
+  span.textContent = "Đã copy!";
+  setTimeout(() => (span.textContent = "Copy link"), 1500);
 };
+
+function getSavedScores() {
+  try {
+    return JSON.parse(localStorage.getItem("studyhub_scores") || "{}");
+  } catch (_) {
+    return {};
+  }
+}
+
+function renderCards() {
+  const container = document.getElementById("cards-container");
+  if (!container) return;
+
+  const qText = searchQuery.trim().toLowerCase();
+  const scores = getSavedScores();
+
+  const matchFn = (item) => {
+    const subOk = activeSubject === "Tất cả" || item.subject === activeSubject;
+    const textOk =
+      !qText ||
+      (item.title || "").toLowerCase().includes(qText) ||
+      (item.desc || "").toLowerCase().includes(qText) ||
+      (item.subject || "").toLowerCase().includes(qText);
+    return subOk && textOk;
+  };
+
+  const notes = manifest.notes.filter(matchFn);
+  const quizzes = manifest.quizzes.filter(matchFn);
+
+  container.innerHTML = `
+    <div class="section-head">
+      <h2>Tổng hợp kiến thức</h2>
+      <span class="count-pill">${notes.length}</span>
+    </div>
+    <div class="grid">
+      ${
+        notes.length
+          ? notes
+              .map(
+                (n) => `
+          <a class="card" href="#note=${encodeURIComponent(n.file)}">
+            <div class="card-top">
+              <span class="badge badge-note">${n.subject}</span>
+            </div>
+            <h3>${n.title}</h3>
+            <p>${n.desc || ""}</p>
+            <div class="card-foot">
+              <span>Đọc tóm tắt</span>
+              <span>→</span>
+            </div>
+          </a>`
+              )
+              .join("")
+          : `<div class="panel" style="grid-column:1/-1;color:var(--muted);">Không tìm thấy bài tổng hợp phù hợp.</div>`
+      }
+    </div>
+
+    <div class="section-head">
+      <h2>Đề luyện tập & Quiz</h2>
+      <span class="count-pill">${quizzes.length}</span>
+    </div>
+    <div class="grid">
+      ${
+        quizzes.length
+          ? quizzes
+              .map((q) => {
+                const record = scores[q.file];
+                return `
+          <a class="card" href="#quiz=${encodeURIComponent(q.file)}">
+            <div class="card-top">
+              <span class="badge">${q.subject}</span>
+              ${record ? `<span class="badge badge-score">Cao nhất: ${record.best}đ</span>` : ""}
+            </div>
+            <h3>${q.title}</h3>
+            <p>${q.desc || ""}</p>
+            <div class="card-foot">
+              <span>${record ? `Đã làm ${record.attempts} lần • Làm lại` : "Bắt đầu làm bài"}</span>
+              <span>→</span>
+            </div>
+          </a>`;
+              })
+              .join("")
+          : `<div class="panel" style="grid-column:1/-1;color:var(--muted);">Không tìm thấy đề luyện tập phù hợp.</div>`
+      }
+    </div>
+  `;
+}
 
 function renderHome() {
   copyBtn.style.display = "none";
@@ -19,75 +132,69 @@ function renderHome() {
     ])
   ];
 
-  const filterFn = (item) => activeSubject === "Tất cả" || item.subject === activeSubject;
-  const notes = manifest.notes.filter(filterFn);
-  const quizzes = manifest.quizzes.filter(filterFn);
-
   appEl.innerHTML = `
-    <div class="filter-bar">
-      ${subjects
-        .map(
-          (s) =>
-            `<button class="chip ${s === activeSubject ? "active" : ""}" data-sub="${s}">${s}</button>`
-        )
-        .join("")}
+    <section class="hero">
+      <div>
+        <h1>Không gian ôn tập & Luyện đề</h1>
+        <p>Tổng hợp nhanh lý thuyết trọng tâm và làm trắc nghiệm có chấm điểm, giải thích chi tiết từng câu.</p>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-pill">
+          <strong>${manifest.notes.length}</strong>
+          <span>Tài liệu</span>
+        </div>
+        <div class="stat-pill">
+          <strong>${manifest.quizzes.length}</strong>
+          <span>Bộ đề Quiz</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="controls-bar">
+      <div class="search-wrap">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input type="text" class="search-input" id="search-input" value="${searchQuery}" placeholder="Tìm môn học, tên bài, chủ đề..." />
+      </div>
+      <div class="filter-bar" id="filter-bar">
+        ${subjects
+          .map(
+            (s) =>
+              `<button class="chip ${s === activeSubject ? "active" : ""}" data-sub="${s}">${s}</button>`
+          )
+          .join("")}
+      </div>
     </div>
 
-    <h2 class="section-title">Tổng hợp kiến thức (${notes.length})</h2>
-    <div class="grid">
-      ${
-        notes.length
-          ? notes
-              .map(
-                (n) => `
-          <a class="card" href="#note=${encodeURIComponent(n.file)}">
-            <span class="badge">${n.subject}</span>
-            <h3>${n.title}</h3>
-            <p>${n.desc || ""}</p>
-          </a>`
-              )
-              .join("")
-          : `<p style="color:var(--muted);">Chưa có bài tổng hợp nào.</p>`
-      }
-    </div>
-
-    <h2 class="section-title">Đề luyện tập & Quiz (${quizzes.length})</h2>
-    <div class="grid">
-      ${
-        quizzes.length
-          ? quizzes
-              .map(
-                (q) => `
-          <a class="card" href="#quiz=${encodeURIComponent(q.file)}">
-            <span class="badge">${q.subject}</span>
-            <h3>${q.title}</h3>
-            <p>${q.desc || ""}</p>
-          </a>`
-              )
-              .join("")
-          : `<p style="color:var(--muted);">Chưa có đề nào.</p>`
-      }
-    </div>
+    <div id="cards-container"></div>
   `;
+
+  document.getElementById("search-input").oninput = (e) => {
+    searchQuery = e.target.value;
+    renderCards();
+  };
 
   document.querySelectorAll(".chip").forEach((btn) => {
     btn.onclick = () => {
       activeSubject = btn.dataset.sub;
-      renderHome();
+      document.querySelectorAll(".chip").forEach((b) => b.classList.toggle("active", b.dataset.sub === activeSubject));
+      renderCards();
     };
   });
+
+  renderCards();
 }
 
 function handleRoute() {
+  QuizModule.cleanup();
   const hash = window.location.hash;
   if (hash.startsWith("#note=")) {
     const file = decodeURIComponent(hash.slice(6));
     const item = manifest.notes.find((n) => n.file === file);
-    copyBtn.style.display = "inline-block";
+    copyBtn.style.display = "inline-flex";
     NotesModule.open(file, item ? item.subject : "Kiến thức", appEl);
   } else if (hash.startsWith("#quiz=")) {
     const file = decodeURIComponent(hash.slice(6));
-    copyBtn.style.display = "inline-block";
+    copyBtn.style.display = "inline-flex";
     QuizModule.open(file, appEl);
   } else {
     renderHome();
@@ -101,7 +208,7 @@ async function init() {
     window.addEventListener("hashchange", handleRoute);
     handleRoute();
   } catch (err) {
-    appEl.innerHTML = `<div class="panel">Không đọc được <code>content/manifest.json</code>. Hãy chạy bằng Live Server hoặc mở trên GitHub Pages.</div>`;
+    appEl.innerHTML = `<div class="panel">Không đọc được <code>content/manifest.json</code>. Hãy kiểm tra lại đường dẫn file trên GitHub.</div>`;
   }
 }
 
