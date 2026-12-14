@@ -1,9 +1,10 @@
 const QuizModule = (() => {
   let currentFile = "";
   let currentData = null;
+  let originalQuestions = [];
   let questions = [];
+  let flagged = new Set();
   let mode = "exam"; // "exam" | "practice"
-  let graded = false;
   let showWrongOnly = false;
   let timerId = null;
   let seconds = 0;
@@ -38,7 +39,7 @@ const QuizModule = (() => {
     return `${m}:${s}`;
   }
 
-  function shuffle(arr) {
+  function shuffleArray(arr) {
     const a = [...arr];
     for (let i = a.length - 1; i > 0; i--) {
       const j = Math.floor(Math.random() * (i + 1));
@@ -47,16 +48,29 @@ const QuizModule = (() => {
     return a;
   }
 
+  function shuffleQuestionsAndOptions(list) {
+    return shuffleArray(list).map((q) => {
+      const type = q.type || "mcq";
+      if (type !== "mcq" || !Array.isArray(q.options)) return { ...q };
+      const mapped = q.options.map((text, idx) => ({ text, isCorrect: idx === q.answer }));
+      const mixed = shuffleArray(mapped);
+      return {
+        ...q,
+        options: mixed.map((x) => x.text),
+        answer: mixed.findIndex((x) => x.isCorrect)
+      };
+    });
+  }
+
   function saveBestScore(file, score10) {
     try {
       const raw = JSON.parse(localStorage.getItem("studyhub_scores") || "{}");
       const prev = raw[file];
       const num = Number(score10);
-      if (!prev || num >= prev.best) {
-        raw[file] = { best: num, attempts: (prev?.attempts || 0) + 1 };
-      } else {
-        raw[file] = { best: prev.best, attempts: prev.attempts + 1 };
-      }
+      raw[file] = {
+        best: prev ? Math.max(prev.best, num) : num,
+        attempts: (prev?.attempts || 0) + 1
+      };
       localStorage.setItem("studyhub_scores", JSON.stringify(raw));
     } catch (_) {}
   }
@@ -183,39 +197,51 @@ const QuizModule = (() => {
   }
 
   function gradeAll() {
-    graded = true;
     cleanup();
     let earned = 0;
-    let wrongCount = 0;
+    const missedQuestions = [];
 
-    questions.forEach((_, idx) => {
+    questions.forEach((q, idx) => {
       const s = gradeOne(idx);
       earned += s;
-      if (s < 1) wrongCount++;
+      if (s < 1) missedQuestions.push(q);
     });
 
     const total = questions.length;
     const score10 = ((earned / total) * 10).toFixed(2);
-    saveBestScore(currentFile, score10);
+    if (total === originalQuestions.length) {
+      saveBestScore(currentFile, score10);
+    }
+
+    const earnedStr = earned.toFixed(2).replace(/\.00$/, "");
+    const timeStr = formatTime(seconds);
 
     document.getElementById("score-area").innerHTML = `
       <div class="score-card">
         <div>
           <div class="score-big">${score10} / 10 điểm</div>
           <div class="score-sub">
-            Đạt ${earned.toFixed(2).replace(/\.00$/, "")} / ${total} câu • Thời gian: ${formatTime(seconds)}
+            Đạt ${earnedStr} / ${total} câu • Thời gian: ${timeStr}
           </div>
         </div>
         <div class="score-actions">
+          <button class="btn-outline btn-sm" id="btn-copy-score">Copy kết quả</button>
           ${
-            wrongCount > 0
-              ? `<button class="btn-outline btn-sm" id="btn-filter-wrong">Chỉ xem câu chưa đúng (${wrongCount})</button>`
+            missedQuestions.length > 0
+              ? `<button class="btn-outline btn-sm" id="btn-filter-wrong">Xem câu chưa đúng (${missedQuestions.length})</button>
+                 <button class="btn-outline btn-sm" id="btn-retry-wrong">Ôn lại ${missedQuestions.length} câu sai</button>`
               : `<span class="badge badge-score">Tuyệt đối 100%!</span>`
           }
-          <button class="btn btn-sm" id="btn-retry-top">Làm lại đề</button>
+          <button class="btn btn-sm" id="btn-retry-top">Làm lại cả đề</button>
         </div>
       </div>
     `;
+
+    document.getElementById("btn-copy-score").onclick = async () => {
+      const summary = `${currentData.title}: ${score10}/10 điểm (${earnedStr}/${total} câu) • Thời gian ${timeStr}`;
+      await navigator.clipboard.writeText(summary);
+      if (window.showToast) window.showToast("Đã copy kết quả vào bộ nhớ tạm!");
+    };
 
     const filterBtn = document.getElementById("btn-filter-wrong");
     if (filterBtn) {
@@ -223,16 +249,30 @@ const QuizModule = (() => {
         showWrongOnly = !showWrongOnly;
         filterBtn.textContent = showWrongOnly
           ? `Hiện tất cả (${total} câu)`
-          : `Chỉ xem câu chưa đúng (${wrongCount})`;
+          : `Xem câu chưa đúng (${missedQuestions.length})`;
         applyWrongFilter();
       };
     }
-    document.getElementById("btn-retry-top").onclick = () => renderQuestions(document.getElementById("app"));
+
+    const retryWrongBtn = document.getElementById("btn-retry-wrong");
+    if (retryWrongBtn) {
+      retryWrongBtn.onclick = () => {
+        questions = missedQuestions;
+        renderQuestions(document.getElementById("app"));
+        if (window.showToast) window.showToast(`Đang ôn lại ${missedQuestions.length} câu chưa đúng`);
+      };
+    }
+
+    document.getElementById("btn-retry-top").onclick = () => {
+      questions = [...originalQuestions];
+      renderQuestions(document.getElementById("app"));
+    };
+
     window.scrollTo({ top: 0, behavior: "smooth" });
   }
 
   function renderQuestions(rootEl) {
-    graded = false;
+    flagged = new Set();
     showWrongOnly = false;
     const letters = ["A", "B", "C", "D", "E", "F"];
     const typeLabel = { mcq: "Trắc nghiệm", tf: "Đúng / Sai", short: "Trả lời ngắn" };
@@ -243,8 +283,11 @@ const QuizModule = (() => {
       listHtml += `<div class="q-box" id="qbox-${idx}">`;
       listHtml += `
         <div class="q-meta">
-          <span class="q-num">Câu ${idx + 1}</span>
-          <span class="q-type-tag">${typeLabel[type] || "Câu hỏi"}</span>
+          <div class="q-meta-left">
+            <span class="q-num">Câu ${idx + 1}</span>
+            <span class="q-type-tag">${typeLabel[type] || "Câu hỏi"}</span>
+          </div>
+          <button type="button" class="flag-btn" id="flag-btn-${idx}" data-idx="${idx}" title="Đánh dấu xem lại">⚑ Xem lại</button>
         </div>
         <div class="q-header">${formatInline(q.question)}</div>
       `;
@@ -299,7 +342,7 @@ const QuizModule = (() => {
       <div class="toolbar">
         <a href="#" class="btn-outline btn-sm">← Trang chủ</a>
         <div style="display:flex;gap:8px;flex-wrap:wrap;">
-          <button class="btn-outline btn-sm" id="btn-shuffle">Đảo câu hỏi</button>
+          <button class="btn-outline btn-sm" id="btn-shuffle">Đảo câu & đáp án</button>
           <button class="btn-outline btn-sm" id="btn-reset">Làm lại</button>
         </div>
       </div>
@@ -340,6 +383,7 @@ const QuizModule = (() => {
           <div class="nav-grid">${navDots}</div>
           <div class="nav-legend">
             <span class="legend-item"><i class="legend-swatch" style="background:var(--primary-soft);border:1px solid var(--primary)"></i>Đã làm</span>
+            <span class="legend-item"><i class="legend-swatch" style="background:#f59e0b"></i>Xem lại</span>
             <span class="legend-item"><i class="legend-swatch" style="background:var(--ok-bg);border:1px solid var(--ok-border)"></i>Đúng</span>
             <span class="legend-item"><i class="legend-swatch" style="background:var(--err-bg);border:1px solid var(--err-border)"></i>Sai</span>
           </div>
@@ -362,12 +406,30 @@ const QuizModule = (() => {
     quizListEl.addEventListener("change", (e) => {
       updateProgress();
       if (mode === "practice" && e.target.type === "radio" && e.target.name.startsWith("q-")) {
-        const idx = Number(e.target.dataset.qidx);
-        gradeOne(idx);
+        gradeOne(Number(e.target.dataset.qidx));
       }
     });
     quizListEl.addEventListener("input", (e) => {
       if (e.target.classList.contains("short-input")) updateProgress();
+    });
+
+    document.querySelectorAll(".flag-btn").forEach((btn) => {
+      btn.onclick = () => {
+        const idx = Number(btn.dataset.idx);
+        const box = document.getElementById(`qbox-${idx}`);
+        const dot = document.getElementById(`nav-dot-${idx}`);
+        if (flagged.has(idx)) {
+          flagged.delete(idx);
+          btn.classList.remove("active");
+          box?.classList.remove("is-flagged");
+          dot?.classList.remove("flagged");
+        } else {
+          flagged.add(idx);
+          btn.classList.add("active");
+          box?.classList.add("is-flagged");
+          dot?.classList.add("flagged");
+        }
+      };
     });
 
     document.querySelectorAll(".btn-check-one").forEach((btn) => {
@@ -393,10 +455,15 @@ const QuizModule = (() => {
 
     document.getElementById("btn-submit").onclick = gradeAll;
     document.getElementById("btn-submit-side").onclick = gradeAll;
-    document.getElementById("btn-reset").onclick = () => renderQuestions(rootEl);
-    document.getElementById("btn-shuffle").onclick = () => {
-      questions = shuffle(questions);
+    document.getElementById("btn-reset").onclick = () => {
+      questions = [...originalQuestions];
       renderQuestions(rootEl);
+      if (window.showToast) window.showToast("Đã đặt lại toàn bộ bài làm");
+    };
+    document.getElementById("btn-shuffle").onclick = () => {
+      questions = shuffleQuestionsAndOptions(questions);
+      renderQuestions(rootEl);
+      if (window.showToast) window.showToast("Đã đảo ngẫu nhiên câu hỏi và đáp án!");
     };
 
     startTimer();
@@ -410,7 +477,8 @@ const QuizModule = (() => {
       const res = await fetch(`content/quizzes/${file}?t=${Date.now()}`);
       if (!res.ok) throw new Error("Không tìm thấy file đề thi.");
       currentData = await res.json();
-      questions = [...currentData.questions];
+      originalQuestions = [...currentData.questions];
+      questions = [...originalQuestions];
       renderQuestions(rootEl);
       window.scrollTo({ top: 0 });
     } catch (err) {

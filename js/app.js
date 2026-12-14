@@ -2,10 +2,20 @@ const appEl = document.getElementById("app");
 const copyBtn = document.getElementById("copy-link-btn");
 const themeBtn = document.getElementById("theme-toggle");
 const topBtn = document.getElementById("back-to-top");
+const toastEl = document.getElementById("toast");
 
 let manifest = { notes: [], quizzes: [] };
 let activeSubject = "Tất cả";
 let searchQuery = "";
+let toastTimer = null;
+
+window.showToast = (msg) => {
+  if (!toastEl) return;
+  toastEl.textContent = msg;
+  toastEl.classList.add("show");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => toastEl.classList.remove("show"), 2200);
+};
 
 const SUN_ICON = `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>`;
 const MOON_ICON = `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>`;
@@ -20,7 +30,9 @@ applyTheme(localStorage.getItem("studyhub_theme") || "light");
 
 themeBtn.onclick = () => {
   const cur = document.documentElement.getAttribute("data-theme");
-  applyTheme(cur === "dark" ? "light" : "dark");
+  const next = cur === "dark" ? "light" : "dark";
+  applyTheme(next);
+  window.showToast(next === "dark" ? "Đã bật giao diện Tối" : "Đã bật giao diện Sáng");
 };
 
 window.addEventListener("scroll", () => {
@@ -30,9 +42,7 @@ topBtn.onclick = () => window.scrollTo({ top: 0, behavior: "smooth" });
 
 copyBtn.onclick = async () => {
   await navigator.clipboard.writeText(window.location.href);
-  const span = copyBtn.querySelector("span");
-  span.textContent = "Đã copy!";
-  setTimeout(() => (span.textContent = "Copy link"), 1500);
+  window.showToast("Đã copy link chia sẻ!");
 };
 
 function getSavedScores() {
@@ -124,6 +134,9 @@ function renderCards() {
 
 function renderHome() {
   copyBtn.style.display = "none";
+  const scores = getSavedScores();
+  const completedCount = manifest.quizzes.filter((q) => scores[q.file]).length;
+
   const subjects = [
     "Tất cả",
     ...new Set([
@@ -135,6 +148,7 @@ function renderHome() {
   appEl.innerHTML = `
     <section class="hero">
       <div>
+        <span class="hero-tag">Study Hub • Ôn thi chủ động</span>
         <h1>Không gian ôn tập & Luyện đề</h1>
         <p>Tổng hợp nhanh lý thuyết trọng tâm và làm trắc nghiệm có chấm điểm, giải thích chi tiết từng câu.</p>
       </div>
@@ -146,6 +160,10 @@ function renderHome() {
         <div class="stat-pill">
           <strong>${manifest.quizzes.length}</strong>
           <span>Bộ đề Quiz</span>
+        </div>
+        <div class="stat-pill">
+          <strong>${completedCount}/${manifest.quizzes.length}</strong>
+          <span>Đã hoàn thành</span>
         </div>
       </div>
     </section>
@@ -186,6 +204,7 @@ function renderHome() {
 
 function handleRoute() {
   QuizModule.cleanup();
+  NotesModule.cleanup();
   const hash = window.location.hash;
   if (hash.startsWith("#note=")) {
     const file = decodeURIComponent(hash.slice(6));
