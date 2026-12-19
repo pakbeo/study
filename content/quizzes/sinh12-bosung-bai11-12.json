@@ -1,0 +1,583 @@
+{
+  "title": "Sinh 12 — Đề bổ sung HK1 (Phần 2: Bài 11 – Bài 13)",
+  "description": "58 câu hỏi mới đã lọc sạch trùng lặp (gồm 3 câu bổ sung Bài 11 từ tài liệu mới + câu tinh lọc Bài 11, Bài 12 và di truyền tế bào/người từ đề cương HK1), đầy đủ 3 dạng kèm lời giải chi tiết.",
+  "questions": [
+    {
+      "type": "mcq",
+      "topic": "Bài 11: Liên kết & Hoán vị gene",
+      "question": "[Bài 11 - P.I - Mới] Tập hợp các gene cùng nằm trên một cặp nhiễm sắc thể gọi là",
+      "options": [
+        "các gene không allele.",
+        "nhóm gene liên kết.",
+        "nhóm gene allele.",
+        "nhóm gene đa hiệu."
+      ],
+      "answer": 1,
+      "explain": "Các gene nằm trên cùng một NST thường di truyền cùng nhau và tạo thành một **nhóm gene liên kết**."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 11: Liên kết & Hoán vị gene",
+      "question": "[Bài 11 - P.I - Mới] Hiện tượng hoán vị gene xảy ra trong giai đoạn nào sau đây?",
+      "options": [
+        "Kì đầu giảm phân II.",
+        "Kì sau giảm phân I.",
+        "Kì sau giảm phân II.",
+        "Kì đầu giảm phân I."
+      ],
+      "answer": 3,
+      "explain": "Hoán vị gene xảy ra do sự tiếp hợp và trao đổi chéo giữa hai chromatid khác nguồn của cặp NST kép tương đồng ở **kì đầu giảm phân I**."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 11: Liên kết & Hoán vị gene",
+      "question": "[Bài 11 - P.I - Mới] Trong thí nghiệm của Morgan, cho các ruồi thuần chủng thân xám, cánh dài lai với thân đen, cánh ngắn thu được $F_1$ toàn thân xám, cánh dài. Khi tiến hành lai phân tích **ruồi đực $F_1$**, Morgan thu được kết quả nào sau đây?",
+      "options": [
+        "$100\\%$ ruồi xám, dài.",
+        "$41{,}5\\%$ ruồi xám, dài : $41{,}5\\%$ ruồi đen, ngắn : $8{,}5\\%$ ruồi xám, ngắn : $8{,}5\\%$ ruồi đen, dài.",
+        "$25\\%$ ruồi xám, dài : $25\\%$ ruồi đen, ngắn : $25\\%$ ruồi xám, ngắn : $25\\%$ ruồi đen, dài.",
+        "$50\\%$ ruồi xám, dài : $50\\%$ ruồi đen, ngắn."
+      ],
+      "answer": 3,
+      "explain": "Ở ruồi giấm đực **không xảy ra hoán vị gene** (liên kết hoàn toàn). Phép lai phân tích $\\dfrac{BV}{bv} \\times \\dfrac{bv}{bv}$ chỉ cho $2$ loại kiểu hình với tỉ lệ **$50\\%$ xám, dài : $50\\%$ đen, ngắn**."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 11: Liên kết & Hoán vị gene",
+      "question": "[Bài 11 - P.I] Ở một loài thực vật, xét $2$ cặp gene $B, b$ và $D, d$ trên cùng $1$ cặp NST tương đồng. Theo lí thuyết, cách viết kiểu gene nào sau đây đúng?",
+      "options": [
+        "$\\dfrac{Bd}{bD}$.",
+        "$\\dfrac{BB}{dd}$.",
+        "$\\dfrac{Bb}{Dd}$.",
+        "$\\dfrac{BB}{Dd}$."
+      ],
+      "answer": 0,
+      "explain": "Trên mỗi NST của cặp tương đồng phải chứa $1$ allele của mỗi locus gene (một chiếc mang $B, d$ và chiếc kia mang $b, D$) nên cách viết đúng là **$\\dfrac{Bd}{bD}$**."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 11: Liên kết & Hoán vị gene",
+      "question": "[Bài 11 - P.I] Cơ thể dị hợp $2$ cặp gene quy định $2$ cặp tính trạng lai phân tích có xảy ra hoán vị gene với tần số $36\\%$ thì tỉ lệ kiểu hình ở con lai là",
+      "options": [
+        "$75\\% : 25\\%$.",
+        "$32\\% : 32\\% : 18\\% : 18\\%$.",
+        "$36\\% : 36\\% : 14\\% : 14\\%$.",
+        "$42{,}5\\% : 42{,}5\\% : 7{,}5\\% : 7{,}5\\%$."
+      ],
+      "answer": 1,
+      "explain": "Giao tử liên kết mỗi loại $= \\dfrac{100\\% - 36\\%}{2} = 32\\%$; giao tử hoán vị mỗi loại $= \\dfrac{36\\%}{2} = 18\\%$. Khi lai phân tích, tỉ lệ kiểu hình đời con phản ánh đúng tỉ lệ giao tử: **$32\\% : 32\\% : 18\\% : 18\\%$**."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 11: Liên kết & Hoán vị gene",
+      "question": "[Bài 11 - P.I] Khi nói về hoán vị gene, phát biểu nào sau đây **không đúng**?",
+      "options": [
+        "Hoán vị gene làm tăng biến dị tổ hợp.",
+        "Ở tất cả các loài sinh vật, hoán vị gene chỉ xảy ra ở giới cái mà không xảy ra ở giới đực.",
+        "Tần số hoán vị gene phản ánh khoảng cách tương đối giữa các gene trên NST.",
+        "Tần số hoán vị gene không vượt quá $50\\%$."
+      ],
+      "answer": 1,
+      "explain": "**B không đúng:** Hoán vị gene chỉ xảy ra ở giới cái tại một số loài như ruồi giấm; ở tằm chỉ xảy ra ở giới đực, còn ở đa số loài (người, thực vật...) xảy ra ở cả hai giới."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 11: Liên kết & Hoán vị gene",
+      "question": "[Bài 11 - P.I] Ở một loài, cặp NST giới tính là $XX$ và $XY$. Một trứng bình thường có kí hiệu các gene và NST là $AB\\; CD\\; HI\\; X^M$. Bộ NST lưỡng bội ($2n$) của loài này là",
+      "options": ["$8$.", "$10$.", "$14$.", "$16$."],
+      "answer": 0,
+      "explain": "Trứng là giao tử đơn bội ($n$) gồm $3$ NST thường ($AB, CD, HI$) và $1$ NST giới tính ($X^M$) $\\Rightarrow n = 4 \\Rightarrow 2n = 8$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 11: Liên kết & Hoán vị gene",
+      "question": "[Bài 11 - P.I] Một cá thể có kiểu gene $Aa\\dfrac{BD}{bd}$ (tần số hoán vị gene giữa hai allele $B$ và $b$ là $30\\%$). Tỉ lệ loại giao tử $abD$ là",
+      "options": ["$5\\%$.", "$7{,}5\\%$.", "$15\\%$.", "$10\\%$."],
+      "answer": 1,
+      "explain": "Tách riêng từng nhóm: $Aa$ cho giao tử $a = 50\\%$; $\\dfrac{BD}{bd}$ cho giao tử hoán vị $bD = \\dfrac{30\\%}{2} = 15\\%$. Suy ra $abD = 0{,}5 \\times 15\\% = 7{,}5\\%$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 11: Liên kết & Hoán vị gene",
+      "question": "[Bài 11 - P.I] Trên bản đồ di truyền, $2$ locus gene nằm cách nhau $20\\text{ cM}$. Tần số hoán vị gene giữa $2$ gene này là",
+      "options": ["$10\\%$.", "$20\\%$.", "$15\\%$.", "$40\\%$."],
+      "answer": 1,
+      "explain": "Quy ước $1\\text{ cM}$ tương ứng với $1\\%$ tần số hoán vị gene $\\Rightarrow 20\\text{ cM}$ ứng với tần số hoán vị **$20\\%$**."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 11: Liên kết & Hoán vị gene",
+      "question": "[Bài 11 - P.I] Trong quá trình giảm phân của ruồi giấm cái có kiểu gene $\\dfrac{AB}{ab}$ đã xảy ra hoán vị gene với tần số $17\\%$. Tỉ lệ các loại giao tử được tạo ra là",
+      "options": [
+        "$AB = ab = 17\\%;\\; Ab = aB = 33\\%$.",
+        "$AB = ab = 8{,}5\\%;\\; Ab = aB = 41{,}5\\%$.",
+        "$AB = ab = 41{,}5\\%;\\; Ab = aB = 8{,}5\\%$.",
+        "$AB = ab = 33\\%;\\; Ab = aB = 17\\%$."
+      ],
+      "answer": 2,
+      "explain": "Giao tử liên kết $AB = ab = \\dfrac{100\\% - 17\\%}{2} = 41{,}5\\%$; giao tử hoán vị $Ab = aB = \\dfrac{17\\%}{2} = 8{,}5\\%$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 11: Liên kết & Hoán vị gene",
+      "question": "[Bài 11 - P.I] Nếu các gene liên kết hoàn toàn, mỗi gene quy định $1$ tính trạng và trội hoàn toàn thì phép lai nào sau đây cho tỉ lệ kiểu hình $3 : 1$?",
+      "options": [
+        "$\\dfrac{AB}{ab} \\times \\dfrac{Ab}{aB}$.",
+        "$\\dfrac{AB}{ab} \\times \\dfrac{AB}{ab}$.",
+        "$\\dfrac{Ab}{aB} \\times \\dfrac{Ab}{aB}$.",
+        "$\\dfrac{AB}{ab} \\times \\dfrac{ab}{ab}$."
+      ],
+      "answer": 1,
+      "explain": "Phép lai **$\\dfrac{AB}{ab} \\times \\dfrac{AB}{ab}$** tạo $1\\dfrac{AB}{AB} : 2\\dfrac{AB}{ab} : 1\\dfrac{ab}{ab}$, cho tỉ lệ kiểu hình $3 A\\-B\\- : 1 aabb$ (**$3 : 1$**)."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 11: Liên kết & Hoán vị gene",
+      "question": "[Bài 11 - P.I] Biết không có đột biến, hoán vị gene xảy ra ở cả bố và mẹ đều với tần số $20\\%$. Tính theo lí thuyết, phép lai $\\dfrac{AB}{ab} \\times \\dfrac{Ab}{aB}$ cho đời con có kiểu gene $\\dfrac{Ab}{Ab}$ chiếm tỉ lệ",
+      "options": ["$10\\%$.", "$4\\%$.", "$16\\%$.", "$40\\%$."],
+      "answer": 1,
+      "explain": "Cơ thể $\\dfrac{AB}{ab}$ cho giao tử hoán vị $Ab = 10\\%$; cơ thể $\\dfrac{Ab}{aB}$ cho giao tử liên kết $Ab = 40\\%$. Do đó tỉ lệ $\\dfrac{Ab}{Ab} = 0{,}1 \\times 0{,}4 = 0{,}04 = 4\\%$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 11: Liên kết & Hoán vị gene",
+      "question": "[Bài 11 - P.I] Xét $1500$ tế bào sinh hạt phấn có kiểu gene $\\dfrac{Ab}{aB}$, tần số hoán vị gene giữa $A$ và $b$ là $20\\%$. Tỉ lệ các loại giao tử $AB : Ab : aB : ab$ lần lượt là",
+      "options": ["$2 : 1 : 1 : 2$.", "$1 : 4 : 4 : 1$.", "$4 : 1 : 1 : 4$.", "$1 : 2 : 2 : 1$."],
+      "answer": 1,
+      "explain": "Giao tử hoán vị $AB = ab = 10\\%$; giao tử liên kết $Ab = aB = 40\\%$. Tỉ lệ $AB : Ab : aB : ab = 10 : 40 : 40 : 10 = 1 : 4 : 4 : 1$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 11: Liên kết & Hoán vị gene",
+      "question": "[Bài 11 - P.I] Ghép đôi thông tin giữa Cột A và Cột B cho đúng về sự di truyền của các gene trong tế bào nhân thực lưỡng bội:<table style='font-weight:400;font-size:0.88rem;'><tr><th>Cột A</th><th>Cột B</th></tr><tr><td>(1) Hai allele của một gene trên một cặp NST thường</td><td>(a) phân li độc lập, tổ hợp tự do trong giảm phân tạo giao tử.</td></tr><tr><td>(2) Ở người, các allele lặn ở vùng không tương đồng của NST $X$</td><td>(b) sắp xếp theo trật tự nhất định, di truyền cùng nhau tạo nhóm gene liên kết.</td></tr><tr><td>(3) Các allele thuộc các locus khác nhau trên cùng một NST</td><td>(c) phân li đồng đều về các giao tử trong quá trình giảm phân.</td></tr><tr><td>(4) Các cặp allele thuộc các locus khác nhau trên các cặp NST khác nhau</td><td>(d) thường biểu hiện kiểu hình ở người nam nhiều hơn ở người nữ.</td></tr></table>Phương án ghép đôi đúng là",
+      "options": [
+        "1(c), 2(d), 3(b), 4(a).",
+        "1(c), 2(d), 3(a), 4(b).",
+        "1(c), 2(b), 3(a), 4(d).",
+        "1(d), 2(c), 3(a), 4(b)."
+      ],
+      "answer": 0,
+      "explain": "1–(c) quy luật phân li; 2–(d) di truyền lặn liên kết $X$; 3–(b) liên kết gene; 4–(a) phân li độc lập."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 11: Liên kết & Hoán vị gene",
+      "question": "[Bài 11 - P.I] Khi nói về vị trí của gene trên NST tương ứng với quy luật di truyền, những nội dung nào sau đây đúng?<br>(1) Phân li độc lập là hiện tượng các gene nằm trên các cặp NST tương đồng khác nhau.<br>(2) Liên kết gene và hoán vị gene đều là hiện tượng các gene cùng nằm trên một NST.<br>(3) Ở người, NST giới tính vừa chứa gene quy định giới tính vừa có thể chứa gene quy định tính trạng thường.<br>(4) Tật túm lông trên vành tai do gene trên NST $Y$ quy định nên ở nam phổ biến hơn nữ.<br>(5) Ở người, trên NST giới tính $Y$ có chứa gene quy định giới tính nam.",
+      "options": [
+        "(1), (2), (4), (5).",
+        "(1), (2), (5).",
+        "(1), (2), (3), (5).",
+        "(1), (2), (3), (4), (5)."
+      ],
+      "answer": 2,
+      "explain": "Ý **(4) sai** vì gene trên vùng không tương đồng của $Y$ **chỉ biểu hiện ở nam giới** ($100\\%$ di truyền thẳng bố $\\rightarrow$ con trai), hoàn toàn không biểu hiện ở nữ giới. Các ý **(1), (2), (3), (5)** đều đúng."
+    },
+    {
+      "type": "tf",
+      "topic": "Bài 11: Liên kết & Hoán vị gene",
+      "question": "[Bài 11 - P.II] Một cơ thể có kiểu gene $Aa\\dfrac{BD}{bd}Ee\\dfrac{HM}{hm}$. Các kết luận sau đây là đúng hay sai?",
+      "statements": [
+        { "text": "Cặp gene $Bb$ di truyền phân li độc lập với cặp gene $Dd$.", "answer": false },
+        { "text": "Cặp gene $Aa$ di truyền phân li độc lập với tất cả các cặp gene còn lại.", "answer": true },
+        { "text": "Hai cặp gene $Aa$ và $Ee$ cùng nằm trên một cặp NST.", "answer": false },
+        { "text": "Bộ NST của cơ thể này chắc chắn là $2n = 12$.", "answer": false }
+      ],
+      "explain": "**a) Sai:** $Bb$ và $Dd$ cùng nằm trên một cặp NST (di truyền liên kết). **b) Đúng.** **c) Sai:** $Aa$ và $Ee$ nằm trên $2$ cặp NST khác nhau. **d) Sai:** Từ kiểu gene chỉ kết luận được có ít nhất $4$ cặp NST ($2n \\ge 8$), chưa đủ cơ sở khẳng định $2n = 12$."
+    },
+    {
+      "type": "tf",
+      "topic": "Bài 11: Liên kết & Hoán vị gene",
+      "question": "[Bài 11 - P.II] Mỗi nhận định sau đây là Đúng hay Sai về đặc điểm của hiện tượng hoán vị gene?",
+      "statements": [
+        { "text": "Tần số hoán vị gene không vượt quá $50\\%$.", "answer": true },
+        { "text": "Làm tăng khả năng xuất hiện các biến dị tổ hợp.", "answer": true },
+        { "text": "Tần số hoán vị gene bằng tổng tỉ lệ các loại giao tử hoán vị.", "answer": true },
+        { "text": "Tần số hoán vị gene tỉ lệ nghịch với khoảng cách giữa các gene trên NST.", "answer": false }
+      ],
+      "explain": "**a, b, c) Đúng.** **d) Sai:** Hai gene nằm càng xa nhau trên NST thì càng dễ trao đổi chéo $\\Rightarrow$ tần số hoán vị **tỉ lệ thuận** với khoảng cách giữa các gene."
+    },
+    {
+      "type": "tf",
+      "topic": "Bài 11: Liên kết & Hoán vị gene",
+      "question": "[Bài 11 - P.II] Khi tìm hiểu vai trò của liên kết gene, mỗi nhận định sau đây là Đúng hay Sai?",
+      "statements": [
+        { "text": "Liên kết gene giúp duy trì ổn định các tổ hợp kiểu gene tốt ở sinh vật.", "answer": true },
+        { "text": "Liên kết gene hoàn toàn đảm bảo sự di truyền ổn định của từng nhóm tính trạng.", "answer": true },
+        { "text": "Liên kết gene hoàn toàn góp phần tạo ra nhiều biến dị tổ hợp ở đời con.", "answer": false },
+        { "text": "Trong chọn giống, liên kết gene giúp chọn được nhóm tính trạng tốt luôn đi kèm với nhau.", "answer": true }
+      ],
+      "explain": "**a, b, d) Đúng.** **c) Sai:** Liên kết gene hoàn toàn **hạn chế** xuất hiện biến dị tổ hợp (chính hoán vị gene mới làm tăng biến dị tổ hợp)."
+    },
+    {
+      "type": "short",
+      "topic": "Bài 11: Liên kết & Hoán vị gene",
+      "question": "[Bài 11 - P.III] Ở đậu Hà Lan có bộ NST lưỡng bội $2n = 14$ thì có bao nhiêu nhóm gene liên kết?",
+      "answer": ["7"],
+      "explain": "Số nhóm gene liên kết ở mỗi loài bằng số NST trong bộ đơn bội ($n$). Với $2n = 14 \\Rightarrow n = 7$ nhóm gene liên kết."
+    },
+    {
+      "type": "short",
+      "topic": "Bài 11: Liên kết & Hoán vị gene",
+      "question": "[Bài 11 - P.III] Ở ruồi giấm, thực hiện phép lai $P: \\text{♀}\\dfrac{AB}{ab}X^D X^d \\times \\text{♂}\\dfrac{AB}{ab}X^D Y$ thu được $F_1$ có kiểu hình đồng hợp lặn về tất cả các tính trạng chiếm tỉ lệ $4{,}375\\%$. Tần số hoán vị gene là bao nhiêu phần trăm?",
+      "answer": ["30", "30%"],
+      "explain": "Xét riêng giới tính: $X^D X^d \\times X^D Y \\rightarrow X^d Y = 25\\%$. Suy ra tỉ lệ $\\dfrac{ab}{ab} = \\dfrac{4{,}375\\%}{25\\%} = 17{,}5\\%$. Vì ruồi đực không hoán vị ($ab = 0{,}5$) nên ruồi cái cho giao tử liên kết $ab = \\dfrac{0{,}175}{0{,}5} = 0{,}35 = 35\\%$. Vậy tần số hoán vị $f = 100\\% - 2\\cdot 35\\% = 30\\%$."
+    },
+    {
+      "type": "short",
+      "topic": "Bài 11: Liên kết & Hoán vị gene",
+      "question": "[Bài 11 - P.III] Cho phép lai $P: \\dfrac{AB}{ab} \\times \\dfrac{Ab}{aB}$, biết các gene liên kết hoàn toàn. Tính theo lí thuyết, tỉ lệ kiểu gene $\\dfrac{AB}{aB}$ ở $F_1$ là bao nhiêu phần trăm?",
+      "answer": ["25", "25%"],
+      "explain": "Cơ thể $\\dfrac{AB}{ab}$ cho $0{,}5\\, AB$; cơ thể $\\dfrac{Ab}{aB}$ cho $0{,}5\\, aB$. Suy ra tỉ lệ $\\dfrac{AB}{aB} = 0{,}5 \\times 0{,}5 = 0{,}25 = 25\\%$."
+    },
+    {
+      "type": "short",
+      "topic": "Bài 11: Liên kết & Hoán vị gene",
+      "question": "[Bài 11 - P.III] Biết quá trình giảm phân không xảy ra đột biến nhưng xảy ra hoán vị gene với tần số $40\\%$. Loại giao tử $ABD$ được sinh ra từ cơ thể có kiểu gene $\\dfrac{AB}{ab}Dd$ chiếm tỉ lệ bao nhiêu phần trăm?",
+      "answer": ["15", "15%"],
+      "explain": "Giao tử liên kết $AB = \\dfrac{100\\% - 40\\%}{2} = 30\\%$; giao tử $D = 50\\%$. Tỉ lệ giao tử $ABD = 30\\% \\times 50\\% = 15\\%$."
+    },
+    {
+      "type": "short",
+      "topic": "Bài 11: Liên kết & Hoán vị gene",
+      "question": "[Bài 11 - P.III] Hai cặp gene phân li độc lập quy định màu lông chuột: $A$ quy định lông đen, $a$ quy định lông nâu; $B$ giúp tích trữ sắc tố, $b$ không tích trữ sắc tố nên chuột có lông trắng. Trong quần thể có bao nhiêu kiểu gene quy định chuột lông trắng?",
+      "answer": ["3"],
+      "explain": "Chuột lông trắng khi không có allele $B$ (mang cặp $bb$), gồm **3** kiểu gene: $AAbb,\\; Aabb,\\; aabb$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 12: Đột biến NST",
+      "question": "[Bài 12 - P.I] Trong các dạng đột biến cấu trúc NST, dạng đột biến nào xảy ra trên một NST, chỉ làm thay đổi vị trí của gene trên NST mà không làm thay đổi số lượng gene?",
+      "options": ["Mất đoạn.", "Đảo đoạn.", "Lặp đoạn.", "Chuyển đoạn giữa hai NST."],
+      "answer": 1,
+      "explain": "**Đảo đoạn** chỉ làm thay đổi trật tự sắp xếp các gene trên một NST, không làm tăng hay giảm số lượng gene."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 12: Đột biến NST",
+      "question": "[Bài 12 - P.I] Dạng đột biến nào dưới đây rất quý trong chọn giống cây trồng nhằm tạo ra những giống năng suất cao, phẩm chất tốt, không hạt?",
+      "options": ["Đột biến gene.", "Đột biến dị bội.", "Thể ba nhiễm.", "Đột biến đa bội lẻ."],
+      "answer": 3,
+      "explain": "**Đột biến đa bội lẻ** ($3n, 5n...$) có tế bào to, sinh trưởng mạnh và bất thụ nên tạo quả không hạt (dưa hấu, nho, chuối...)."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 12: Đột biến NST",
+      "question": "[Bài 12 - P.I] Ở một thể đột biến, tế bào sinh dưỡng có hai cặp NST tương đồng mà mỗi cặp đều mất một chiếc, còn các cặp NST khác đều bình thường được gọi là",
+      "options": ["thể ba nhiễm.", "thể ba nhiễm kép.", "thể một nhiễm.", "thể một nhiễm kép."],
+      "answer": 3,
+      "explain": "Công thức bộ NST $2n - 1 - 1$ gọi là **thể một nhiễm kép**."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 12: Đột biến NST",
+      "question": "[Bài 12 - P.I] Đột biến số lượng NST gồm các dạng nào sau đây?",
+      "options": [
+        "Lệch bội (dị bội) và đa bội.",
+        "Đa bội chẵn và đa bội lẻ.",
+        "Mất, thêm và thay thế cặp nucleotide.",
+        "Mất đoạn, lặp đoạn, đảo đoạn và chuyển đoạn."
+      ],
+      "answer": 0,
+      "explain": "Đột biến số lượng NST được chia thành hai nhóm chính là **đột biến lệch bội (dị bội)** và **đột biến đa bội**."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 12: Đột biến NST",
+      "question": "[Bài 12 - P.I] Cơ thể tứ bội có kiểu gene $Aaaa$ giảm phân bình thường tạo giao tử $2n$. Loại giao tử $Aa$ chiếm tỉ lệ bao nhiêu?",
+      "options": ["$\\dfrac{1}{2}$.", "$\\dfrac{4}{6}$.", "$\\dfrac{1}{6}$.", "$\\dfrac{1}{3}$."],
+      "answer": 0,
+      "explain": "Cơ thể $Aaaa$ giảm phân cho $2$ loại giao tử với tỉ lệ $\\dfrac{3}{6} Aa : \\dfrac{3}{6} aa$, tức $Aa$ chiếm **$\\dfrac{1}{2}$**."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 12: Đột biến NST",
+      "question": "[Bài 12 - P.I] Xét một gene nằm trên NST thường có $2$ allele: $A$ quy định hoa đỏ trội hoàn toàn so với $a$ quy định hoa trắng. Cơ thể tam bội ($3n$) có bao nhiêu kiểu gene quy định kiểu hình hoa đỏ?",
+      "options": ["$1$.", "$2$.", "$3$.", "$4$."],
+      "answer": 2,
+      "explain": "Gồm **3** kiểu gene có ít nhất một allele trội $A$: $AAA,\\; AAa,\\; Aaa$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 12: Đột biến NST",
+      "question": "[Bài 12 - P.I] Thể đa bội trên thực tế được gặp chủ yếu ở nhóm sinh vật nào dưới đây?",
+      "options": ["Động vật.", "Thực vật.", "Vi sinh vật.", "Cả động vật và thực vật như nhau."],
+      "answer": 1,
+      "explain": "Đột biến đa bội rất phổ biến ở **thực vật** và hiếm gặp ở động vật bậc cao (do ảnh hưởng mạnh đến cơ chế xác định giới tính và phát triển phôi)."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 12: Đột biến NST",
+      "question": "[Bài 12 - P.I] Bộ NST ở loài $1$ là $2n_1$, ở loài $2$ là $2n_2$. Con lai song nhị bội (thể dị đa bội) của chúng giảm phân bình thường có thể tạo ra giao tử mang bộ NST là",
+      "options": ["$2n_1 + 2n_2$.", "$n_1 + n_2$.", "$2n_1 + 2n_1$.", "$n_1$."],
+      "answer": 1,
+      "explain": "Thể song nhị bội có bộ NST $2n_1 + 2n_2$ (các NST đều có cặp tương đồng) nên giảm phân bình thường tạo giao tử **$n_1 + n_2$**."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 12: Đột biến NST",
+      "question": "[Bài 12 - P.I] Hãy chọn loài cây thích hợp nhất trong các loài dưới đây để áp dụng colchicine tạo giống đa bội đem lại hiệu quả kinh tế cao:",
+      "options": ["Cây lúa.", "Cây đậu tương.", "Cây củ cải đường.", "Cây ngô."],
+      "answer": 2,
+      "explain": "**Củ cải đường** thu hoạch cơ quan sinh dưỡng (rễ củ) nên đa bội hóa giúp củ to, hàm lượng đường tăng rõ rệt (lúa, đậu tương, ngô là cây lấy hạt)."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 12: Đột biến NST",
+      "question": "[Bài 12 - P.I] Một loài thực vật có bộ NST $2n = 76$. Ở một thể bốn nhiễm kép ($2n + 2 + 2$), số NST của một tế bào khi đang ở **kì sau của giảm phân II** là",
+      "options": ["$80$ NST đơn.", "$40$ NST đơn.", "$76$ NST đơn.", "$38$ NST đơn."],
+      "answer": 0,
+      "explain": "Thể bốn nhiễm kép có $2n + 2 + 2 = 80$ NST. Sau giảm phân I, mỗi tế bào con nhận $40$ NST kép; đến **kì sau giảm phân II** mỗi NST kép tách tâm động thành $2$ NST đơn $\\Rightarrow$ có **$80$ NST đơn**."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 12: Đột biến NST",
+      "question": "[Bài 12 - P.I] Ở người, bệnh/hội chứng di truyền nào sau đây **không** liên quan đến đột biến số lượng NST?",
+      "options": ["Bệnh ung thư máu ác tính.", "Hội chứng Down.", "Hội chứng Klinefelter.", "Hội chứng Turner."],
+      "answer": 0,
+      "explain": "**Bệnh ung thư máu ác tính** do đột biến **cấu trúc** NST (chuyển đoạn tương hỗ giữa NST số 9 và số 22 / mất đoạn NST số 22), không phải đột biến số lượng."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 12: Đột biến NST",
+      "question": "[Bài 12 - P.I] Một thể đột biến có kiểu gene $AAAA$. Thể đột biến này có thể có công thức bộ NST là",
+      "options": [
+        "$2n + 2$ hoặc $4n$.",
+        "$4n$ hoặc $2n + 1 + 1$.",
+        "$2n + 1 + 1$ hoặc $2n + 2$.",
+        "$2n + 2$ hoặc $4n$ hoặc $2n + 1 + 1$."
+      ],
+      "answer": 0,
+      "explain": "Vì có $4$ chiếc NST thuộc cùng một cặp tương đồng nên chỉ có thể là **thể bốn ($2n + 2$)** hoặc **thể tứ bội ($4n$)**."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 12: Đột biến NST",
+      "question": "[Bài 12 - P.I] Cơ thể lưỡng bội ($2n$) có kiểu gene $AABBDDEE$. Nếu kiểu gene $AABBBDDEEE$ là một thể đột biến số lượng NST thì nó thuộc dạng",
+      "options": ["thể ba nhiễm kép.", "thể ba nhiễm.", "thể bốn nhiễm.", "thể tam bội."],
+      "answer": 0,
+      "explain": "Có $2$ cặp NST (cặp $B$ và cặp $E$) đều tăng thêm $1$ chiếc $\\Rightarrow 2n + 1 + 1$, gọi là **thể ba nhiễm kép**."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 12: Đột biến NST",
+      "question": "[Bài 12 - P.I] Đột biến làm tăng cường hoạt tính/hàm lượng enzyme amylase ở lúa đại mạch (có ý nghĩa trong công nghiệp sản xuất bia) thuộc dạng",
+      "options": ["mất đoạn NST.", "lặp đoạn NST.", "đảo đoạn NST.", "chuyển đoạn NST."],
+      "answer": 1,
+      "explain": "**Lặp đoạn NST** làm tăng số bản sao của gene mã hóa enzyme amylase ở lúa đại mạch."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 12: Đột biến NST",
+      "question": "[Bài 12 - P.I] Ở một tế bào sinh dục, sự không phân li của toàn bộ bộ NST $2n$ trong giảm phân I (giảm phân II diễn ra bình thường) sẽ tạo ra loại giao tử đột biến có bộ NST là",
+      "options": ["giao tử $2n$.", "giao tử $n$.", "giao tử $4n$.", "giao tử $3n$."],
+      "answer": 0,
+      "explain": "Không phân li toàn bộ NST ở GP I làm một tế bào con nhận trọn $2n$ NST kép (tế bào kia là $0$), sau GP II bình thường tạo **giao tử $2n$** (và giao tử $0$)."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 12: Đột biến NST",
+      "question": "[Bài 12 - P.I] Ở ruồi giấm ($2n = 8$), một cá thể đột biến có số lượng NST mỗi cặp như sau: cặp $1$ có $2$ chiếc, cặp $2$ có $4$ chiếc, cặp $3$ và cặp $4$ đều có $2$ chiếc. Ruồi này thuộc thể đột biến",
+      "options": ["thể tứ bội.", "thể ba nhiễm.", "thể một nhiễm.", "thể bốn nhiễm."],
+      "answer": 3,
+      "explain": "Chỉ có riêng cặp số $2$ tăng thêm $2$ chiếc ($4$ chiếc), các cặp khác bình thường $\\Rightarrow 2n + 2$, là **thể bốn nhiễm**."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 12: Đột biến NST",
+      "question": "[Bài 12 - P.I] Loại đột biến nào sau đây có thể xảy ra ở cả trong nhân và ngoài nhân tế bào?",
+      "options": ["Đột biến NST.", "Đột biến gene.", "Đột biến lệch bội.", "Cả đột biến NST và đột biến gene."],
+      "answer": 1,
+      "explain": "DNA ngoài nhân (trong ti thể, lục lạp) dạng vòng trần, không có cấu trúc NST nên chỉ xảy ra **đột biến gene**, không có đột biến NST."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 12: Đột biến NST",
+      "question": "[Bài 12 - P.I] Sử dụng hóa chất colchicine để gây đột biến đa bội hóa thì tác động chủ yếu vào pha nào của chu kì tế bào?",
+      "options": ["Pha $S$.", "Pha $G_1$.", "Pha $G_2$.", "Pha $M$."],
+      "answer": 3,
+      "explain": "Colchicine ức chế sự hình thành thoi phân bào ở kì đầu của **pha $M$** (nguyên phân), làm toàn bộ bộ NST đã nhân đôi không phân li."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 12: Đột biến NST",
+      "question": "[Bài 12 - P.I] Trong tự nhiên, trên cây hoa giấy có những cành hoa trắng xen với những cành hoa đỏ là sự biểu hiện của loại đột biến nào?",
+      "options": ["Đột biến tiền phôi.", "Đột biến giao tử.", "Đột biến xôma.", "Thường biến."],
+      "answer": 2,
+      "explain": "Đột biến xảy ra trong nguyên phân ở tế bào sinh dưỡng tạo thể khảm (một cành mang kiểu hình khác) là **đột biến xôma**."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 12: Đột biến NST",
+      "question": "[Bài 12 - P.I] Sự không phân li của toàn bộ bộ NST $2n$ trong nguyên phân ở đỉnh sinh trưởng của một cành cây có thể tạo nên",
+      "options": [
+        "cành đa bội lệch.",
+        "cành tứ bội trên cây lưỡng bội.",
+        "thể bốn nhiễm.",
+        "cả cây là thể tứ bội."
+      ],
+      "answer": 1,
+      "explain": "Tế bào ở đỉnh sinh trưởng của cành bị nhân đôi thành $4n$ rồi tiếp tục nguyên phân sẽ phát triển thành **cành tứ bội ($4n$) trên cây lưỡng bội ($2n$)**."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 12: Đột biến NST",
+      "question": "[Bài 12 - P.I] Trong các hội chứng ở người sau đây, hội chứng nào có công thức bộ NST khác dạng với các hội chứng còn lại?",
+      "options": [
+        "Hội chứng Turner.",
+        "Hội chứng Down.",
+        "Hội chứng siêu nữ ($XXX$).",
+        "Hội chứng Klinefelter ($XXY$)."
+      ],
+      "answer": 0,
+      "explain": "**Hội chứng Turner** là thể một ($2n - 1 = 45$, cặp giới tính $XO$), còn Down, siêu nữ và Klinefelter đều là thể ba ($2n + 1 = 47$)."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 12: Đột biến NST",
+      "question": "[Bài 12 - P.I] Điểm khác biệt cơ bản giữa đột biến lệch bội và đột biến đa bội là",
+      "options": [
+        "loại tác nhân gây ra đột biến.",
+        "thời điểm xảy ra đột biến.",
+        "số cặp nhiễm sắc thể bị đột biến.",
+        "loại nhiễm sắc thể xảy ra đột biến."
+      ],
+      "answer": 2,
+      "explain": "Lệch bội chỉ thay đổi số lượng ở **một hoặc một số cặp NST**, còn đa bội thay đổi đồng loạt ở **toàn bộ các cặp NST**."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 12: Đột biến NST",
+      "question": "[Bài 12 - P.I] Xét một gene nằm trên NST thường có $2$ allele: $A$ hoa đỏ trội hoàn toàn so với $a$ hoa trắng. Cơ thể tứ bội ($4n$) có bao nhiêu kiểu gene quy định kiểu hình hoa đỏ?",
+      "options": ["$1$.", "$2$.", "$3$.", "$4$."],
+      "answer": 3,
+      "explain": "Gồm **4** kiểu gene: $AAAA,\\; AAAa,\\; AAaa,\\; Aaaa$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 12: Đột biến NST",
+      "question": "[Bài 12 - P.I] Ở đậu Hà Lan, $A$ quy định hoa đỏ trội hoàn toàn so với $a$ quy định hoa trắng. Giả sử các giao tử đều có sức sống và thụ tinh bình thường, phép lai giữa cây tam bội $Aaa$ với cây $AAa$ cho đời con có tỉ lệ kiểu hình là",
+      "options": ["$12 : 1$.", "$11 : 1$.", "$35 : 1$.", "$3 : 1$."],
+      "answer": 1,
+      "explain": "Cây $Aaa$ cho giao tử chỉ chứa $a$ ($a, aa$) chiếm $\\dfrac{3}{6} = \\dfrac{1}{2}$; cây $AAa$ cho giao tử chỉ chứa $a$ ($a$) chiếm $\\dfrac{1}{6}$. Tỉ lệ hoa trắng $= \\dfrac{1}{2} \\times \\dfrac{1}{6} = \\dfrac{1}{12} \\Rightarrow$ tỉ lệ kiểu hình **$11$ đỏ : $1$ trắng**."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 12: Đột biến NST",
+      "question": "[Bài 12 - P.I] Ở đậu Hà Lan, $A$ quy định hoa đỏ trội hoàn toàn so với $a$ quy định hoa trắng. Phép lai giữa hai cây tứ bội $AAaa \\times Aaaa$ cho đời con có tỉ lệ **kiểu gene** là",
+      "options": ["$1 : 5 : 5 : 1$.", "$1 : 1 : 1 : 1$.", "$11 : 1$.", "$1 : 4 : 4 : 1$."],
+      "answer": 0,
+      "explain": "$AAaa$ cho $\\left(\\dfrac{1}{6}AA : \\dfrac{4}{6}Aa : \\dfrac{1}{6}aa\\right)$; $Aaaa$ cho $\\left(\\dfrac{1}{2}Aa : \\dfrac{1}{2}aa\\right)$. Nhân hai nhóm giao tử thu được $\\dfrac{1}{12}AAAa : \\dfrac{5}{12}AAaa : \\dfrac{5}{12}Aaaa : \\dfrac{1}{12}aaaa$ (**$1 : 5 : 5 : 1$**)."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 12: Đột biến NST",
+      "question": "[Bài 12 - P.I] Ở một loài thực vật, $A$ quy định hạt nâu trội hoàn toàn so với $a$ quy định hạt trắng; các cây tứ bội giảm phân đều cho giao tử $2n$. Phép lai nào sau đây **không** thể tạo ra đời con có kiểu hình hạt màu trắng?",
+      "options": ["$AAaa \\times AAaa$.", "$AAAa \\times aaaa$.", "$Aaaa \\times Aaaa$.", "$AAaa \\times Aaaa$."],
+      "answer": 1,
+      "explain": "Cơ thể **$AAAa$** chỉ cho giao tử $AA$ và $Aa$ (không tạo được giao tử $aa$) nên phép lai $AAAa \\times aaaa$ cho $100\\%$ hạt nâu."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 12: Đột biến NST",
+      "question": "[Bài 12 - P.I] Ở đậu Hà Lan, $A$ hoa đỏ trội hoàn toàn $a$ hoa trắng. Phép lai giữa hai cây tứ bội $AAaa \\times AAaa$ cho đời con có tỉ lệ **kiểu gene** là",
+      "options": [
+        "$1 : 8 : 18 : 8 : 1$.",
+        "$1 : 8 : 16 : 8 : 1$.",
+        "$1 : 5 : 5 : 1$.",
+        "$35 : 1$."
+      ],
+      "answer": 0,
+      "explain": "$\\left(\\dfrac{1}{6}AA : \\dfrac{4}{6}Aa : \\dfrac{1}{6}aa\\right)^2 = \\dfrac{1}{36}AAAA : \\dfrac{8}{36}AAAa : \\dfrac{18}{36}AAaa : \\dfrac{8}{36}Aaaa : \\dfrac{1}{36}aaaa$ (**$1 : 8 : 18 : 8 : 1$**)."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 12: Đột biến NST",
+      "question": "[Bài 12 - P.I] Ở người có bộ NST lưỡng bội $2n = 46$. Số NST trong tế bào sinh dưỡng của các thể đột biến: hội chứng tiếng mèo kêu, thể ba nhiễm, thể một nhiễm kép lần lượt là",
+      "options": ["$45;\\; 47;\\; 48$.", "$46;\\; 47;\\; 48$.", "$46;\\; 47;\\; 44$.", "$45;\\; 45;\\; 48$."],
+      "answer": 2,
+      "explain": "Tiếng mèo kêu là mất đoạn vai ngắn NST số 5 (đột biến cấu trúc $\\Rightarrow$ vẫn **$46$** NST); thể ba nhiễm $2n + 1 = 47$; thể một nhiễm kép $2n - 1 - 1 = 44$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 12: Đột biến NST",
+      "question": "[Bài 12 - P.I] Một loài có bộ NST $2n = 24$. Một thể đột biến ba nhiễm kép ($2n + 1 + 1$) giảm phân bình thường thì loại giao tử có $14$ NST chiếm tỉ lệ",
+      "options": ["$0\\%$.", "$50\\%$.", "$25\\%$.", "$75\\%$."],
+      "answer": 2,
+      "explain": "Ta có $n = 12$. Giao tử mang $14 = n + 1 + 1$ NST phải nhận cùng lúc $2$ chiếc từ cả hai cặp bị đột biến ba nhiễm $\\Rightarrow \\dfrac{1}{2} \\times \\dfrac{1}{2} = 25\\%$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 12: Đột biến NST",
+      "question": "[Bài 12 - P.I] Ở một thể đột biến một nhiễm kép ($2n - 1 - 1$), mỗi tế bào sinh dưỡng có $18$ NST. Trong điều kiện giảm phân bình thường, tỉ lệ giao tử có $9$ NST được tạo ra là",
+      "options": ["$100\\%$.", "$50\\%$.", "$75\\%$.", "$25\\%$."],
+      "answer": 1,
+      "explain": "Từ $2n - 2 = 18 \\Rightarrow 2n = 20 \\Rightarrow n = 10$. Giao tử có $9 = n - 1$ NST bị thiếu $1$ chiếc ở đúng $1$ trong $2$ cặp đột biến: $\\left(\\dfrac{1}{2}\\cdot\\dfrac{1}{2}\\right) + \\left(\\dfrac{1}{2}\\cdot\\dfrac{1}{2}\\right) = 50\\%$."
+    },
+    {
+      "type": "tf",
+      "topic": "Bài 12: Đột biến NST",
+      "question": "[Bài 12 - P.II] Một loài có bộ NST lưỡng bội $2n = 12$. Khi loài này bị đột biến, các nhận định sau đây là đúng hay sai?",
+      "statements": [
+        { "text": "Thể đột biến mất đoạn NST có $11$ NST trong tế bào sinh dưỡng.", "answer": false },
+        { "text": "Có tối đa $6$ dạng đột biến thể một tương ứng với các cặp NST.", "answer": true },
+        { "text": "Số NST trong tế bào sinh dưỡng của thể ba nhiễm là $36$.", "answer": false },
+        { "text": "Thể đột biến một nhiễm khi giảm phân có thể tạo giao tử có $5$ NST.", "answer": true }
+      ],
+      "explain": "**a) Sai:** Mất đoạn là đột biến cấu trúc nên tế bào vẫn có $12$ NST. **b) Đúng:** Có $n = 6$ cặp NST nên có tối đa $6$ dạng thể một. **c) Sai:** Thể ba nhiễm có $2n + 1 = 13$ NST. **d) Đúng:** Thể một giảm phân tạo giao tử $n = 6$ và giao tử $n - 1 = 5$."
+    },
+    {
+      "type": "tf",
+      "topic": "Bài 12: Đột biến NST",
+      "question": "[Bài 12 - P.II] Một loài có bộ NST lưỡng bội $2n = 36$. Khi loài này bị đột biến, các nhận định sau đây là đúng hay sai?",
+      "statements": [
+        { "text": "Thể đột biến lặp đoạn NST có $37$ NST trong tế bào sinh dưỡng.", "answer": false },
+        { "text": "Có tối đa $18$ dạng đột biến thể một tương ứng với các cặp NST.", "answer": true },
+        { "text": "Số NST có trong tế bào sinh dưỡng của thể ba nhiễm là $54$.", "answer": false },
+        { "text": "Thể đột biến ba nhiễm khi giảm phân có thể tạo giao tử có $19$ NST.", "answer": true }
+      ],
+      "explain": "**a) Sai:** Lặp đoạn không làm thay đổi số lượng NST (vẫn là $36$). **b) Đúng:** $n = 18$. **c) Sai:** Thể ba nhiễm có $2n + 1 = 37$ NST ($54 = 3n$ là thể tam bội). **d) Đúng:** Thể ba tạo giao tử $n = 18$ và $n + 1 = 19$."
+    },
+    {
+      "type": "short",
+      "topic": "Bài 12: Đột biến NST",
+      "question": "[Bài 12 - P.III] Ở một loài thực vật có bộ NST $2n = 20$, tối đa sẽ có bao nhiêu loại đột biến thể ba nhiễm kép?",
+      "answer": ["45"],
+      "explain": "Số cặp NST là $n = 10$. Số loại thể ba nhiễm kép tối đa là tổ hợp chập $2$ của $10$: $C_{10}^2 = \\dfrac{10 \\times 9}{2} = 45$."
+    },
+    {
+      "type": "short",
+      "topic": "Bài 12: Đột biến NST",
+      "question": "[Bài 12 - P.III] Một gene gồm $2$ allele ($A, a$), trội lặn hoàn toàn. Thực hiện phép lai giữa hai cây tứ bội $P: AAaa \\times AAaa$. Theo lí thuyết, $F_1$ thu được tối đa bao nhiêu loại kiểu gene?",
+      "answer": ["5"],
+      "explain": "$F_1$ thu được **5** loại kiểu gene: $AAAA,\\; AAAa,\\; AAaa,\\; Aaaa,\\; aaaa$."
+    },
+    {
+      "type": "short",
+      "topic": "Bài 12: Đột biến NST",
+      "question": "[Bài 12 - P.III] Một loài có bộ NST $2n = 24$. Ở loài này sẽ có tối đa bao nhiêu loại thể đột biến tam nhiễm kép?",
+      "answer": ["66"],
+      "explain": "Ta có $n = 12$ cặp NST. Số loại thể tam nhiễm kép tối đa là $C_{12}^2 = \\dfrac{12 \\times 11}{2} = 66$."
+    },
+    {
+      "type": "short",
+      "topic": "Bài 13: Di truyền người",
+      "question": "[Bài 13 - P.III] Cho các bước tiến hành nghiên cứu di truyền tế bào ở người:<br>(1) So sánh bộ nhiễm sắc thể của người bệnh với nhiễm sắc thể đồ của người bình thường.<br>(2) Nhuộm tế bào của người bệnh để quan sát và sắp xếp lại bộ NST.<br>(3) Xác định bệnh, tật hay hội chứng di truyền do đột biến cấu trúc hay đột biến số lượng NST gây ra.<br>Hãy viết liền thứ tự đúng của các bước trên.",
+      "answer": ["213"],
+      "explain": "Trình tự đúng: **(2)** Nhuộm, quan sát và lập bộ NST $\\rightarrow$ **(1)** So sánh với NST đồ chuẩn $\\rightarrow$ **(3)** Kết luận dạng đột biến gây bệnh $\\Rightarrow$ **213**."
+    },
+    {
+      "type": "short",
+      "topic": "Bài 13: Di truyền người",
+      "question": "[Bài 13 - P.III] Ở người, mắt nâu trội hoàn toàn so với mắt xanh, da đen trội hoàn toàn so với da trắng; hai cặp gene nằm trên $2$ cặp NST thường khác nhau. Một cặp vợ chồng mắt nâu, da đen sinh con đầu lòng mắt xanh, da trắng. Xác suất để họ sinh đứa con thứ $2$ là con gái và có kiểu hình giống bố mẹ là bao nhiêu phần trăm (làm tròn đến $1$ chữ số sau dấu phẩy)?",
+      "answer": ["28.1", "28.1%"],
+      "explain": "Vì sinh con $aabb$ nên bố mẹ đều có kiểu gene $AaBb$. Xác suất sinh con gái mắt nâu, da đen ($A\\-B\\-$) là $\\dfrac{1}{2} \\times \\dfrac{3}{4} \\times \\dfrac{3}{4} = \\dfrac{9}{32} = 28{,}125\\% \\approx 28{,}1\\%$."
+    },
+    {
+      "type": "short",
+      "topic": "Bài 13: Di truyền người",
+      "question": "[Bài 13 - P.III] Bệnh bạch tạng ở người do allele lặn nằm trên NST thường quy định. Một cặp vợ chồng bình thường nhưng con gái đầu lòng bị bạch tạng. Xác suất để họ sinh $2$ người con tiếp theo đều là con trai và không bị bạch tạng là bao nhiêu (viết dạng số thập phân, làm tròn đến $2$ chữ số sau dấu phẩy)?",
+      "answer": ["0.14"],
+      "explain": "Bố mẹ bình thường sinh con bị bệnh ($aa$) $\\Rightarrow$ bố mẹ đều dị hợp $Aa$. Xác suất mỗi đứa con là trai không bệnh là $\\dfrac{1}{2} \\times \\dfrac{3}{4} = \\dfrac{3}{8}$. Xác suất sinh $2$ người con liên tiếp như vậy là $\\left(\\dfrac{3}{8}\\right)^2 = \\dfrac{9}{64} \\approx 0{,}14$."
+    }
+  ]
+}

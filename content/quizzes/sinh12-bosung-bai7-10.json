@@ -1,0 +1,474 @@
+{
+  "title": "Sinh 12 — Đề bổ sung HK1 (Phần 1: Bài 7 – Bài 10)",
+  "description": "50 câu hỏi mới đã lọc sạch trùng lặp (gồm 3 câu bổ sung Bài 9 từ tài liệu mới và câu tinh lọc Bài 7, 8, 9, 10 từ đề cương HK1), đầy đủ 3 dạng kèm hình SVG & lời giải chi tiết.",
+  "questions": [
+    {
+      "type": "mcq",
+      "topic": "Bài 7: Cấu trúc NST",
+      "question": "[Bài 7 - P.I] Vật chất của hiện tượng di truyền ở cấp độ tế bào là",
+      "options": ["RNA.", "protein.", "NST.", "DNA."],
+      "answer": 2,
+      "explain": "**Nhiễm sắc thể (NST)** là vật chất di truyền ở cấp độ tế bào (còn DNA là vật chất di truyền ở cấp độ phân tử)."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 7: Cấu trúc NST",
+      "question": "[Bài 7 - P.I] Nhóm sinh vật nào sau đây có vật chất di truyền gồm một phân tử DNA dạng vòng?",
+      "options": ["Virus.", "Nấm.", "Vi khuẩn.", "Tảo."],
+      "answer": 2,
+      "explain": "**Vi khuẩn** (sinh vật nhân sơ) có vật chất di truyền ở vùng nhân là một phân tử DNA mạch kép, dạng vòng, không liên kết với protein histone."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 7: Cấu trúc NST",
+      "question": "[Bài 7 - P.I] Vật chất di truyền của nhóm sinh vật nào dưới đây có thể chỉ là RNA?",
+      "options": ["Nấm.", "Retrovirus.", "Tảo.", "Vi khuẩn."],
+      "answer": 1,
+      "explain": "Nhiều loại virus, điển hình là **Retrovirus** (như HIV, SARS-CoV-2...), có vật chất di truyền là phân tử RNA."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 7: Cấu trúc NST",
+      "question": "[Bài 7 - P.I] Phân tử DNA liên kết với protein mà chủ yếu là histone đã tạo nên cấu trúc đặc biệt gọi là NST. Cấu trúc này **không** thể phát hiện ở tế bào của sinh vật nào sau đây?",
+      "options": ["Tảo lục.", "Vi khuẩn.", "Ruồi giấm.", "Động vật có vú."],
+      "answer": 1,
+      "explain": "**Vi khuẩn** là sinh vật nhân sơ, DNA dạng vòng trần không liên kết với protein histone nên không có cấu trúc NST điển hình."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 7: Cấu trúc NST",
+      "question": "[Bài 7 - P.I] Ở sinh vật nhân thực, đơn vị cấu trúc cơ bản gồm một đoạn phân tử DNA chứa $146$ cặp nucleotide quấn quanh $8$ phân tử protein histone được gọi là",
+      "options": ["DNA.", "nucleosome.", "sợi cơ bản.", "sợi nhiễm sắc."],
+      "answer": 1,
+      "explain": "Đó là cấu tạo của **nucleosome** — đơn vị cấu trúc cơ bản của NST."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 7: Cấu trúc NST",
+      "question": "[Bài 7 - P.I] Trình tự nucleotide trong phân tử DNA có tác dụng bảo vệ và làm cho các NST không dính vào nhau nằm ở vị trí nào?",
+      "options": ["Tâm động của NST.", "Hai đầu mút của NST.", "Eo thứ cấp của NST.", "Điểm khởi đầu tái bản."],
+      "answer": 1,
+      "explain": "**Hai đầu mút (telomere)** có trình tự nucleotide lặp lại giúp bảo vệ NST khỏi bị phân hủy và ngăn các NST dính vào nhau."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 7: Cấu trúc NST",
+      "question": "[Bài 7 - P.I] Trong chu kì tế bào, NST co xoắn cực đại và được quan sát rõ nhất bằng kính hiển vi ở thời điểm nào sau đây?",
+      "options": ["Kì trung gian.", "Kì giữa.", "Kì sau.", "Kì cuối."],
+      "answer": 1,
+      "explain": "Ở **kì giữa** phân bào, NST đóng xoắn cực đại, có hình dạng đặc trưng và xếp thành hàng trên mặt phẳng xích đạo nên dễ quan sát nhất."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 7: Cấu trúc NST",
+      "question": "[Bài 7 - P.I] Ở phần lớn các loài động vật lưỡng bội và sinh sản hữu tính, bộ NST đơn bội ($n$) gặp ở",
+      "options": ["giao tử (trứng và tinh trùng).", "tế bào sinh dưỡng.", "các phôi bào.", "tế bào sinh dục sơ khai."],
+      "answer": 0,
+      "explain": "Tế bào sinh dưỡng, phôi bào và tế bào sinh dục sơ khai đều có bộ NST lưỡng bội ($2n$); chỉ có **giao tử** (sau giảm phân) mang bộ NST đơn bội ($n$)."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 7: Cấu trúc NST",
+      "question": "[Bài 7 - P.I] NST dài gấp nhiều lần so với đường kính của tế bào, nhưng vẫn được xếp gọn trong nhân vì",
+      "options": ["đường kính của nó rất nhỏ.", "nó được cắt thành nhiều đoạn.", "nó được đóng xoắn ở nhiều cấp độ.", "nó được dồn nén lại thành nhân con."],
+      "answer": 2,
+      "explain": "DNA liên kết với protein histone và **đóng xoắn ở nhiều cấp độ** (nucleosome $\\rightarrow$ sợi cơ bản $\\rightarrow$ vùng xếp cuộn $\\rightarrow$ chromatid) giúp thu gọn chiều dài hàng nghìn lần."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 7: Cấu trúc NST",
+      "question": "[Bài 7 - P.I] Ở các loài sinh sản hữu tính, bộ NST ổn định được duy trì không đổi qua các thế hệ tế bào và thế hệ cơ thể là nhờ vào quá trình",
+      "options": ["nguyên phân.", "giảm phân và thụ tinh.", "nguyên phân và giảm phân.", "nguyên phân, giảm phân và thụ tinh."],
+      "answer": 3,
+      "explain": "Sự kết hợp của cả ba cơ chế **nguyên phân, giảm phân và thụ tinh** giúp duy trì ổn định bộ NST $2n$ đặc trưng của loài qua các thế hệ tế bào và cơ thể."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 7: Cấu trúc NST",
+      "question": "[Bài 7 - P.I] Xét về mối quan hệ giữa tiến hóa và NST, nội dung nào sau đây là đúng?",
+      "options": [
+        "Số lượng và hình thái của NST không phản ánh mức độ tiến hóa của loài.",
+        "Loài có số lượng NST càng ít thì loài đó càng tiến hóa.",
+        "Số lượng NST và hình thái NST đều phản ánh mức độ tiến hóa của loài.",
+        "Loài có số lượng NST càng nhiều thì loài đó càng tiến hóa."
+      ],
+      "answer": 0,
+      "explain": "**Số lượng và hình thái NST không phản ánh trình độ tiến hóa** của loài (VD: người có $2n = 46$ ít hơn gà $2n = 78$ hay dương xỉ $2n > 1000$)."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 7: Cấu trúc NST",
+      "question": "[Bài 7 - P.I] Chức năng nào sau đây **không** phải là chức năng của NST?",
+      "options": [
+        "Lưu trữ, bảo quản và truyền đạt thông tin di truyền.",
+        "Điều hòa hoạt động của gene.",
+        "Giúp chia đều vật chất di truyền cho các tế bào con trong phân bào.",
+        "Giúp chia đều các bào quan cho các tế bào con trong phân bào."
+      ],
+      "answer": 3,
+      "explain": "NST không có chức năng **chia đều các bào quan** (ti thể, lục lạp, ribosome phân chia tương đối ngẫu nhiên theo tế bào chất)."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 7: Cấu trúc NST",
+      "question": "[Bài 7 - P.I] Xét một tế bào lưỡng bội của một loài sinh vật chứa hàm lượng DNA gồm $6 \\times 10^9$ cặp nucleotide. Khi bước vào kì đầu của quá trình nguyên phân, tế bào này có hàm lượng DNA gồm",
+      "options": ["$18 \\times 10^9$ cặp nucleotide.", "$6 \\times 10^9$ cặp nucleotide.", "$24 \\times 10^9$ cặp nucleotide.", "$12 \\times 10^9$ cặp nucleotide."],
+      "answer": 3,
+      "explain": "Trước khi vào kì đầu nguyên phân, DNA đã trải qua pha S của kì trung gian và nhân đôi, nên hàm lượng DNA tăng gấp đôi: $2 \\times 6 \\times 10^9 = 12 \\times 10^9$ cặp nucleotide."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 7: Cấu trúc NST",
+      "question": "[Bài 7 - P.I] Dựa vào các mức cấu trúc siêu hiển vi của NST điển hình ở sinh vật nhân thực, đường kính của NST kép ở kì giữa của nguyên phân khoảng bao nhiêu (biết mỗi NST kép gồm 2 chromatid đính nhau ở tâm động)?",
+      "options": ["$10\\text{ nm}$.", "$20\\text{ nm}$.", "$700\\text{ nm}$.", "$1400\\text{ nm}$."],
+      "answer": 3,
+      "explain": "Mỗi chromatid ở kì giữa có đường kính khoảng $700\\text{ nm}$, nên một NST kép gồm $2$ chromatid có đường kính khoảng **$1400\\text{ nm}$**."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 7: Cấu trúc NST",
+      "question": "[Bài 7 - P.I] Ở ngô có bộ nhiễm sắc thể $2n = 20$. Cho biết quá trình phân bào không xảy ra đột biến. Trong các giai đoạn sau, có bao nhiêu giai đoạn mà mỗi tế bào có **$20$ nhiễm sắc thể đơn**?<br>(1) Pha $G_1$ của kì trung gian. &nbsp;&nbsp; (2) Pha $G_2$ của kì trung gian. &nbsp;&nbsp; (3) Kì giữa của nguyên phân.<br>(4) Kì sau của giảm phân II. &nbsp;&nbsp; (5) Kì sau của giảm phân I. &nbsp;&nbsp; (6) Kì đầu của nguyên phân.",
+      "options": ["$2$.", "$3$.", "$4$.", "$5$."],
+      "answer": 0,
+      "explain": "Chỉ có **2 giai đoạn** tế bào chứa $20$ NST đơn là **(1) Pha $G_1$** ($2n$ đơn) và **(4) Kì sau giảm phân II** ($n$ NST kép tách tâm động thành $2n = 20$ NST đơn). Các giai đoạn (2), (3), (5), (6) đều là $20$ NST kép."
+    },
+    {
+      "type": "tf",
+      "topic": "Bài 7: Cấu trúc NST",
+      "question": "[Bài 7 - P.II] Một tế bào $A$ của cơ thể động vật dị hợp về tất cả các gene đang thực hiện phân bào như hình vẽ dưới đây:<div style='margin:12px 0;text-align:center;'><svg viewBox='0 0 360 200' style='max-width:340px;width:100%;height:auto;background:#ffffff;border-radius:10px;border:1px solid #cbd5e1;padding:6px;' xmlns='http://www.w3.org/2000/svg'><ellipse cx='180' cy='100' rx='165' ry='86' fill='#f8fafc' stroke='#0f172a' stroke-width='2'/><circle cx='28' cy='100' r='5' fill='#0f172a'/><circle cx='332' cy='100' r='5' fill='#0f172a'/><line x1='28' y1='100' x2='115' y2='45' stroke='#64748b' stroke-width='1.2'/><line x1='28' y1='100' x2='115' y2='82' stroke='#64748b' stroke-width='1.2'/><line x1='28' y1='100' x2='115' y2='122' stroke='#64748b' stroke-width='1.2'/><line x1='28' y1='100' x2='115' y2='158' stroke='#64748b' stroke-width='1.2'/><line x1='332' y1='100' x2='245' y2='45' stroke='#64748b' stroke-width='1.2'/><line x1='332' y1='100' x2='245' y2='82' stroke='#64748b' stroke-width='1.2'/><line x1='332' y1='100' x2='245' y2='122' stroke='#64748b' stroke-width='1.2'/><line x1='332' y1='100' x2='245' y2='158' stroke='#64748b' stroke-width='1.2'/><polyline points='132,33 115,45 132,56' fill='none' stroke='#0f172a' stroke-width='2.4'/><polyline points='132,70 115,82 132,93' fill='none' stroke='#0f172a' stroke-width='2.4'/><polyline points='132,110 115,122 132,133' fill='none' stroke='#0f172a' stroke-width='2.4'/><polyline points='132,146 115,158 132,169' fill='none' stroke='#0f172a' stroke-width='2.4'/><polyline points='228,33 245,45 228,56' fill='none' stroke='#0f172a' stroke-width='2.4'/><polyline points='228,70 245,82 228,93' fill='none' stroke='#0f172a' stroke-width='2.4'/><polyline points='228,110 245,122 228,133' fill='none' stroke='#0f172a' stroke-width='2.4'/><polyline points='228,146 245,158 228,169' fill='none' stroke='#0f172a' stroke-width='2.4'/><text x='136' y='38' font-family='sans-serif' font-size='12' font-weight='700' fill='#0f172a'>A</text><text x='136' y='58' font-family='sans-serif' font-size='12' font-weight='700' fill='#0f172a'>B</text><text x='136' y='75' font-family='sans-serif' font-size='12' font-weight='700' fill='#0f172a'>D</text><text x='136' y='95' font-family='sans-serif' font-size='12' font-weight='700' fill='#0f172a'>e</text><text x='136' y='115' font-family='sans-serif' font-size='12' font-weight='700' fill='#0f172a'>m</text><text x='136' y='135' font-family='sans-serif' font-size='12' font-weight='700' fill='#0f172a'>N</text><text x='136' y='151' font-family='sans-serif' font-size='12' font-weight='700' fill='#0f172a'>M</text><text x='136' y='171' font-family='sans-serif' font-size='12' font-weight='700' fill='#0f172a'>n</text><text x='212' y='38' font-family='sans-serif' font-size='12' font-weight='700' fill='#0f172a'>A</text><text x='212' y='58' font-family='sans-serif' font-size='12' font-weight='700' fill='#0f172a'>B</text><text x='212' y='75' font-family='sans-serif' font-size='12' font-weight='700' fill='#0f172a'>D</text><text x='212' y='95' font-family='sans-serif' font-size='12' font-weight='700' fill='#0f172a'>e</text><text x='210' y='115' font-family='sans-serif' font-size='12' font-weight='700' fill='#0f172a'>m</text><text x='212' y='135' font-family='sans-serif' font-size='12' font-weight='700' fill='#0f172a'>N</text><text x='210' y='151' font-family='sans-serif' font-size='12' font-weight='700' fill='#0f172a'>M</text><text x='212' y='171' font-family='sans-serif' font-size='12' font-weight='700' fill='#0f172a'>n</text></svg></div>Hãy cho biết mỗi nhận định sau đây là đúng hay sai?",
+      "statements": [
+        { "text": "Bộ nhiễm sắc thể của loài có tế bào trong hình là $2n = 8$.", "answer": false },
+        { "text": "Tế bào này đang ở kì sau của quá trình nguyên phân.", "answer": false },
+        { "text": "Quá trình phân bào trên đã xảy ra hoán vị gene.", "answer": false },
+        { "text": "Một trong các tế bào con khác tạo ra từ tế bào $A$ ban đầu có thể có kiểu gene $ab\\, dE$.", "answer": true }
+      ],
+      "explain": "Cơ thể dị hợp tất cả các gene ($\\frac{AB}{ab}\\frac{De}{dE}\\frac{Mn}{mN} \\Rightarrow 2n = 6$). Mỗi cực tế bào chỉ có $AB, De$ (mất cặp tương đồng $ab, dE$) nhưng có cả cặp $Mn$ và $mN$ $\\Rightarrow$ đây là **kì sau giảm phân II** của 1 tế bào con bị không phân li cặp $Mn/mN$ ở giảm phân I (**a, b Sai**). **c) Sai:** Hai cực có 4 NST đơn giống hệt nhau nên không có trao đổi chéo. **d) Đúng:** Tế bào con kia từ GP I nhận $ab$ và $dE$ (thiếu cặp $Mn/mN$) nên tạo giao tử $ab\\, dE$."
+    },
+    {
+      "type": "tf",
+      "topic": "Bài 7: Cấu trúc NST",
+      "question": "[Bài 7 - P.II] Xác định Đúng – Sai cho các phát biểu về vật chất và cơ chế di truyền ở cấp độ tế bào:",
+      "statements": [
+        { "text": "Cấu trúc cuộn xoắn của NST ở sinh vật nhân thực tạo điều kiện cho sự nhân đôi NST trong phân bào.", "answer": false },
+        { "text": "Telomere ở đầu mút NST có vai trò bảo vệ NST khỏi bị phân hủy bởi các enzyme, ngăn các NST dính vào nhau trong phân bào.", "answer": true },
+        { "text": "Do chứa phân tử DNA nên NST là vật chất di truyền ở cấp độ tế bào, có khả năng lưu giữ, bảo quản thông tin di truyền và điều hòa biểu hiện của gene.", "answer": true },
+        { "text": "Cặp NST tương đồng giống nhau về hình thái và cấu trúc nhưng khác nhau về nguồn gốc, chúng tồn tại trong tế bào sinh dưỡng hoặc tế bào sinh dục sơ khai.", "answer": true }
+      ],
+      "explain": "**a) Sai:** Muốn nhân đôi DNA, NST phải **tháo xoắn** ở kì trung gian (cuộn xoắn giúp xếp gọn và phân li). **b, c, d) Đúng.**"
+    },
+    {
+      "type": "short",
+      "topic": "Bài 7: Cấu trúc NST",
+      "question": "[Bài 7 - P.III] Hình bên dưới mô tả $2$ tế bào con đang ở kì giữa của giảm phân II, cả hai tế bào đều được hình thành từ một tế bào sinh tinh ban đầu. Vị trí số mấy trong hình chỉ **một cặp nhiễm sắc thể kép tương đồng**?<div style='margin:12px 0;text-align:center;'><svg viewBox='0 0 380 185' style='max-width:360px;width:100%;height:auto;background:#ffffff;border-radius:10px;border:1px solid #cbd5e1;padding:6px;' xmlns='http://www.w3.org/2000/svg'><circle cx='105' cy='105' r='62' fill='#f8fafc' stroke='#0f172a' stroke-width='1.8'/><circle cx='275' cy='105' r='62' fill='#f8fafc' stroke='#0f172a' stroke-width='1.8'/><line x1='56' y1='101' x2='86' y2='101' stroke='#0f172a' stroke-width='2'/><line x1='56' y1='109' x2='86' y2='109' stroke='#0f172a' stroke-width='2'/><ellipse cx='71' cy='105' rx='3' ry='5' fill='#0f172a'/><line x1='104' y1='101' x2='156' y2='101' stroke='#0f172a' stroke-width='2'/><line x1='104' y1='109' x2='156' y2='109' stroke='#0f172a' stroke-width='2'/><ellipse cx='130' cy='105' rx='3' ry='5' fill='#0f172a'/><line x1='226' y1='101' x2='256' y2='101' stroke='#0f172a' stroke-width='2'/><line x1='226' y1='109' x2='256' y2='109' stroke='#0f172a' stroke-width='2'/><ellipse cx='241' cy='105' rx='3' ry='5' fill='#0f172a'/><line x1='274' y1='101' x2='326' y2='101' stroke='#0f172a' stroke-width='2'/><line x1='274' y1='109' x2='326' y2='109' stroke='#0f172a' stroke-width='2'/><ellipse cx='300' cy='105' rx='3' ry='5' fill='#0f172a'/><line x1='38' y1='34' x2='68' y2='100' stroke='#475569' stroke-width='1.3'/><line x1='38' y1='34' x2='122' y2='100' stroke='#475569' stroke-width='1.3'/><line x1='190' y1='32' x2='144' y2='100' stroke='#475569' stroke-width='1.3'/><line x1='190' y1='32' x2='236' y2='100' stroke='#475569' stroke-width='1.3'/><line x1='354' y1='36' x2='324' y2='100' stroke='#475569' stroke-width='1.3'/><line x1='354' y1='36' x2='324' y2='110' stroke='#475569' stroke-width='1.3'/><line x1='190' y1='168' x2='140' y2='111' stroke='#475569' stroke-width='1.3'/><line x1='190' y1='168' x2='290' y2='111' stroke='#475569' stroke-width='1.3'/><text x='33' y='27' font-family='sans-serif' font-size='14' font-weight='700' fill='#0f172a'>1</text><text x='186' y='26' font-family='sans-serif' font-size='14' font-weight='700' fill='#0f172a'>2</text><text x='352' y='29' font-family='sans-serif' font-size='14' font-weight='700' fill='#0f172a'>3</text><text x='186' y='182' font-family='sans-serif' font-size='14' font-weight='700' fill='#0f172a'>4</text></svg></div>",
+      "answer": ["4"],
+      "explain": "Sau giảm phân I, 2 chiếc của mỗi cặp NST kép tương đồng phân li về 2 tế bào con khác nhau. Vị trí **(4)** chỉ 2 NST kép cùng kích thước (2 chiếc dài) nằm ở 2 tế bào con nên là **một cặp NST kép tương đồng**. (1 và 2 là NST không tương đồng; 3 là hai chromatid chị em)."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 8: Học thuyết Mendel",
+      "question": "[Bài 8 - P.I] Mendel đã sử dụng biện pháp nào sau đây để kiểm tra kiểu gene của cơ thể có kiểu hình trội?",
+      "options": ["Lai phân tích.", "Lai cải tiến giống.", "Lai thuận nghịch.", "Lai xa."],
+      "answer": 0,
+      "explain": "Mendel dùng **lai phân tích** (lai cơ thể mang tính trạng trội cần kiểm tra với cơ thể mang tính trạng lặn) để xác định cơ thể đó thuần chủng hay dị hợp."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 8: Học thuyết Mendel",
+      "question": "[Bài 8 - P.I] Theo lí thuyết, phép lai nào sau đây cho đời con có kiểu gene phân li theo tỉ lệ $1 : 1$?",
+      "options": ["$AaBb \\times aabb$.", "$AaBb \\times AaBb$.", "$AaBB \\times aabb$.", "$Aabb \\times Aabb$."],
+      "answer": 2,
+      "explain": "Phép lai $AaBB \\times aabb$: $Aa \\times aa \\rightarrow 1 Aa : 1 aa$; $BB \\times bb \\rightarrow 100\\% Bb \\Rightarrow$ đời con có tỉ lệ kiểu gene $1 AaBb : 1 aaBb$ (**$1 : 1$**)."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 8: Học thuyết Mendel",
+      "question": "[Bài 8 - P.I] Để xác định kiểu gene của cây hoa đỏ là $AA$ hay $Aa$, ta có thể dùng phương pháp nào?",
+      "options": ["Lai phân tích.", "Lai tự thụ phấn.", "Lai thuận nghịch.", "Lai phân tích hoặc lai tự thụ phấn."],
+      "answer": 3,
+      "explain": "Cả **lai phân tích** ($\\times aa$) và **tự thụ phấn** đều phân biệt được $AA$ (đời con $100\\%$ đỏ) với $Aa$ (đời con phân li $1:1$ hoặc $3:1$)."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 8: Học thuyết Mendel",
+      "question": "[Bài 8 - P.I] Kiểu gene nào sau đây là kiểu gene đồng hợp về $1$ cặp gene?",
+      "options": ["$AABB$.", "$aaBB$.", "$AaBB$.", "$AaBb$."],
+      "answer": 2,
+      "explain": "**$AaBB$** dị hợp cặp $Aa$ và đồng hợp cặp $BB$ (đồng hợp về $1$ cặp gene)."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 8: Học thuyết Mendel",
+      "question": "[Bài 8 - P.I] Ở một loài thực vật, các phép lai nào sau đây có thể tạo ra cây lai có kiểu gene dị hợp về cả ba cặp gene ($AaBbDd$)?<br>(1) $AaBbDd \\times AaBbDd$. &nbsp;&nbsp; (2) $AaBBDd \\times AaBBDd$.<br>(3) $AABBDd \\times AabbDd$. &nbsp;&nbsp; (4) $AaBBDd \\times AaBbDD$.",
+      "options": ["(2) và (4).", "(2) và (3).", "(1) và (3).", "(1), (3) và (4)."],
+      "answer": 3,
+      "explain": "Phép lai (2) có $BB \\times BB \\rightarrow 100\\% BB$ (không tạo được $Bb$). Các phép lai **(1), (3) và (4)** đều tạo được kiểu gene $AaBbDd$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 8: Học thuyết Mendel",
+      "question": "[Bài 8 - P.I] Ở cà chua, gene $A$ quy định thân đỏ thẫm trội hoàn toàn so với gene $a$ quy định thân xanh lục. Phép lai: Thân đỏ thẫm $\\times$ Thân đỏ thẫm $\\rightarrow F_1: 100\\%$ đỏ thẫm. Kiểu gene của đời $P$ có thể là:<br>(1) $AA \\times AA$. &nbsp; (2) $AA \\times Aa$. &nbsp; (3) $Aa \\times Aa$. &nbsp; (4) $Aa \\times aa$. &nbsp; (5) $aa \\times aa$. &nbsp; (6) $AA \\times aa$.",
+      "options": ["(1), (2), (3), (6).", "(1), (2), (6).", "(1), (6).", "(1), (2)."],
+      "answer": 3,
+      "explain": "Vì cả bố và mẹ đều thân đỏ thẫm ($A\\-$) và $F_1$ thu $100\\%$ đỏ thẫm nên $P$ chỉ có thể là **(1) $AA \\times AA$** hoặc **(2) $AA \\times Aa$**."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 8: Học thuyết Mendel",
+      "question": "[Bài 8 - P.I] Ở một loài thực vật, $AA$ quy định hoa đỏ, $Aa$ quy định hoa hồng, $aa$ quy định hoa trắng. Theo lí thuyết, phép lai nào sau đây cho đời con có $2$ loại kiểu gene, $2$ loại kiểu hình?",
+      "options": ["$Aa \\times Aa$.", "$Aa \\times AA$.", "$AA \\times aa$.", "$aa \\times aa$."],
+      "answer": 1,
+      "explain": "Phép lai **$Aa \\times AA$** cho $1 AA$ (đỏ) $: 1 Aa$ (hồng) $\\Rightarrow$ $2$ loại kiểu gene và $2$ loại kiểu hình."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 8: Học thuyết Mendel",
+      "question": "[Bài 8 - P.I] Cho biết mỗi gene quy định một tính trạng, các gene phân li độc lập. Phép lai nào sau đây cho tỉ lệ phân li kiểu gene ở đời con là $1 : 2 : 1 : 1 : 2 : 1$?",
+      "options": ["$AaBb \\times AaBb$.", "$Aabb \\times aaBb$.", "$aaBb \\times AaBb$.", "$Aabb \\times Aabb$."],
+      "answer": 2,
+      "explain": "Phân tích $1:2:1:1:2:1 = (1:1)(1:2:1)$. Phép lai **$aaBb \\times AaBb$** có $aa \\times Aa \\rightarrow 1:1$ và $Bb \\times Bb \\rightarrow 1:2:1$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 8: Học thuyết Mendel",
+      "question": "[Bài 8 - P.I] Xét phép lai $AaBbDd \\times aaBbDD$. Nếu mỗi gene quy định một cặp tính trạng và trội không hoàn toàn thì ở đời con có bao nhiêu loại kiểu hình?",
+      "options": ["$4$.", "$8$.", "$12$.", "$5$."],
+      "answer": 2,
+      "explain": "Do trội không hoàn toàn nên số loại kiểu hình bằng số loại kiểu gene: $(Aa \\times aa \\rightarrow 2) \\times (Bb \\times Bb \\rightarrow 3) \\times (Dd \\times DD \\rightarrow 2) = 12$ loại."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 8: Học thuyết Mendel",
+      "question": "[Bài 8 - P.I] Ở người, kiểu tóc do $1$ gene gồm $2$ allele ($A$ tóc xoăn trội hoàn toàn so với $a$ tóc thẳng) nằm trên NST thường quy định. Một người đàn ông tóc xoăn dị hợp lấy vợ tóc xoăn chưa biết kiểu gene (giả sử khả năng vợ có kiểu gene đồng hợp và dị hợp là ngang nhau). Xác suất họ sinh được $2$ người con gồm một con trai tóc xoăn và một con gái tóc thẳng là",
+      "options": ["$\\dfrac{3}{16}$.", "$\\dfrac{3}{64}$.", "$\\dfrac{3}{32}$.", "$\\dfrac{1}{4}$."],
+      "answer": 1,
+      "explain": "Để sinh được con tóc thẳng ($aa$), vợ bắt buộc phải dị hợp $Aa$ (xác suất $\\dfrac{1}{2}$). Từ $Aa \\times Aa$: xác suất sinh 1 trai xoăn $= \\dfrac{1}{2}\\cdot\\dfrac{3}{4} = \\dfrac{3}{8}$, 1 gái thẳng $= \\dfrac{1}{2}\\cdot\\dfrac{1}{4} = \\dfrac{1}{8}$. Có $2$ thứ tự sinh nên xác suất $= \\dfrac{1}{2} \\times 2 \\times \\dfrac{3}{8} \\times \\dfrac{1}{8} = \\dfrac{3}{64}$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 8: Học thuyết Mendel",
+      "question": "[Bài 8 - P.I] Trình tự đúng các bước trong phương pháp lai và phân tích cơ thể lai của Mendel là:<br>(1) Đưa giả thuyết giải thích kết quả và chứng minh giả thuyết.<br>(2) Lai các dòng thuần khác nhau về $1$ hoặc vài tính trạng rồi phân tích kết quả ở $F_1, F_2, F_3$.<br>(3) Tạo các dòng thuần chủng.<br>(4) Sử dụng toán xác suất để phân tích kết quả lai.",
+      "options": ["1, 2, 3, 4.", "2, 3, 4, 1.", "3, 2, 4, 1.", "2, 1, 3, 4."],
+      "answer": 2,
+      "explain": "Trình tự khoa học của Mendel: **(3)** Tạo dòng thuần $\\rightarrow$ **(2)** Lai các dòng thuần $\\rightarrow$ **(4)** Dùng toán xác suất phân tích $\\rightarrow$ **(1)** Đưa giả thuyết và làm thí nghiệm chứng minh."
+    },
+    {
+      "type": "tf",
+      "topic": "Bài 8: Học thuyết Mendel",
+      "question": "[Bài 8 - P.II] Cho cây đậu Hà Lan lưỡng bội hoa đỏ ($P$) tự thụ phấn, $F_1$ thu được $75$ cây hoa đỏ $: 24$ cây hoa trắng. Biết màu hoa do $1$ gene nằm trên NST thường quy định. Mỗi phát biểu dưới đây là đúng hay sai?",
+      "statements": [
+        { "text": "Tỉ lệ kiểu hình ở $F_1$ gần bằng tỉ lệ $3 : 1$.", "answer": true },
+        { "text": "Tính trạng hoa đỏ là tính trạng trội.", "answer": true },
+        { "text": "Cây $P$ có kiểu gene dị hợp về gene quy định màu hoa.", "answer": true },
+        { "text": "Trong số $75$ cây hoa đỏ, có khoảng $50$ cây có kiểu gene đồng hợp về gene quy định màu hoa.", "answer": false }
+      ],
+      "explain": "**a, b, c) Đúng:** $75 : 24 \\approx 3 : 1 \\Rightarrow P$ là $Aa$ (hoa đỏ trội hoàn toàn). **d) Sai:** Trong số hoa đỏ ($1 AA : 2 Aa$), cây **đồng hợp** chiếm $\\dfrac{1}{3}$ (khoảng $25$ cây), còn cây dị hợp mới khoảng $50$ cây."
+    },
+    {
+      "type": "tf",
+      "topic": "Bài 8: Học thuyết Mendel",
+      "question": "[Bài 8 - P.II] Ở đậu Hà Lan, allele $A$ quy định hoa tím trội hoàn toàn so với allele $a$ quy định hoa trắng. Các nhận định sau đây là Đúng hay Sai?",
+      "statements": [
+        { "text": "Phép lai $AA \\times aa$ cho đời con có tỉ lệ kiểu hình là $1$ cây hoa tím $: 1$ cây hoa trắng.", "answer": false },
+        { "text": "Phép lai $AA \\times Aa$ cho đời con có tỉ lệ kiểu hình là $100\\%$ cây hoa tím.", "answer": true },
+        { "text": "Phép lai $Aa \\times Aa$ cho đời con có tỉ lệ kiểu hình là $3$ cây hoa tím $: 1$ cây hoa trắng.", "answer": true },
+        { "text": "Có $2$ công thức lai giữa cây hoa tím với cây hoa tím.", "answer": false }
+      ],
+      "explain": "**a) Sai:** $AA \\times aa \\rightarrow 100\\%$ hoa tím ($Aa$). **b, c) Đúng.** **d) Sai:** Có **3** công thức lai giữa hai cây hoa tím: $AA \\times AA$, $AA \\times Aa$ và $Aa \\times Aa$."
+    },
+    {
+      "type": "short",
+      "topic": "Bài 8: Học thuyết Mendel",
+      "question": "[Bài 8 - P.III] Cơ thể có kiểu gene $AaBbddEe$ giảm phân bình thường sẽ cho tối đa bao nhiêu loại giao tử?",
+      "answer": ["8"],
+      "explain": "Cơ thể có $3$ cặp gene dị hợp ($Aa, Bb, Ee$) nên số loại giao tử tối đa là $2^3 = 8$."
+    },
+    {
+      "type": "short",
+      "topic": "Bài 8: Học thuyết Mendel",
+      "question": "[Bài 8 - P.III] Ở một loài thực vật lưỡng bội, cấu trúc hoa do $1$ gene có $2$ allele ($A$ hoa kép trội hoàn toàn so với $a$ hoa đơn) nằm trên NST thường quy định. Số loại phép lai khác nhau (không kể phép lai thuận nghịch) mà cho thế hệ sau đồng loạt một loại kiểu hình là bao nhiêu?",
+      "answer": ["4"],
+      "explain": "Gồm **4 phép lai**: $AA \\times AA$, $AA \\times Aa$, $AA \\times aa$ (đều cho $100\\%$ hoa kép) và $aa \\times aa$ ($100\\%$ hoa đơn)."
+    },
+    {
+      "type": "short",
+      "topic": "Bài 8: Học thuyết Mendel",
+      "question": "[Bài 8 - P.III] Xét phép lai $AaBbDdEe \\times aaBbDdEe$ (các gene phân li độc lập). Theo lí thuyết, ở đời $F_1$ tỉ lệ cá thể **dị hợp** (dị hợp ít nhất 1 cặp gene) chiếm bao nhiêu phần trăm (làm tròn đến 2 chữ số sau dấu phẩy)?",
+      "answer": ["93.75", "93.75%"],
+      "explain": "Tỉ lệ cá thể đồng hợp cả 4 cặp gene là $\\dfrac{1}{2} \\times \\dfrac{1}{2} \\times \\dfrac{1}{2} \\times \\dfrac{1}{2} = \\dfrac{1}{16}$. Suy ra tỉ lệ cá thể dị hợp là $1 - \\dfrac{1}{16} = \\dfrac{15}{16} = 93{,}75\\%$."
+    },
+    {
+      "type": "short",
+      "topic": "Bài 8: Học thuyết Mendel",
+      "question": "[Bài 8 - P.III] Ở một loài động vật, xét $3$ cặp gene $A,a; B,b; D,d$ nằm trên $3$ cặp NST thường. Theo lí thuyết, có tối đa bao nhiêu loại kiểu gene dị hợp tử về $1$ trong $3$ cặp gene quy định kiểu hình $A\\-B\\-D\\-$?",
+      "answer": ["3"],
+      "explain": "Gồm **3** kiểu gene: $AaBBDD$, $AABbDD$, và $AABBDd$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 9: Mở rộng Mendel",
+      "question": "[Bài 9 - P.I - Mới] Hiện tượng nào sau đây **không** phải là ví dụ về hiện tượng gene đa hiệu?",
+      "options": [
+        "Đột biến gene mã hóa protein fibrillin ở người gây hội chứng Marfan biểu hiện triệu chứng tay chân dài, thủy tinh thể ở mắt bị hủy hoại.",
+        "Đột biến gene mã hóa chuỗi $\\beta$-globin hoặc $\\alpha$-globin ở người gây bệnh tan máu bẩm sinh (thalassemia) biểu hiện thiếu máu nặng, màng xương mỏng, gan lách to...",
+        "Đột biến gene mã hóa enzyme chuyển hóa phenylalanine ở người gây bệnh phenylketonuria (PKU) biểu hiện tổn thương thần kinh, co giật, chậm phát triển trí tuệ.",
+        "Đột biến gene mã hóa sắc tố hoa ở hoa mõm sói (*Antirrhinum majus*) tạo ra cơ thể dị hợp tử biểu hiện kiểu hình hoa màu hồng."
+      ],
+      "answer": 3,
+      "explain": "**D** là ví dụ điển hình của hiện tượng **trội không hoàn toàn** (không phải gene đa hiệu). Các phương án A, B, C đều là ví dụ về $1$ gene ảnh hưởng đến nhiều tính trạng (gene đa hiệu)."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 9: Mở rộng Mendel",
+      "question": "[Bài 9 - P.I - Mới] Ở lúa mì, tính trạng màu sắc hạt được quy định bởi $2$ cặp gene không allele ($Aa, Bb$) phân li độc lập tương tác theo kiểu cộng gộp, trong đó mỗi allele trội đều làm tăng một lượng sắc tố đỏ như nhau. Phát biểu nào sau đây đúng?",
+      "options": [
+        "Có tối đa $4$ loại kiểu hình màu sắc hạt.",
+        "Hai gene $A$ và $B$ đã tương tác trực tiếp với nhau trong quá trình biểu hiện sắc tố ở hạt.",
+        "Sản phẩm của hai gene $A$ và $B$ đã tương tác trực tiếp với nhau trong quá trình biểu hiện sắc tố ở hạt.",
+        "Hạt mang kiểu gene $AaBb$ và hạt mang kiểu gene $AABb$ có màu sắc như nhau."
+      ],
+      "answer": 2,
+      "explain": "**C đúng:** Bản chất tương tác gene là **sản phẩm của các gene** tương tác với nhau quy định tính trạng. (A sai: $2$ cặp gene có $2\\cdot 2 + 1 = 5$ mức màu; B sai: gene không tương tác trực tiếp; D sai: $AaBb$ có 2 allele trội, $AABb$ có 3 allele trội nên màu khác nhau)."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 9: Mở rộng Mendel",
+      "question": "[Bài 9 - P.I - Mới] Khi lai hai cá thể thuần chủng khác nhau về một cặp tính trạng tương phản, thế hệ $F_1$ thu được toàn cây hoa hồng. Cho $F_1$ tự thụ phấn, thế hệ $F_2$ thu được tỉ lệ kiểu hình $1$ hoa đỏ $: 2$ hoa hồng $: 1$ hoa trắng. Kết quả này phản ánh cơ chế di truyền nào?",
+      "options": ["Đồng trội.", "Gene đa hiệu.", "Tương tác gene bổ sung.", "Trội không hoàn toàn."],
+      "answer": 3,
+      "explain": "$F_1$ dị hợp biểu hiện màu trung gian (hoa hồng) và $F_2$ phân li $1 : 2 : 1$ là đặc trưng của hiện tượng **trội không hoàn toàn**."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 9: Mở rộng Mendel",
+      "question": "[Bài 9 - P.I] Phép lai $AaBbDd \\times AaBbDd$ (các gene phân li độc lập) tạo ra đời con có $3$ allele trội chiếm tỉ lệ",
+      "options": ["$\\dfrac{1}{8}$.", "$\\dfrac{12}{64}$.", "$\\dfrac{20}{64}$.", "$\\dfrac{8}{64}$."],
+      "answer": 2,
+      "explain": "Tỉ lệ đời con mang đúng $3$ allele trội trong $6$ vị trí allele là $\\dfrac{C_6^3}{2^6} = \\dfrac{20}{64}$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 9: Mở rộng Mendel",
+      "question": "[Bài 9 - P.I] Có bao nhiêu nội dung đúng sau đây khi nói về gene và tính trạng?<br>(1) Một tính trạng có thể chỉ do một gene quy định.<br>(2) Một gene có thể quy định nhiều tính trạng.<br>(3) Nhiều gene có thể quy định một tính trạng.<br>(4) Mỗi gene chỉ có $2$ allele trong đó có một allele trội và một allele lặn.",
+      "options": ["$1$.", "$2$.", "$3$.", "$4$."],
+      "answer": 2,
+      "explain": "Gồm **3** nội dung đúng là **(1), (2), (3)**. Ý (4) sai vì một gene có thể có nhiều hơn $2$ allele (VD: nhóm máu ABO có 3 allele $I^A, I^B, I^O$)."
+    },
+    {
+      "type": "tf",
+      "topic": "Bài 9: Mở rộng Mendel",
+      "question": "[Bài 9 - P.II] Ở một loài thực vật, lai hai cây hoa trắng thuần chủng ($P$) thu được $F_1$ toàn cây hoa đỏ. Cho $F_1$ tự thụ phấn thu được $F_2$ có tỉ lệ $9$ cây hoa đỏ $: 7$ cây hoa trắng. Theo lí thuyết, mỗi nhận định dưới đây đúng hay sai?",
+      "statements": [
+        { "text": "Các cây hoa đỏ có $4$ loại kiểu gene.", "answer": true },
+        { "text": "Các cây hoa đỏ thuần chủng có $1$ loại kiểu gene.", "answer": true },
+        { "text": "Các cây hoa trắng có $7$ loại kiểu gene.", "answer": false },
+        { "text": "Các cây hoa trắng thuần chủng có $2$ loại kiểu gene.", "answer": false }
+      ],
+      "explain": "Tỉ lệ $9:7$ là tương tác bổ sung ($A\\-B\\-$ hoa đỏ; các kiểu gene còn lại hoa trắng). **a) Đúng:** Gồm $AABB, AABb, AaBB, AaBb$. **b) Đúng:** Chỉ có $AABB$. **c) Sai:** Hoa trắng có $9 - 4 = 5$ loại kiểu gene ($AAbb, Aabb, aaBB, aaBb, aabb$). **d) Sai:** Hoa trắng thuần chủng có $3$ kiểu gene ($AAbb, aaBB, aabb$)."
+    },
+    {
+      "type": "short",
+      "topic": "Bài 9: Mở rộng Mendel",
+      "question": "[Bài 9 - P.III] Ở một loài thực vật, xét $2$ gene phân li độc lập, mỗi gene quy định một tính trạng và đều có $2$ allele. Cho hai cây ($P$) thuần chủng có kiểu hình khác nhau về cả hai tính trạng giao phấn thu được $F_1$, cho $F_1$ giao phấn thu được $F_2$. Theo lí thuyết, ở $F_2$ có **tối đa** bao nhiêu loại kiểu hình?",
+      "answer": ["9"],
+      "explain": "$F_1$ dị hợp hai cặp gene ($AaBb$). Khi cả hai cặp đều **trội không hoàn toàn**, mỗi cặp tạo $3$ kiểu hình nên ở $F_2$ có tối đa $3 \\times 3 = 9$ loại kiểu hình."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 10: Di truyền giới tính",
+      "question": "[Bài 10 - P.I] Ở thú, xét $1$ gene ở vùng không tương đồng trên NST giới tính $X$ có $2$ allele là $D$ và $d$. Cách viết kiểu gene nào sau đây đúng?",
+      "options": ["$X^d Y^d$.", "$X^d Y$.", "$X^D Y^D$.", "$X^D Y^d$."],
+      "answer": 1,
+      "explain": "Gene nằm ở vùng không tương đồng trên $X$ thì trên $Y$ không có allele tương ứng $\\Rightarrow$ viết là **$X^d Y$**."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 10: Di truyền giới tính",
+      "question": "[Bài 10 - P.I] Ở ruồi giấm, xét $1$ gene nằm ở vùng không tương đồng trên NST giới tính $Y$ có $2$ allele là $A$ và $a$. Cách viết kiểu gene nào sau đây đúng?",
+      "options": ["$X^A Y$.", "$XY^a$.", "$X^a Y^A$.", "$X^A Y^a$."],
+      "answer": 1,
+      "explain": "Gene chỉ nằm trên vùng không tương đồng của $Y$ (không có trên $X$) nên viết là **$XY^a$**."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 10: Di truyền giới tính",
+      "question": "[Bài 10 - P.I] Ở nhóm động vật nào sau đây, giới đực chỉ mang bộ NST đơn bội ($n$)?",
+      "options": ["Thỏ, ruồi giấm và chim.", "Gà, bồ câu và bướm tằm.", "Ong, kiến và rệp.", "Dế, châu chấu và cào cào."],
+      "answer": 2,
+      "explain": "Ở **ong, kiến** (bộ Cánh màng), trứng không thụ tinh phát triển thành con đực đơn bội ($n$), còn trứng thụ tinh phát triển thành con cái lưỡng bội ($2n$)."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 10: Di truyền giới tính",
+      "question": "[Bài 10 - P.I] Cơ thể có kiểu gene $AaBbX^M Y$ giảm phân bình thường cho tối đa bao nhiêu loại giao tử?",
+      "options": ["$2$.", "$4$.", "$8$.", "$16$."],
+      "answer": 2,
+      "explain": "Số loại giao tử $= 2 \\times 2 \\times 2 = 8$ loại."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 10: Di truyền giới tính",
+      "question": "[Bài 10 - P.I] Động vật nào sau đây có NST giới tính ở giới cái là $XX$ và ở giới đực là $XO$?",
+      "options": ["Thỏ.", "Châu chấu.", "Gà.", "Ruồi giấm."],
+      "answer": 1,
+      "explain": "**Châu chấu** (cùng dế, cào cào) có giới cái là $XX$ và giới đực là $XO$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 10: Di truyền giới tính",
+      "question": "[Bài 10 - P.I] Ở người, bệnh mù màu do một gene lặn $m$ nằm trên NST $X$ quy định, không có allele tương ứng trên $Y$. Cặp bố mẹ nào sau đây có thể sinh con trai bị bệnh mù màu với xác suất $25\\%$?",
+      "options": ["$X^M X^M \\times X^m Y$.", "$X^M X^m \\times X^m Y$.", "$X^M X^M \\times X^m Y^m$.", "$X^m X^m \\times X^m Y$."],
+      "answer": 1,
+      "explain": "Phép lai **$X^M X^m \\times X^m Y$** cho đời con gồm $\\frac{1}{4} X^M X^m : \\frac{1}{4} X^m X^m : \\frac{1}{4} X^M Y : \\frac{1}{4} X^m Y$, trong đó con trai bị bệnh ($X^m Y$) chiếm $25\\%$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 10: Di truyền giới tính",
+      "question": "[Bài 10 - P.I] Ở người, xét một gene có $2$ allele ($A, a$) nằm trên **vùng tương đồng** của NST giới tính $X$ và $Y$. Trong quần thể người có tối đa bao nhiêu kiểu gene về gene này ở **nam giới**?",
+      "options": ["$2$.", "$4$.", "$5$.", "$7$."],
+      "answer": 1,
+      "explain": "Vì gene có mặt trên cả $X$ và $Y$ nên nam giới có tối đa **4 kiểu gene**: $X^A Y^A,\\; X^A Y^a,\\; X^a Y^A,\\; X^a Y^a$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 10: Di truyền giới tính",
+      "question": "[Bài 10 - P.I] Ở ruồi giấm, allele $A$ quy định mắt đỏ trội hoàn toàn so với allele $a$ quy định mắt trắng (nằm trên $X$). Phép lai nào sau đây cho đời con phân li $50\\%$ cái mắt đỏ $: 25\\%$ đực mắt đỏ $: 25\\%$ đực mắt trắng?",
+      "options": ["$X^A X^A \\times X^a Y$.", "$X^A X^a \\times X^a Y$.", "$X^A X^a \\times X^A Y$.", "$X^a X^a \\times X^A Y$."],
+      "answer": 2,
+      "explain": "Phép lai **$X^A X^a \\times X^A Y$** cho $\\frac{1}{4} X^A X^A : \\frac{1}{4} X^A X^a$ ($50\\%$ cái đỏ) $: \\frac{1}{4} X^A Y$ ($25\\%$ đực đỏ) $: \\frac{1}{4} X^a Y$ ($25\\%$ đực trắng)."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 10: Di truyền giới tính",
+      "question": "[Bài 10 - P.I] Khi nghiên cứu NST ở người, những người có NST giới tính là $XY, XXY$ hoặc $XXXY$ đều là nam; còn $XX, XO$ hoặc $XXX$ đều là nữ. Có thể rút ra kết luận nào sau đây?",
+      "options": [
+        "Sự có mặt của NST giới tính $X$ quyết định giới tính nữ.",
+        "Sự biểu hiện giới tính chỉ phụ thuộc vào số lượng NST giới tính $X$.",
+        "NST $Y$ không mang gene quy định tính trạng giới tính.",
+        "Gene quy định giới tính nam nằm trên NST $Y$."
+      ],
+      "answer": 3,
+      "explain": "Cứ có mặt NST $Y$ (chứa gene *SRY*) thì cá thể biểu hiện giới tính nam $\\Rightarrow$ **gene quy định giới tính nam nằm trên NST $Y$**."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 10: Di truyền giới tính",
+      "question": "[Bài 10 - P.I] Ý nghĩa thực tiễn của di truyền liên kết với giới tính là",
+      "options": [
+        "điều khiển tỉ lệ đực, cái và giới tính trong quá trình phát triển cá thể.",
+        "phát hiện ảnh hưởng của môi trường bên ngoài đến giới tính.",
+        "sớm phân biệt được đực, cái và điều chỉnh tỉ lệ đực cái theo mục tiêu sản xuất.",
+        "phát hiện ảnh hưởng của môi trường bên trong đến giới tính."
+      ],
+      "answer": 2,
+      "explain": "Dựa vào các tính trạng liên kết giới tính (như màu vỏ trứng tằm, màu lông gà con), con người có thể **sớm phân biệt đực – cái** và chọn lọc theo mục tiêu sản xuất."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 10: Di truyền giới tính",
+      "question": "[Bài 10 - P.I] Những nội dung nào sau đây về xác định giới tính ở sinh vật là đúng?<br>(1) Con châu chấu đực có bộ NST kí hiệu là $22A + XO$.<br>(2) Con gà mái có bộ NST kí hiệu là $76A + ZW$.<br>(3) Con ruồi giấm đực có bộ NST kí hiệu là $6A + XY$.<br>(4) Con ong đực có bộ NST là $2n = 32$ thì con ong cái có bộ NST là $n = 16$.<br>(5) Ở rùa và cá sấu, nhiệt độ môi trường khi ấp trứng quyết định giới tính.",
+      "options": ["(1), (2), (3), (5).", "(1), (3), (5).", "(2), (3), (4), (5).", "(1), (2), (3), (4), (5)."],
+      "answer": 0,
+      "explain": "Ý **(4) sai** vì bị đảo ngược: ong đực đơn bội ($n = 16$), ong cái lưỡng bội ($2n = 32$). Các ý **(1), (2), (3), (5)** đều đúng."
+    }
+  ]
+}
