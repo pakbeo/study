@@ -19,6 +19,18 @@
       "file": "sinh12-hk1-cong-thuc-va-meo-giai.md"
     },
     {
+      "subject": "Sinh 12",
+      "title": "Chuyên sâu Bài 8 & 9: Quy luật Mendel & Mở rộng (12A2)",
+      "desc": "6 phép lai cơ bản, bảng công thức phân li độc lập, nhóm máu ABO, tương tác gene, mẹo giải thể ba 2n+1 & rối loạn GP I.",
+      "file": "sinh12-bai8-9-mendel-mo-rong.md"
+    },
+    {
+      "subject": "Hóa 12",
+      "title": "Sổ tay lý thuyết Giữa HK1 (Chương 1 – 2: Ester, Lipid & Carbohydrate)",
+      "desc": "Chuẩn IUPAC: Ester & Phổ IR, Lipid & Acid béo Omega, Xà phòng – Chất giặt rửa, Carbohydrate & Công thức giải nhanh.",
+      "file": "hoa12-gk1-ester-lipid-carbohydrate.md"
+    },
+    {
       "subject": "Hóa 12",
       "title": "Tổng hợp kiến thức cuối HK1 (Chương 3 – 4 – 5)",
       "desc": "Amino acid – Peptide – Protein – Enzyme, Polymer & Vật liệu polymer, Thế điện cực chuẩn & Pin điện hóa.",
@@ -109,6 +121,24 @@
       "title": "Đề bổ sung HK1 — Phần 2 (Bài 11 – Bài 13)",
       "desc": "58 câu mới đã lọc sạch trùng lặp (gồm 3 câu bổ sung Bài 11 + Liên kết/Hoán vị gene, Đột biến NST & Di truyền người).",
       "file": "sinh12-bosung-bai11-12.json"
+    },
+    {
+      "subject": "Sinh 12",
+      "title": "Chuyên đề Bài 8 & 9 — Quy luật Mendel & Mở rộng (83 câu)",
+      "desc": "83 câu trắc nghiệm (đã lọc 5 câu trùng) từ lý thuyết đến bài tập tính toán nâng cao: nhóm máu ABO, thể ba 2n+1, rối loạn GP I.",
+      "file": "sinh12-bai8-9-83cau.json"
+    },
+    {
+      "subject": "Hóa 12",
+      "title": "Ôn tập Giữa HK1 — Chương 1: Ester, Lipid & Xà phòng",
+      "desc": "48 câu tinh lọc đủ 3 dạng (Phổ IR, chưng cất, xà phòng hóa & tính toán điều chế ester/aspirin) kèm lời giải chi tiết.",
+      "file": "hoa12-chuong1-ester-lipid-xaphong.json"
+    },
+    {
+      "subject": "Hóa 12",
+      "title": "Ôn tập Giữa HK1 — Chương 2: Carbohydrate",
+      "desc": "36 câu tinh lọc đủ 3 dạng (Glucose, Fructose, Saccharose, Tinh bột, Cellulose, thí nghiệm & tính toán) kèm lời giải chi tiết.",
+      "file": "hoa12-chuong2-carbohydrate.json"
     },
     {
       "subject": "Hóa 12",

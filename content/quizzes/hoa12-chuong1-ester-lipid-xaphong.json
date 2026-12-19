@@ -1,0 +1,496 @@
+{
+  "title": "Hóa 12 — Ôn tập Giữa HK1 (Chương 1: Ester, Lipid & Xà phòng)",
+  "description": "48 câu tinh lọc (đã xóa toàn bộ câu trùng từ 8 đề thi thử Giữa HKI), đầy đủ 3 dạng: Trắc nghiệm, Đúng/Sai (Phổ IR, chưng cất, xà phòng hóa) & Trả lời ngắn tính toán thực tế.",
+  "questions": [
+    {
+      "type": "mcq",
+      "topic": "Bài 1: Ester",
+      "question": "[Ester - Câu 1] Hợp chất nào dưới đây thuộc loại ester?",
+      "options": [
+        "$\\text{HOCH}_2\\text{CH}_2\\text{CHO}$.",
+        "$\\text{CH}_3\\text{CH}_2\\text{CH}_2\\text{COOH}$.",
+        "$\\text{HOCH}_2\\text{COCH}_3$.",
+        "$\\text{CH}_3\\text{CH}_2\\text{COOCH}_3$."
+      ],
+      "answer": 3,
+      "explain": "$\\text{CH}_3\\text{CH}_2\\text{COOCH}_3$ (methyl propionate) có nhóm chức $-\\text{COO}-$ đặc trưng của ester."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 1: Ester",
+      "question": "[Ester - Câu 2] Ester no, đơn chức, mạch hở có công thức tổng quát là",
+      "options": [
+        "$\\text{C}_n\\text{H}_{2n}\\text{O}_2\\; (n \\ge 2)$.",
+        "$\\text{C}_n\\text{H}_{2n-2}\\text{O}_2\\; (n \\ge 2)$.",
+        "$\\text{C}_n\\text{H}_{2n+2}\\text{O}_2\\; (n \\ge 2)$.",
+        "$\\text{C}_n\\text{H}_{2n}\\text{O}\\; (n \\ge 2)$."
+      ],
+      "answer": 0,
+      "explain": "Ester no, đơn chức, mạch hở có công thức chung $\\text{C}_n\\text{H}_{2n}\\text{O}_2\\; (n \\ge 2)$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 1: Ester",
+      "question": "[Ester - Câu 3] Trong công thức của ester $\\text{RCOOR}'$, phát biểu nào sau đây đúng?",
+      "options": [
+        "$R$ phải là gốc hydrocarbon.",
+        "$R'$ có thể là nguyên tử $\\text{H}$ hoặc gốc hydrocarbon.",
+        "$R$ có thể là nguyên tử $\\text{H}$ hoặc gốc hydrocarbon.",
+        "$\\text{RCOOR}'$ và $\\text{R}'\\text{COOR}$ là $2$ cách viết của cùng $1$ ester."
+      ],
+      "answer": 2,
+      "explain": "Trong $\\text{RCOOR}'$, **$R$ có thể là nguyên tử $\\text{H}$** (ester của formic acid) hoặc gốc hydrocarbon, còn $R'$ bắt buộc phải là gốc hydrocarbon."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 1: Ester",
+      "question": "[Ester - Câu 4] Cho dãy các chất: $\\text{CH}_3\\text{COOH};\\; \\text{C}_2\\text{H}_5\\text{OH};\\; \\text{CH}_3\\text{COOCH}=\\text{CH}_2;\\; \\text{CH}_3\\text{COOCH}_3;\\; \\text{CH}_2=\\text{CHCOOCH}_3;\\; \\text{HCOOCH}_3;\\; \\text{CH}_3\\text{CHO}$. Số ester trong dãy trên là",
+      "options": ["$3$.", "$4$.", "$7$.", "$5$."],
+      "answer": 1,
+      "explain": "Gồm **4 ester**: $\\text{CH}_3\\text{COOCH}=\\text{CH}_2$, $\\text{CH}_3\\text{COOCH}_3$, $\\text{CH}_2=\\text{CHCOOCH}_3$ và $\\text{HCOOCH}_3$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 1: Ester",
+      "question": "[Ester - Câu 5] Tên gọi của ester $\\text{CH}_2=\\text{C}(\\text{CH}_3)\\text{COOCH}_3$ là",
+      "options": ["methyl acrylate.", "methyl methacrylate.", "methyl metacrylic.", "methyl acrylic."],
+      "answer": 1,
+      "explain": "$\\text{CH}_2=\\text{C}(\\text{CH}_3)\\text{COOCH}_3$ có tên là **methyl methacrylate**."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 1: Ester",
+      "question": "[Ester - Câu 6] Benzyl acetate là ester có mùi thơm của hoa nhài. Công thức của benzyl acetate là",
+      "options": [
+        "$\\text{C}_2\\text{H}_5\\text{COOC}_6\\text{H}_5$.",
+        "$\\text{CH}_3\\text{COOC}_6\\text{H}_5$.",
+        "$\\text{C}_6\\text{H}_5\\text{COOCH}_3$.",
+        "$\\text{CH}_3\\text{COOCH}_2\\text{C}_6\\text{H}_5$."
+      ],
+      "answer": 3,
+      "explain": "Gốc benzyl là $-\\text{CH}_2\\text{C}_6\\text{H}_5$, gốc acetate là $\\text{CH}_3\\text{COO}-$ $\\Rightarrow \\text{CH}_3\\text{COOCH}_2\\text{C}_6\\text{H}_5$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 1: Ester",
+      "question": "[Ester - Câu 7] Tên gọi của ester có công thức cấu tạo $\\text{CH}_3\\text{COOCH}(\\text{CH}_3)_2$ là",
+      "options": ["propyl acetate.", "isopropyl acetate.", "sec-propyl acetate.", "propyl formate."],
+      "answer": 1,
+      "explain": "Gốc $-\\text{CH}(\\text{CH}_3)_2$ là isopropyl $\\Rightarrow$ **isopropyl acetate**."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 1: Ester",
+      "question": "[Ester - Câu 8] Ester nào sau đây có công thức cấu tạo $\\text{CH}_3\\text{COOC}_6\\text{H}_5$?",
+      "options": ["Phenyl methanoate.", "Phenyl ethanoate.", "Benzyl ethanoate.", "Benzyl methanoate."],
+      "answer": 1,
+      "explain": "$\\text{CH}_3\\text{COOC}_6\\text{H}_5$ có tên gọi là phenyl acetate hay **phenyl ethanoate**."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 1: Ester",
+      "question": "[Ester - Câu 9] Cho các chất: (1) $\\text{C}_2\\text{H}_5\\text{COOCH}_3$; (2) $\\text{CH}_3\\text{CH}_2\\text{CH}_2\\text{COOC}_2\\text{H}_5$; (3) $\\text{CH}_3\\text{COOCH}_3$; (4) $\\text{C}_2\\text{H}_5\\text{COOC}_2\\text{H}_5$; (5) $\\text{C}_2\\text{H}_5\\text{OH}$. Thứ tự **tăng dần độ tan trong nước** của các chất trên là",
+      "options": [
+        "(2) < (3) < (1) < (4) < (5).",
+        "(2) < (4) < (1) < (3) < (5).",
+        "(5) < (4) < (1) < (3) < (2).",
+        "(4) < (2) < (1) < (3) < (5)."
+      ],
+      "answer": 1,
+      "explain": "Ester có $M$ càng lớn độ tan càng giảm: (2) $\\text{C}_6$ < (4) $\\text{C}_5$ < (1) $\\text{C}_4$ < (3) $\\text{C}_3$. Alcohol $\\text{C}_2\\text{H}_5\\text{OH}$ (5) tạo liên kết hydrogen với nước nên tan tốt nhất."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 1: Ester",
+      "question": "[Ester - Câu 10] Cho các chất: $\\text{C}_2\\text{H}_6$ (1); $\\text{C}_2\\text{H}_5\\text{OH}$ (2); $\\text{CH}_3\\text{COOH}$ (3); $\\text{CH}_3\\text{COOC}_2\\text{H}_5$ (4). Trật tự **tăng dần nhiệt độ sôi** từ trái sang phải là",
+      "options": ["1, 2, 3, 4.", "2, 1, 3, 4.", "1, 4, 2, 3.", "4, 1, 2, 3."],
+      "answer": 2,
+      "explain": "Nhiệt độ sôi tăng dần: Alkane (1) < Ester (4) < Alcohol (2) < Carboxylic acid (3) $\\Rightarrow$ **1, 4, 2, 3**."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 1: Ester",
+      "question": "[Ester - Câu 11] Đun nóng ester phenyl acetate với lượng dư dung dịch $\\text{NaOH}$, thu được các sản phẩm hữu cơ là",
+      "options": [
+        "$\\text{CH}_3\\text{OH}$ và $\\text{C}_6\\text{H}_5\\text{ONa}$.",
+        "$\\text{CH}_3\\text{COOH}$ và $\\text{C}_6\\text{H}_5\\text{ONa}$.",
+        "$\\text{CH}_3\\text{COOH}$ và $\\text{C}_6\\text{H}_5\\text{OH}$.",
+        "$\\text{CH}_3\\text{COONa}$ và $\\text{C}_6\\text{H}_5\\text{ONa}$."
+      ],
+      "answer": 3,
+      "explain": "$\\text{CH}_3\\text{COOC}_6\\text{H}_5 + 2\\text{NaOH} \\rightarrow \\text{CH}_3\\text{COONa} + \\text{C}_6\\text{H}_5\\text{ONa} + \\text{H}_2\\text{O}$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 1: Ester",
+      "question": "[Ester - Câu 12] Thủy phân hoàn toàn hỗn hợp methyl formate và ethyl formate trong dung dịch $\\text{NaOH}$, thu được sản phẩm gồm",
+      "options": ["$1$ muối và $1$ alcohol.", "$2$ muối và $2$ alcohol.", "$1$ muối và $2$ alcohol.", "$2$ muối và $1$ alcohol."],
+      "answer": 2,
+      "explain": "$\\text{HCOOCH}_3$ và $\\text{HCOOC}_2\\text{H}_5$ cùng tạo $1$ muối duy nhất ($\\text{HCOONa}$) và $2$ alcohol ($\\text{CH}_3\\text{OH}, \\text{C}_2\\text{H}_5\\text{OH}$)."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 1: Ester",
+      "question": "[Ester - Câu 13] Chất nào sau đây **không** điều chế được trực tiếp từ carboxylic acid và alcohol?",
+      "options": [
+        "$\\text{CH}_3\\text{COOCH}_2\\text{CH}=\\text{CH}_2$.",
+        "$\\text{CH}_3\\text{COOC}_6\\text{H}_5$.",
+        "$\\text{C}_2\\text{H}_5\\text{COOCH}_3$.",
+        "$\\text{CH}_3\\text{COOCH}_3$."
+      ],
+      "answer": 1,
+      "explain": "Phenyl acetate ($\\text{CH}_3\\text{COOC}_6\\text{H}_5$) là ester của phenol, không điều chế được từ acid và phenol mà phải dùng anhydride acetic."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 1: Ester",
+      "question": "[Ester - Câu 14] Thủy phân methyl acetate trong môi trường acid (tỉ lệ vừa đủ), hiện tượng quan sát được sau khi kết thúc phản ứng là",
+      "options": ["hỗn hợp vẫn tách $2$ lớp.", "hỗn hợp thu được đồng nhất.", "sinh ra kết tủa.", "sinh ra chất khí."],
+      "answer": 0,
+      "explain": "Thủy phân ester trong môi trường acid là phản ứng **thuận nghịch** nên luôn còn dư ester không tan trong nước $\\Rightarrow$ **hỗn hợp vẫn tách 2 lớp**."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 1: Ester",
+      "question": "[Ester - Câu 15] Trong phản ứng ester hóa, $\\text{H}_2\\text{SO}_4$ đặc **không** đóng vai trò nào sau đây?",
+      "options": ["Hút nước.", "Làm chất xúc tác.", "Chất tham gia phản ứng ester hóa.", "Tăng hiệu suất tạo ester."],
+      "answer": 2,
+      "explain": "$\\text{H}_2\\text{SO}_4$ đặc là chất xúc tác và hút nước giúp tăng hiệu suất, **không phải chất tham gia phản ứng**."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 2: Lipid & Acid béo",
+      "question": "[Lipid - Câu 16] Chất nào dưới đây **không** thuộc loại acid béo?",
+      "options": [
+        "$(\\text{CH}_3)_2\\text{CH}[\\text{CH}_2]_{14}\\text{COOH}$.",
+        "$\\text{CH}_3[\\text{CH}_2]_{14}\\text{COOH}$.",
+        "$\\text{CH}_3[\\text{CH}_2]_{16}\\text{COOH}$.",
+        "$\\text{CH}_3[\\text{CH}_2]_7\\text{CH}=\\text{CH}[\\text{CH}_2]_7\\text{COOH}$."
+      ],
+      "answer": 0,
+      "explain": "Acid béo phải có mạch carbon **không phân nhánh**. Phương án A có nhánh $(\\text{CH}_3)_2\\text{CH}-$ nên không phải acid béo."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 2: Lipid & Acid béo",
+      "question": "[Lipid - Câu 17] Thủy phân hoàn toàn một lượng chất béo trong dung dịch $\\text{NaOH}$ (vừa đủ), thu được $1\\text{ mol}$ glycerol và",
+      "options": [
+        "$3\\text{ mol}$ muối của acid béo.",
+        "$1\\text{ mol}$ sodium acetate.",
+        "$1\\text{ mol}$ muối của acid béo.",
+        "$3\\text{ mol}$ sodium acetate."
+      ],
+      "answer": 0,
+      "explain": "$(\\text{RCOO})_3\\text{C}_3\\text{H}_5 + 3\\text{NaOH} \\rightarrow 3\\text{RCOONa} + \\text{C}_3\\text{H}_5(\\text{OH})_3$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 2: Lipid & Acid béo",
+      "question": "[Lipid - Câu 18] Từ dầu thực vật làm thế nào để sản xuất được bơ nhân tạo?",
+      "options": [
+        "Hydrogen hóa acid béo.",
+        "Dehydrogen hóa chất béo lỏng.",
+        "Hydrogen hóa chất béo lỏng.",
+        "Xà phòng hóa chất béo lỏng."
+      ],
+      "answer": 2,
+      "explain": "**Hydrogen hóa chất béo lỏng** ($+\\text{H}_2$, Ni, $t^\\circ$) giúp chuyển dầu thực vật thành chất béo rắn (bơ nhân tạo)."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 2: Lipid & Acid béo",
+      "question": "[Lipid - Câu 19] Dầu mỡ tái sử dụng nhiều lần có hiện tượng bị ôi gọi là \"sự ôi mỡ\" là do",
+      "options": [
+        "chất béo lỏng chuyển hóa thành chất rắn.",
+        "chất béo bị oxi hóa chậm bởi oxygen trong không khí ở các liên kết $\\text{C=C}$ trong gốc hydrocarbon không no.",
+        "chất béo thủy phân trong môi trường acid.",
+        "chất béo thủy phân trong môi trường kiềm."
+      ],
+      "answer": 1,
+      "explain": "Liên kết đôi $\\text{C=C}$ trong gốc acid béo không no bị oxi hóa chậm bởi $\\text{O}_2$ không khí tạo peroxide và aldehyde có mùi ôi khét."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 2: Lipid & Acid béo",
+      "question": "[Lipid - Câu 20] Chất nào sau đây thuộc loại acid béo omega-3?",
+      "options": [
+        "$\\text{CH}_3-\\text{CH}_2-\\text{CH}=\\text{CH}-\\text{CH}_2-\\text{CH}=\\text{CH}-\\text{CH}_2-\\text{CH}=\\text{CH}-[\\text{CH}_2]_7-\\text{COOH}$ (ALA).",
+        "$\\text{CH}_3-[\\text{CH}_2]_4-\\text{CH}=\\text{CH}-\\text{CH}_2-\\text{CH}=\\text{CH}-[\\text{CH}_2]_7-\\text{COOH}$ (LA).",
+        "$\\text{CH}_3-[\\text{CH}_2]_7-\\text{CH}=\\text{CH}-[\\text{CH}_2]_7-\\text{COOH}$ (Oleic acid).",
+        "$\\text{CH}_3-[\\text{CH}_2]_{16}-\\text{COOH}$ (Stearic acid)."
+      ],
+      "answer": 0,
+      "explain": "Đếm từ đầu $-\\text{CH}_3$ là C1, **ALA** có nối đôi $\\text{C=C}$ đầu tiên ở vị trí C3 nên là acid béo **omega-3** (LA là omega-6, oleic là omega-9)."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 2: Lipid & Acid béo",
+      "question": "[Lipid - Câu 21] Triolein **không** tác dụng với chất (hoặc dung dịch) nào sau đây?",
+      "options": [
+        "$\\text{Cu(OH)}_2$ (ở điều kiện thường).",
+        "Dung dịch $\\text{NaOH}$ (đun nóng).",
+        "$\\text{H}_2\\text{O}$ (xúc tác $\\text{H}_2\\text{SO}_4$ loãng, đun nóng).",
+        "$\\text{H}_2$ (xúc tác Ni, đun nóng)."
+      ],
+      "answer": 0,
+      "explain": "Triolein không có các nhóm $-\\text{OH}$ liền kề nên **không tác dụng với $\\text{Cu(OH)}_2$** ở điều kiện thường."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 2: Lipid & Acid béo",
+      "question": "[Lipid - Câu 22] Khi xà phòng hóa trilinolein bằng $\\text{NaOH}$ ta thu được sản phẩm là",
+      "options": [
+        "$\\text{C}_{17}\\text{H}_{35}\\text{COONa}$ và glycerol.",
+        "$\\text{C}_{17}\\text{H}_{31}\\text{COONa}$ và glycerol.",
+        "$\\text{C}_{15}\\text{H}_{31}\\text{COONa}$ và glycerol.",
+        "$\\text{C}_{15}\\text{H}_{31}\\text{COONa}$ và ethanol."
+      ],
+      "answer": 1,
+      "explain": "Trilinolein $(\\text{C}_{17}\\text{H}_{31}\\text{COO})_3\\text{C}_3\\text{H}_5$ xà phòng hóa tạo **$\\text{C}_{17}\\text{H}_{31}\\text{COONa}$ và glycerol**."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 3: Xà phòng & Giặt rửa",
+      "question": "[Xà phòng - Câu 23] Thành phần chính của chất giặt rửa tổng hợp là",
+      "options": [
+        "$\\text{C}_{15}\\text{H}_{31}\\text{COONa}$.",
+        "$(\\text{C}_{17}\\text{H}_{35}\\text{COO})_2\\text{Ca}$.",
+        "$\\text{CH}_3[\\text{CH}_2]_{11}-\\text{C}_6\\text{H}_4-\\text{SO}_3\\text{Na}$.",
+        "$\\text{C}_{17}\\text{H}_{35}\\text{COOK}$."
+      ],
+      "answer": 2,
+      "explain": "Muối sodium alkylbenzene sulfonate (**$\\text{CH}_3[\\text{CH}_2]_{11}-\\text{C}_6\\text{H}_4-\\text{SO}_3\\text{Na}$**) là thành phần chính của chất giặt rửa tổng hợp."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 3: Xà phòng & Giặt rửa",
+      "question": "[Xà phòng - Câu 24] Hợp chất nào dưới đây là thành phần chính của xà phòng?",
+      "options": [
+        "$\\text{CH}_3[\\text{CH}_2]_3\\text{COONa}$.",
+        "$\\text{CH}_3[\\text{CH}_2]_{11}\\text{OSO}_3\\text{Na}$.",
+        "$\\text{CH}_3[\\text{CH}_2]_{14}\\text{COONa}$.",
+        "$\\text{CH}_3[\\text{CH}_2]_{16}\\text{COOH}$."
+      ],
+      "answer": 2,
+      "explain": "$\\text{CH}_3[\\text{CH}_2]_{14}\\text{COONa}$ (sodium palmitate) là muối sodium của acid béo dùng làm xà phòng."
+    },
+    {
+      "type": "tf",
+      "topic": "Bài 1: Ester",
+      "question": "[Ester - Đ/S 1] Đun nóng carboxylic acid $A$ ($\\text{CH}_3(\\text{CH}_2)_3\\text{COOH}$) với methanol ($\\text{CH}_3\\text{OH}$) có xúc tác acid thu được ester $B$ ($\\text{CH}_3(\\text{CH}_2)_3\\text{COOCH}_3$). Phổ IR của chất $X$ có peak nhọn ở $1720\\text{ cm}^{-1}$ và $1200\\text{ cm}^{-1}$, không có peak tù vùng $3650 - 2500\\text{ cm}^{-1}$.",
+      "statements": [
+        { "text": "Phản ứng hóa học trong thí nghiệm này là phản ứng thủy phân ester.", "answer": false },
+        { "text": "Chất $X$ là ester $B$ do phổ IR có tín hiệu $\\text{C=O}$ (~$1720\\text{ cm}^{-1}$) và $\\text{C-O}$ (~$1200\\text{ cm}^{-1}$), không có $\\text{O-H}$.", "answer": true },
+        { "text": "$A$ có nhóm chức $-\\text{COOH}$, methanol có nhóm chức $-\\text{OH}$, $B$ có nhóm chức $-\\text{COO}-$.", "answer": true },
+        { "text": "Có thể phân biệt $A$, methanol và $B$ bằng phổ hồng ngoại (IR).", "answer": true }
+      ],
+      "explain": "**a) Sai:** Đây là phản ứng **ester hóa**. **b, c, d) Đúng.**"
+    },
+    {
+      "type": "tf",
+      "topic": "Bài 1: Ester",
+      "question": "[Ester - Đ/S 2] Điều chế ethyl acetate theo phản ứng $\\text{CH}_3\\text{COOH}(l) + \\text{C}_2\\text{H}_5\\text{OH}(l) \\rightleftharpoons \\text{CH}_3\\text{COOC}_2\\text{H}_5(l) + \\text{H}_2\\text{O}(l)$ có $K_c = 4$. Hình 1 là phổ IR có dải rộng $3300 - 2500\\text{ cm}^{-1}$ và peak $1715\\text{ cm}^{-1}$; Hình 2 có peak tù $3650 - 3200\\text{ cm}^{-1}$ và không có peak $1715\\text{ cm}^{-1}$.",
+      "statements": [
+        { "text": "Phổ IR trong Hình 1 là của $\\text{C}_2\\text{H}_5\\text{OH}$, Hình 2 là của $\\text{CH}_3\\text{COOH}$.", "answer": false },
+        { "text": "Dung dịch $\\text{NaCl}$ bão hòa thêm vào sau phản ứng có vai trò làm tăng hiệu suất phản ứng ester hóa.", "answer": false },
+        { "text": "Nếu ban đầu cho $0{,}762\\text{ mol}$ acetic acid tác dụng với $1\\text{ mol}$ ethanol thì khi đạt cân bằng, hiệu suất phản ứng ester hóa là $75\\%$.", "answer": true },
+        { "text": "Phản ứng trong thí nghiệm này được gọi là phản ứng ester hóa.", "answer": true }
+      ],
+      "explain": "**a) Sai:** Hình 1 là $\\text{CH}_3\\text{COOH}$, Hình 2 là $\\text{C}_2\\text{H}_5\\text{OH}$. **b) Sai:** $\\text{NaCl}$ bão hòa chỉ giúp tách lớp ester dễ hơn. **c) Đúng:** Với $H = 75\\%$, $n_{\\text{ester}} = 0{,}5715\\text{ mol} \\Rightarrow K_c = \\dfrac{0{,}5715^2}{(0{,}762-0{,}5715)(1-0{,}5715)} = 4{,}0$. **d) Đúng.**"
+    },
+    {
+      "type": "tf",
+      "topic": "Bài 1: Ester",
+      "question": "[Ester - Đ/S 3] Trong phòng thí nghiệm, điều chế ethyl acetate (sôi $77^\\circ\\text{C}$) từ acetic acid (sôi $118^\\circ\\text{C}$) và ethanol (sôi $78{,}4^\\circ\\text{C}$), xúc tác $\\text{H}_2\\text{SO}_4$ đặc bằng bộ dụng cụ chưng cất có ống sinh hàn.",
+      "statements": [
+        { "text": "Vì ester có nhiệt độ sôi thấp hơn acid và alcohol nên trong bình hứng sẽ thu được ethyl acetate trước.", "answer": true },
+        { "text": "Khi lắp ống sinh hàn thì nước lạnh phải đi vào từ đầu thấp phía dưới và đi ra ở đầu cao phía trên.", "answer": true },
+        { "text": "Cho giấm ăn, dung dịch ethyl alcohol $30^\\circ$ và $\\text{H}_2\\text{SO}_4$ đặc vào bình cầu để điều chế ethyl acetate với hiệu suất cao.", "answer": false },
+        { "text": "Nhiệt độ phản ứng ở bình cầu càng cao thì phản ứng điều chế ethyl acetate xảy ra càng nhanh và không có phản ứng phụ.", "answer": false }
+      ],
+      "explain": "**a, b) Đúng.** **c) Sai:** Giấm ăn và cồn $30^\\circ$ chứa rất nhiều nước làm cân bằng chuyển dịch nghịch, hiệu suất rất thấp. **d) Sai:** Nhiệt độ quá cao ($>140^\\circ\\text{C}$) với $\\text{H}_2\\text{SO}_4$ đặc gây tách nước tạo ether/ethylene và oxi hóa."
+    },
+    {
+      "type": "tf",
+      "topic": "Bài 1: Ester",
+      "question": "[Ester - Đ/S 4] Từ naphthalene ($\\text{C}_{10}\\text{H}_8, M = 128$) điều chế thuốc diệt côn trùng diethylphthalate (DEP: $\\text{C}_6\\text{H}_4(\\text{COOC}_2\\text{H}_5)_2, M = 222$) qua 2 bước: (1) Naphthalene $+ \\text{O}_2 \\rightarrow$ Phthalic anhydride ($H_1 = 75\\%$); (2) Phthalic anhydride $+ 2\\text{C}_2\\text{H}_5\\text{OH} \\rightarrow$ DEP ($H_2 = 60\\%$).",
+      "statements": [
+        { "text": "Diethylphthalate (DEP) được điều chế từ naphthalene.", "answer": true },
+        { "text": "DEP thuộc loại hợp chất ester $2$ chức.", "answer": true },
+        { "text": "Có thể thu được $109{,}35\\text{ kg}$ DEP từ $192\\text{ kg}$ naphthalene.", "answer": false },
+        { "text": "Công thức phân tử của DEP là $\\text{C}_{12}\\text{H}_{16}\\text{O}_4$.", "answer": false }
+      ],
+      "explain": "**a, b) Đúng.** **c) Sai:** $m_{\\text{DEP}} = \\dfrac{192}{128}\\times 0{,}75\\times 0{,}60\\times 222 = 149{,}85\\text{ kg}$. **d) Sai:** CTPT đúng là $\\text{C}_{12}\\text{H}_{14}\\text{O}_4$."
+    },
+    {
+      "type": "tf",
+      "topic": "Bài 2: Lipid & Acid béo",
+      "question": "[Lipid - Đ/S 5] Cho $1\\text{ mol}$ triglyceride $X$ tác dụng với dung dịch $\\text{NaOH}$ dư, thu được $1\\text{ mol}$ glycerol, $1\\text{ mol}$ sodium palmitate ($\\text{C}_{15}\\text{H}_{31}\\text{COONa}$) và $2\\text{ mol}$ sodium oleate ($\\text{C}_{17}\\text{H}_{33}\\text{COONa}$).",
+      "statements": [
+        { "text": "Phân tử $X$ có $5$ liên kết $\\pi$.", "answer": true },
+        { "text": "Có $2$ đồng phân cấu tạo thỏa mãn tính chất của $X$.", "answer": true },
+        { "text": "Công thức phân tử của $X$ là $\\text{C}_{52}\\text{H}_{96}\\text{O}_6$.", "answer": false },
+        { "text": "$1\\text{ mol}$ $X$ làm mất màu tối đa $2\\text{ mol}$ $\\text{Br}_2$ trong dung dịch.", "answer": true }
+      ],
+      "explain": "**a) Đúng:** $3\\pi$ (nhóm $-\\text{COO}-$) $+ 2\\pi$ (2 gốc oleate) $= 5\\pi$. **b) Đúng** (gốc palmitate ở C1 hoặc C2). **c) Sai:** CTPT là $\\text{C}_{55}\\text{H}_{102}\\text{O}_6$. **d) Đúng** (có $2$ nối đôi $\\text{C=C}$)."
+    },
+    {
+      "type": "tf",
+      "topic": "Bài 2: Lipid & Acid béo",
+      "question": "[Lipid - Đ/S 6] Cho triglyceride $X$ có $3$ gốc acid béo lần lượt là: (1) Linolenate ($-\\text{C}_{17}\\text{H}_{29}$, $3$ nối đôi $\\text{C=C}$); (2) Linoleate ($-\\text{C}_{17}\\text{H}_{31}$, $2$ nối đôi $\\text{C=C}$); (3) Oleate ($-\\text{C}_{17}\\text{H}_{33}$, $1$ nối đôi $\\text{C=C}$ ở vị trí omega-9).",
+      "statements": [
+        { "text": "Acid béo tương ứng với gốc ở vị trí (3) thuộc loại acid béo omega-9.", "answer": true },
+        { "text": "Công thức phân tử của $X$ là $\\text{C}_{55}\\text{H}_{98}\\text{O}_6$.", "answer": false },
+        { "text": "Thủy phân $X$ trong $\\text{NaOH}$ thu được alcohol $Y$ có khả năng hòa tan $\\text{Cu(OH)}_2$.", "answer": true },
+        { "text": "Hydrogen hóa hoàn toàn $0{,}1\\text{ mol}$ $X$ cần tối đa $0{,}7\\text{ mol}$ khí $\\text{H}_2$.", "answer": false }
+      ],
+      "explain": "**a) Đúng.** **b) Sai:** Tổng số C $= 3\\times 18 + 3 = 57$ ($\\text{C}_{57}\\text{H}_{98}\\text{O}_6$). **c) Đúng** (glycerol). **d) Sai:** Có $3 + 2 + 1 = 6$ nối đôi $\\text{C=C}$ nên $0{,}1\\text{ mol}$ $X$ cần tối đa $0{,}6\\text{ mol}$ $\\text{H}_2$."
+    },
+    {
+      "type": "tf",
+      "topic": "Bài 2: Lipid & Acid béo",
+      "question": "[Lipid - Đ/S 7] Chất béo là các triester của glycerol với acid béo, gọi chung là các triglyceride.",
+      "statements": [
+        { "text": "Công thức chung của chất béo là $(\\text{RCOO})_3\\text{C}_3\\text{H}_5$.", "answer": true },
+        { "text": "Chất béo là thành phần chính của dầu thực vật và mỡ động vật.", "answer": true },
+        { "text": "Acid béo là các monocarboxylic acid no, mạch không phân nhánh có từ $12 - 14$ nguyên tử C.", "answer": false },
+        { "text": "Hợp chất $(\\text{CH}_3\\text{COO})_3\\text{C}_3\\text{H}_5$ thuộc loại chất béo.", "answer": false }
+      ],
+      "explain": "**a, b) Đúng.** **c) Sai:** Acid béo có thể no hoặc không no, thường có $12 - 24\\text{ C}$. **d) Sai:** $\\text{CH}_3\\text{COOH}$ không phải acid béo."
+    },
+    {
+      "type": "tf",
+      "topic": "Bài 3: Xà phòng & Giặt rửa",
+      "question": "[Xà phòng - Đ/S 8] Thí nghiệm xà phòng hóa: Cho $2\\text{ g}$ chất béo và $4\\text{ mL}$ dung dịch $\\text{NaOH } 40\\%$ vào bát sứ, đun $10$ phút và khuấy liên tục; sau đó đổ hỗn hợp vào $30\\text{ mL}$ dung dịch $\\text{NaCl}$ bão hòa, khuấy nhẹ, để nguội.",
+      "statements": [
+        { "text": "Sau khi thêm $\\text{NaCl}$ bão hòa thấy có lớp chất rắn màu trắng chứa muối sodium của acid béo nổi lên.", "answer": true },
+        { "text": "Vai trò của dung dịch $\\text{NaCl}$ bão hòa là để tách muối sodium của acid béo ra khỏi hỗn hợp.", "answer": true },
+        { "text": "Nếu thay mỡ lợn bằng dầu nhớt thì hiện tượng thí nghiệm vẫn xảy ra tương tự.", "answer": false },
+        { "text": "Có thể đựng hỗn hợp chất béo và $\\text{NaOH}$ đặc trong bát nhôm để làm thí nghiệm.", "answer": false }
+      ],
+      "explain": "**a, b) Đúng.** **c) Sai:** Dầu nhớt là hydrocarbon không phản ứng với $\\text{NaOH}$. **d) Sai:** $\\text{NaOH}$ đặc ăn mòn nhôm nên phải dùng bát sứ."
+    },
+    {
+      "type": "tf",
+      "topic": "Bài 3: Xà phòng & Giặt rửa",
+      "question": "[Xà phòng - Đ/S 9] Xét tính chất và ứng dụng của xà phòng và chất giặt rửa tổng hợp:",
+      "statements": [
+        { "text": "Có thể sử dụng chất giặt rửa tổng hợp với nước cứng vì không tạo muối kết tủa với $\\text{Ca}^{2+}, \\text{Mg}^{2+}$.", "answer": true },
+        { "text": "Không nên dùng xà phòng giặt rửa trong nước cứng do muối $\\text{Ca}^{2+}, \\text{Mg}^{2+}$ của acid béo kết tủa làm hỏng vải.", "answer": true },
+        { "text": "Cả xà phòng và chất giặt rửa tổng hợp đều khó bị vi sinh vật phân hủy gây ô nhiễm môi trường.", "answer": false },
+        { "text": "Phân tử xà phòng xâm nhập vào vết bẩn dầu mỡ nhờ gốc kị nước (mạch hydrocarbon dài).", "answer": true }
+      ],
+      "explain": "**a, b, d) Đúng.** **c) Sai:** Xà phòng dễ bị vi sinh vật phân hủy nên thân thiện với môi trường; chỉ có chất giặt rửa tổng hợp mạch phân nhánh/chứa vòng benzene mới khó phân hủy."
+    },
+    {
+      "type": "tf",
+      "topic": "Bài 3: Xà phòng & Giặt rửa",
+      "question": "[Xà phòng - Đ/S 10] Có hai ống nghiệm: Ống (1) chứa $3\\text{ mL}$ nước cất $+ 3$ giọt $\\text{CaCl}_2$ bão hòa; Ống (2) chứa $3\\text{ mL}$ nước xà phòng $+ 3$ giọt $\\text{CaCl}_2$ bão hòa. Lắc đều cả hai ống.",
+      "statements": [
+        { "text": "Sau thí nghiệm, ống (1) trong suốt, ống (2) xuất hiện vẩn đục.", "answer": true },
+        { "text": "Ống (2) vẩn đục do phần ưa nước kết hợp với ion $\\text{Cl}^-$ tạo kết tủa.", "answer": false },
+        { "text": "Nếu thay nước xà phòng bằng chất giặt rửa tổng hợp thì ống (2) cũng vẩn đục tương tự.", "answer": false },
+        { "text": "Saponin trong quả bồ hòn và bồ kết là chất giặt rửa tự nhiên.", "answer": true }
+      ],
+      "explain": "**a, d) Đúng.** **b) Sai:** Kết tủa là do gốc acid béo ($\\text{RCOO}^-$) kết hợp với **$\\text{Ca}^{2+}$**. **c) Sai:** Chất giặt rửa tổng hợp không tạo kết tủa với $\\text{Ca}^{2+}$."
+    },
+    {
+      "type": "short",
+      "topic": "Bài 1: Ester",
+      "question": "[Phần III - Câu 1] Có bao nhiêu đồng phân ester có CTPT $\\text{C}_3\\text{H}_6\\text{O}_2$?",
+      "answer": ["2"],
+      "explain": "Gồm **2** đồng phân: $\\text{HCOOC}_2\\text{H}_5$ (ethyl formate) và $\\text{CH}_3\\text{COOCH}_3$ (methyl acetate)."
+    },
+    {
+      "type": "short",
+      "topic": "Bài 1: Ester",
+      "question": "[Phần III - Câu 2] Có bao nhiêu đồng phân ester có CTPT $\\text{C}_4\\text{H}_8\\text{O}_2$ tác dụng với dung dịch $\\text{NaOH}$ tạo sản phẩm có khả năng tráng bạc?",
+      "answer": ["2"],
+      "explain": "Đó là **2** ester của formic acid: $\\text{HCOOCH}_2\\text{CH}_2\\text{CH}_3$ và $\\text{HCOOCH}(\\text{CH}_3)_2$."
+    },
+    {
+      "type": "short",
+      "topic": "Bài 1: Ester",
+      "question": "[Phần III - Câu 3] Có bao nhiêu đồng phân ester có CTPT $\\text{C}_5\\text{H}_{10}\\text{O}_2$ tác dụng với dung dịch $\\text{NaOH}$ tạo sản phẩm có khả năng tráng bạc?",
+      "answer": ["4"],
+      "explain": "Đó là **4** ester của formic acid $\\text{HCOOC}_4\\text{H}_9$ (gốc $-\\text{C}_4\\text{H}_9$ có 4 đồng phân)."
+    },
+    {
+      "type": "short",
+      "topic": "Bài 1: Ester",
+      "question": "[Phần III - Câu 4] Có bao nhiêu đồng phân ester có CTPT $\\text{C}_5\\text{H}_{10}\\text{O}_2$ được tạo ra từ acetic acid?",
+      "answer": ["2"],
+      "explain": "Gồm **2** đồng phân: $\\text{CH}_3\\text{COOCH}_2\\text{CH}_2\\text{CH}_3$ và $\\text{CH}_3\\text{COOCH}(\\text{CH}_3)_2$."
+    },
+    {
+      "type": "short",
+      "topic": "Bài 1: Ester",
+      "question": "[Phần III - Câu 5] Số đồng phân ester của ethanol có CTPT $\\text{C}_5\\text{H}_{10}\\text{O}_2$ là bao nhiêu?",
+      "answer": ["1"],
+      "explain": "Ester của ethanol có dạng $\\text{RCOOC}_2\\text{H}_5$, tổng $5\\text{ C}$ nên chỉ có duy nhất **1** chất: $\\text{CH}_3\\text{CH}_2\\text{COOC}_2\\text{H}_5$."
+    },
+    {
+      "type": "short",
+      "topic": "Bài 1: Ester",
+      "question": "[Phần III - Câu 6] Cho các chất: methyl acrylate, fructose, glucose, mỡ gà, stearic acid. Có bao nhiêu chất bị thủy phân trong môi trường acid?",
+      "answer": ["2"],
+      "explain": "Gồm **2** chất: methyl acrylate (ester) và mỡ gà (chất béo)."
+    },
+    {
+      "type": "short",
+      "topic": "Bài 1: Ester",
+      "question": "[Phần III - Câu 7] Cho các chất: fructose, methyl methacrylate, tristearin, cellulose. Có bao nhiêu chất bị thủy phân trong môi trường base (kiềm)?",
+      "answer": ["2"],
+      "explain": "Gồm **2** chất: methyl methacrylate và tristearin (cellulose chỉ thủy phân trong môi trường acid hoặc enzyme)."
+    },
+    {
+      "type": "short",
+      "topic": "Bài 1: Ester",
+      "question": "[Phần III - Câu 8] Cho các chất: maltose, benzyl acrylate, fructose, mỡ lợn, dầu đậu nành. Có bao nhiêu chất bị thủy phân trong môi trường base (kiềm)?",
+      "answer": ["3"],
+      "explain": "Gồm **3** chất: benzyl acrylate, mỡ lợn và dầu đậu nành."
+    },
+    {
+      "type": "short",
+      "topic": "Bài 1: Ester",
+      "question": "[Phần III - Câu 9] Để sản xuất $1{,}9$ triệu tuýp thuốc xoa bóp giảm đau (mỗi tuýp chứa $2{,}7\\text{ g}$ methyl salicylate, $M = 152$) từ salicylic acid ($M = 138$) với hiệu suất $75\\%$ cần tối thiểu $m$ tấn salicylic acid. Tính $m$ (làm tròn đến hàng phần trăm).",
+      "answer": ["6.21", "6.21tấn"],
+      "explain": "$m_{\\text{ester}} = 1{,}9 \\times 2{,}7 = 5{,}13\\text{ tấn} \\Rightarrow m = \\dfrac{5{,}13 \\times 138}{152 \\times 0{,}75} = 6{,}21\\text{ tấn}$."
+    },
+    {
+      "type": "short",
+      "topic": "Bài 1: Ester",
+      "question": "[Phần III - Câu 10] Từ $9{,}2$ tấn salicylic acid ($M = 138$) phản ứng với anhydride acetic (hiệu suất $70\\%$) sản xuất được tối đa $x$ triệu viên thuốc aspirin ($M = 180$, mỗi viên chứa $500\\text{ mg}$ aspirin). Tính $x$ (làm tròn đến hàng phần mười).",
+      "answer": ["16.8"],
+      "explain": "$m_{\\text{aspirin}} = \\dfrac{9{,}2}{138} \\times 180 \\times 0{,}70 = 8{,}4\\text{ tấn} = 8{,}4 \\times 10^9\\text{ mg}$. Số viên $= \\dfrac{8{,}4 \\times 10^9}{500} = 16{,}8$ triệu viên."
+    },
+    {
+      "type": "short",
+      "topic": "Bài 1: Ester",
+      "question": "[Phần III - Câu 11] Đun nóng hỗn hợp $17{,}6\\text{ g}$ butanoic acid ($M = 88$) và $4{,}8\\text{ g}$ methyl alcohol ($M = 32$) có xúc tác $\\text{H}_2\\text{SO}_4$ đặc, thu được $m\\text{ g}$ methyl butanoate ($M = 102$). Biết hiệu suất đạt $75\\%$. Tính $m$ (làm tròn đến hàng phần mười).",
+      "answer": ["11.5", "11.5g"],
+      "explain": "$n_{\\text{acid}} = 0{,}2\\text{ mol};\\; n_{\\text{alcohol}} = 0{,}15\\text{ mol}$ (tính hiệu suất theo alcohol). $m = 0{,}15 \\times 0{,}75 \\times 102 = 11{,}475 \\approx 11{,}5\\text{ g}$."
+    },
+    {
+      "type": "short",
+      "topic": "Bài 1: Ester",
+      "question": "[Phần III - Câu 12] Đun nóng hỗn hợp $16{,}2\\text{ g}$ acetic acid ($M = 60$) và $14{,}96\\text{ g}$ isoamyl alcohol ($M = 88$) có $\\text{H}_2\\text{SO}_4$ đặc thu được $15{,}6\\text{ g}$ isoamyl acetate ($M = 130$). Tính hiệu suất (%) của phản ứng (làm tròn đến hàng phần mười).",
+      "answer": ["70.6", "70.6%"],
+      "explain": "$n_{\\text{acid}} = 0{,}27;\\; n_{\\text{alcohol}} = 0{,}17\\text{ mol}$ (tính theo alcohol). $n_{\\text{ester}} = \\dfrac{15{,}6}{130} = 0{,}12\\text{ mol} \\Rightarrow H = \\dfrac{0{,}12}{0{,}17}\\times 100\\% \\approx 70{,}6\\%$."
+    },
+    {
+      "type": "short",
+      "topic": "Bài 1: Ester",
+      "question": "[Phần III - Câu 13] Đun nóng $12\\text{ g}$ ethanoic acid ($M = 60$) với $18\\text{ g}$ propyl alcohol ($M = 60$) có $\\text{H}_2\\text{SO}_4$ đặc, hiệu suất $70\\%$, thu được $m\\text{ g}$ propyl ethanoate ($M = 102$). Tính $m$ (làm tròn đến hàng phần trăm).",
+      "answer": ["14.28", "14.28g"],
+      "explain": "$n_{\\text{acid}} = 0{,}2;\\; n_{\\text{alcohol}} = 0{,}3\\text{ mol}$ (tính theo acid). $m = 0{,}2 \\times 0{,}70 \\times 102 = 14{,}28\\text{ g}$."
+    },
+    {
+      "type": "short",
+      "topic": "Bài 1: Ester",
+      "question": "[Phần III - Câu 14] Trộn $20\\text{ mL}$ ethanol ($d = 0{,}789\\text{ g/mL}$) với $20\\text{ mL}$ acetic acid ($d = 1{,}05\\text{ g/mL}$), thêm $\\text{H}_2\\text{SO}_4$ đặc đun nóng thu được $17{,}6\\text{ g}$ ethyl acetate ($M = 88$). Tính hiệu suất (%) phản ứng ester hóa (làm tròn đến hàng phần mười).",
+      "answer": ["58.3", "58.3%"],
+      "explain": "$n_{\\text{C}_2\\text{H}_5\\text{OH}} = \\dfrac{20\\times 0{,}789}{46} \\approx 0{,}34304\\text{ mol}$; $n_{\\text{CH}_3\\text{COOH}} = \\dfrac{20\\times 1{,}05}{60} = 0{,}35\\text{ mol}$ (tính theo ethanol). $n_{\\text{ester}} = 0{,}20\\text{ mol} \\Rightarrow H = \\dfrac{0{,}20}{0{,}34304}\\times 100\\% \\approx 58{,}3\\%$."
+    }
+  ]
+}

@@ -1,0 +1,358 @@
+{
+  "title": "Hóa 12 — Ôn tập Giữa HK1 (Chương 2: Carbohydrate)",
+  "description": "36 câu tinh lọc (đã xóa câu trùng từ 8 đề thi thử Giữa HKI), đầy đủ 3 dạng: Trắc nghiệm, Đúng/Sai (thí nghiệm nhận biết & tráng gương) & Trả lời ngắn.",
+  "questions": [
+    {
+      "type": "mcq",
+      "topic": "Bài 4: Khái quát Carbohydrate",
+      "question": "[Carb - Câu 1] Carbohydrate là những hợp chất hữu cơ tạp chức và thường có công thức chung là",
+      "options": [
+        "$\\text{C}_n(\\text{H}_2\\text{O})_m$.",
+        "$\\text{C}_n\\text{H}_2\\text{O}$.",
+        "$\\text{C}_x\\text{H}_y\\text{O}_2$.",
+        "$R(\\text{OH})_x(\\text{CHO})_y$."
+      ],
+      "answer": 0,
+      "explain": "Carbohydrate đa số có công thức chung $\\text{C}_n(\\text{H}_2\\text{O})_m$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 4: Khái quát Carbohydrate",
+      "question": "[Carb - Câu 2] Chất nào sau đây thuộc loại **monosaccharide**?",
+      "options": ["Saccharose.", "Cellulose.", "Tinh bột.", "Glucose."],
+      "answer": 3,
+      "explain": "**Glucose** và fructose là monosaccharide; saccharose là disaccharide; tinh bột và cellulose là polysaccharide."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 4: Khái quát Carbohydrate",
+      "question": "[Carb - Câu 3] Chất nào sau đây thuộc loại **disaccharide**?",
+      "options": ["Cellulose.", "Saccharose.", "Glucose.", "Fructose."],
+      "answer": 1,
+      "explain": "**Saccharose** (và maltose) thuộc loại disaccharide."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 4: Khái quát Carbohydrate",
+      "question": "[Carb - Câu 4] Chất nào sau đây thuộc loại **polysaccharide**?",
+      "options": ["Saccharose.", "Cellulose.", "Fructose.", "Glucose."],
+      "answer": 1,
+      "explain": "**Cellulose** và tinh bột thuộc loại polysaccharide."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 5: Glucose & Fructose",
+      "question": "[Carb - Câu 5] Glucose là một loại monosaccharide có nhiều trong quả nho chín. Công thức phân tử của glucose là",
+      "options": ["$\\text{C}_2\\text{H}_4\\text{O}_2$.", "$(\\text{C}_6\\text{H}_{10}\\text{O}_5)_n$.", "$\\text{C}_{12}\\text{H}_{22}\\text{O}_{11}$.", "$\\text{C}_6\\text{H}_{12}\\text{O}_6$."],
+      "answer": 3,
+      "explain": "Glucose có công thức phân tử $\\text{C}_6\\text{H}_{12}\\text{O}_6$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 5: Glucose & Fructose",
+      "question": "[Carb - Câu 6] Fructose là monosaccharide có nhiều trong mật ong, có vị ngọt đậm. Công thức phân tử của fructose là",
+      "options": ["$(\\text{C}_6\\text{H}_{10}\\text{O}_5)_n$.", "$\\text{C}_6\\text{H}_{12}\\text{O}_6$.", "$\\text{C}_5\\text{H}_{10}\\text{O}_5$.", "$\\text{C}_{12}\\text{H}_{22}\\text{O}_{11}$."],
+      "answer": 1,
+      "explain": "Fructose là đồng phân của glucose, có công thức phân tử $\\text{C}_6\\text{H}_{12}\\text{O}_6$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 5: Glucose & Fructose",
+      "question": "[Carb - Câu 7] Glucose thể hiện đầy đủ tính chất hóa học của",
+      "options": [
+        "polyalcohol và aldehyde đơn chức.",
+        "polyalcohol và aldehyde đa chức.",
+        "alcohol đơn chức và aldehyde đa chức.",
+        "alcohol đơn chức và aldehyde đơn chức."
+      ],
+      "answer": 0,
+      "explain": "Mạch hở của glucose có $5$ nhóm $-\\text{OH}$ kề nhau (polyalcohol) và $1$ nhóm $-\\text{CHO}$ (aldehyde đơn chức)."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 5: Glucose & Fructose",
+      "question": "[Carb - Câu 8] Ứng dụng nào sau đây **không** phải là ứng dụng của glucose?",
+      "options": [
+        "Tráng gương, tráng ruột phích.",
+        "Nguyên liệu sản xuất chất dẻo PVC.",
+        "Nguyên liệu sản xuất ethyl alcohol.",
+        "Làm thực phẩm dinh dưỡng và dịch truyền."
+      ],
+      "answer": 1,
+      "explain": "PVC được tổng hợp từ vinyl chloride, không sản xuất từ glucose."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 5: Glucose & Fructose",
+      "question": "[Carb - Câu 9] Ở người trưởng thành, khỏe mạnh, nồng độ glucose trong máu trước khi ăn khoảng bao nhiêu?",
+      "options": [
+        "$1\\%$.",
+        "$4{,}4 - 8{,}2\\text{ mmol/L}$.",
+        "$4{,}4 - 7{,}2\\text{ mmol/L}$ ($80 - 130\\text{ mg/dL}$).",
+        "$5{,}4 - 7{,}2\\text{ mmol/L}$."
+      ],
+      "answer": 2,
+      "explain": "Theo SGK Hóa 12 mới, nồng độ glucose máu lúc đói khoảng **$4{,}4 - 7{,}2\\text{ mmol/L}$** ($80 - 130\\text{ mg/dL}$)."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 5: Glucose & Fructose",
+      "question": "[Carb - Câu 10] Fructose ($\\text{C}_6\\text{H}_{12}\\text{O}_6$) phản ứng được với chất nào sau đây tạo kết tủa đỏ gạch $\\text{Cu}_2\\text{O}$?",
+      "options": [
+        "$\\text{Cu(OH)}_2/\\text{NaOH}$, đun nóng.",
+        "$\\text{AgNO}_3/\\text{NH}_3$ ở nhiệt độ thường.",
+        "$\\text{Cu(OH)}_2$ ở điều kiện thường.",
+        "Nước bromine."
+      ],
+      "answer": 0,
+      "explain": "Trong môi trường $\\text{NaOH}$ đun nóng, fructose chuyển hóa thành glucose và khử $\\text{Cu(OH)}_2$ tạo kết tủa đỏ gạch $\\text{Cu}_2\\text{O}$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 5: Glucose & Fructose",
+      "question": "[Carb - Câu 11] Glucose phản ứng với $\\text{CH}_3\\text{OH}/\\text{HCl}$ khan tạo thành sản phẩm là",
+      "options": [
+        "methyl $\\alpha$-glucoside duy nhất.",
+        "methyl $\\beta$-glucoside duy nhất.",
+        "hỗn hợp methyl $\\alpha$-glucoside và methyl $\\beta$-glucoside.",
+        "gluconic acid."
+      ],
+      "answer": 2,
+      "explain": "Nhóm $-\\text{OH}$ hemiacetal của glucose phản ứng với $\\text{CH}_3\\text{OH}/\\text{HCl}$ khan tạo hỗn hợp **methyl $\\alpha$-glucoside và methyl $\\beta$-glucoside**."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 6: Saccharose & Maltose",
+      "question": "[Carb - Câu 12] Khi thủy phân saccharose, sản phẩm thu được là",
+      "options": ["glucose và fructose.", "glucose.", "fructose.", "tinh bột."],
+      "answer": 0,
+      "explain": "Thủy phân saccharose thu được **glucose và fructose** theo tỉ lệ mol $1 : 1$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 6: Saccharose & Maltose",
+      "question": "[Carb - Câu 13] Chất nào dưới đây khi cho vào dung dịch $\\text{AgNO}_3$ trong $\\text{NH}_3$ dư, đun nóng, **không** xảy ra phản ứng tráng bạc?",
+      "options": ["Maltose.", "Fructose.", "Saccharose.", "Glucose."],
+      "answer": 2,
+      "explain": "**Saccharose** không còn nhóm $-\\text{OH}$ hemiacetal tự do nên không mở vòng tạo $-\\text{CHO}$, không tráng bạc."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 7: Tinh bột & Cellulose",
+      "question": "[Carb - Câu 14] Chất X được tạo thành trong cây xanh nhờ quang hợp; thủy phân hoàn toàn X thu được chất Y có nhiều trong nho chín. X và Y lần lượt là",
+      "options": [
+        "tinh bột và glucose.",
+        "cellulose và saccharose.",
+        "cellulose và fructose.",
+        "tinh bột và saccharose."
+      ],
+      "answer": 0,
+      "explain": "Quang hợp tạo **tinh bột** (X), thủy phân hoàn toàn thu được **glucose** (Y)."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 7: Tinh bột & Cellulose",
+      "question": "[Carb - Câu 15] Cellulose $[\\text{C}_6\\text{H}_7\\text{O}_2(\\text{OH})_3]_n$ phản ứng với lượng dư chất nào sau đây tạo thành cellulose trinitrate?",
+      "options": [
+        "$\\text{Cu(OH)}_2/\\text{NaOH}$, $t^\\circ$.",
+        "$\\text{H}_2\\text{O}$ ($t^\\circ, \\text{H}^+$).",
+        "Nước bromine.",
+        "$\\text{HNO}_3$ đặc / $\\text{H}_2\\text{SO}_4$ đặc."
+      ],
+      "answer": 3,
+      "explain": "Cellulose tác dụng với $\\text{HNO}_3$ đặc (xúc tác $\\text{H}_2\\text{SO}_4$ đặc) tạo **cellulose trinitrate** (thuốc súng không khói)."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 7: Tinh bột & Cellulose",
+      "question": "[Carb - Câu 16] Chất **không** tan trong nước lạnh là",
+      "options": ["fructose.", "glucose.", "saccharose.", "tinh bột."],
+      "answer": 3,
+      "explain": "**Tinh bột** không tan trong nước lạnh (trong nước nóng trương phồng tạo hồ tinh bột)."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 7: Tinh bột & Cellulose",
+      "question": "[Carb - Câu 17] Thủy phân chất $X$ trong môi trường acid thu được glucose. $X$ **không thể** là",
+      "options": ["triolein.", "saccharose.", "tinh bột.", "cellulose."],
+      "answer": 0,
+      "explain": "**Triolein** là chất béo, thủy phân thu được glycerol và oleic acid, không tạo glucose."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 7: Tinh bột & Cellulose",
+      "question": "[Carb - Câu 18] Cho các tính chất: có dạng sợi (1); tan trong nước (2); tan trong nước Schweizer (3); phản ứng với $\\text{HNO}_3$ đặc/$\\text{H}_2\\text{SO}_4$ đặc (4); tráng bạc (5); bị thủy phân trong acid đun nóng (6). Các tính chất của cellulose là",
+      "options": [
+        "(3), (4), (5) và (6).",
+        "(1), (3), (4) và (6).",
+        "(1), (2), (3) và (4).",
+        "(2), (3), (4) và (5)."
+      ],
+      "answer": 1,
+      "explain": "Cellulose có các tính chất **(1), (3), (4) và (6)**; không tan trong nước và không tráng bạc."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 5: Glucose & Fructose",
+      "question": "[Carb - Câu 19] Cho các phát biểu: (1) Phân biệt glucose và fructose bằng tráng gương; (2) Tinh bột mạch không phân nhánh; (3) Cellulose không tan trong nước nhưng tan trong nước Schweizer; (4) Phân biệt glucose và fructose bằng nước bromine; (5) Tinh bột và cellulose là đồng phân của nhau. Số phát biểu đúng là",
+      "options": ["$1$.", "$4$.", "$2$.", "$3$."],
+      "answer": 2,
+      "explain": "Chỉ có **2** phát biểu đúng là (3) và (4)."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 6: Saccharose & Maltose",
+      "question": "[Carb - Câu 20] Cho các phát biểu: (a) Glucose và maltose đều có nhóm $-\\text{OH}$ hemiacetal; (b) Saccharose và maltose đều hòa tan $\\text{Cu(OH)}_2$ ở nhiệt độ thường; (c) Maltose và saccharose đều là hợp chất tạp chức; (d) Maltose tạo từ glucose và fructose. Số phát biểu đúng là",
+      "options": ["$2$.", "$3$.", "$1$.", "$4$."],
+      "answer": 1,
+      "explain": "Có **3** phát biểu đúng là (a), (b), (c). Ý (d) sai vì maltose cấu tạo từ $2$ đơn vị glucose."
+    },
+    {
+      "type": "tf",
+      "topic": "Bài 5: Glucose & Fructose",
+      "question": "[Carb - Đ/S 1] Thí nghiệm phản ứng với $\\text{Cu(OH)}_2$: Bước 1 cho $2\\text{ mL}$ $\\text{NaOH } 10\\%$ và $0{,}5\\text{ mL}$ $\\text{CuSO}_4\\; 5\\%$; Bước 2 thêm $3\\text{ mL}$ dung dịch glucose $2\\%$ và lắc đều.",
+      "statements": [
+        { "text": "Sau bước 2, kết tủa bị hòa tan thu được dung dịch màu xanh lam.", "answer": true },
+        { "text": "Thí nghiệm này có thể dùng để phân biệt glucose với fructose.", "answer": false },
+        { "text": "Thí nghiệm chứng minh glucose có tính chất của polyalcohol.", "answer": true },
+        { "text": "Nếu thay glucose bằng fructose ở bước 2 thì hiện tượng vẫn tương tự.", "answer": true }
+      ],
+      "explain": "**a, c, d) Đúng.** **b) Sai:** Cả glucose và fructose đều hòa tan $\\text{Cu(OH)}_2$ ở nhiệt độ thường nên không phân biệt được."
+    },
+    {
+      "type": "tf",
+      "topic": "Bài 5: Glucose & Fructose",
+      "question": "[Carb - Đ/S 2] Thực hiện phản ứng tráng gương của glucose: (1) Rửa ống nghiệm bằng $\\text{NaOH}$ đun nhẹ rồi tráng nước cất; (2) Nhỏ $1\\text{ mL}$ $\\text{AgNO}_3\\; 1\\%$, thêm $\\text{NH}_3$ đến khi kết tủa tan hết; (3) Thêm $1\\text{ mL}$ glucose $1\\%$, đun nóng nhẹ.",
+      "statements": [
+        { "text": "Nếu thay glucose bằng fructose thì không có hiện tượng vì fructose không có nhóm $-\\text{CHO}$.", "answer": false },
+        { "text": "Trong thí nghiệm, glucose bị oxi hóa bởi ion $\\text{Ag}^+$ trong phức bạc-ammonia.", "answer": true },
+        { "text": "Sau bước 3, toàn bộ bạc sinh ra lắng xuống đáy ống nghiệm.", "answer": false },
+        { "text": "Ở bước 1, $\\text{NaOH}$ có vai trò làm sạch dầu mỡ bám trên thành ống nghiệm.", "answer": true }
+      ],
+      "explain": "**a) Sai:** Trong môi trường kiềm $\\text{NH}_3$, fructose chuyển hóa thành glucose nên vẫn tráng bạc. **b, d) Đúng.** **c) Sai:** Bạc bám lên thành ống nghiệm tạo lớp sáng bóng như gương."
+    },
+    {
+      "type": "tf",
+      "topic": "Bài 7: Tinh bột & Cellulose",
+      "question": "[Carb - Đ/S 3] Thủy phân tinh bột: (1) $2\\text{ mL}$ hồ tinh bột $+ 1\\text{ mL}$ $\\text{H}_2\\text{SO}_4$ loãng; (2) Đun cách thủy $10$ phút; (3) Trung hòa bằng $\\text{NaOH}$, thêm $\\text{NaOH}$ và $\\text{CuSO}_4$; (4) Đun nóng ống nghiệm.",
+      "statements": [
+        { "text": "Sau bước 3, thêm $\\text{NaOH}$ vào cốc nước sôi để trung hòa acid.", "answer": false },
+        { "text": "Sau bước 4, kết tủa xanh chuyển sang kết tủa đỏ gạch $\\text{Cu}_2\\text{O}$.", "answer": true },
+        { "text": "Sản phẩm thủy phân hồ tinh bột ở bước 2 là fructose.", "answer": false },
+        { "text": "Tinh bột cũng bị thủy phân nhờ enzyme trong tiêu hóa thành dextrin, maltose và glucose.", "answer": true }
+      ],
+      "explain": "**a) Sai:** Cho $\\text{NaOH}$ vào ống nghiệm, không phải cốc nước sôi. **b, d) Đúng.** **c) Sai:** Thủy phân tinh bột tạo **glucose**."
+    },
+    {
+      "type": "tf",
+      "topic": "Bài 7: Tinh bột & Cellulose",
+      "question": "[Carb - Đ/S 4] Điều chế cellulose trinitrate: (1) Cho $4\\text{ mL}$ $\\text{HNO}_3$ đặc vào nước đá, thêm $8\\text{ mL}$ $\\text{H}_2\\text{SO}_4$ đặc; (2) Nhúng bông; (3) Đun $60 - 70^\\circ\\text{C}$ trong $7$ phút; (4) Rửa bằng $\\text{NaHCO}_3$ và nước, ép khô.",
+      "statements": [
+        { "text": "Sau bước 3, sản phẩm thu được có màu vàng nhạt.", "answer": true },
+        { "text": "Tùy điều kiện, một, hai hay cả $3$ nhóm $-\\text{OH}$ của cellulose có thể phản ứng với $\\text{HNO}_3$.", "answer": true },
+        { "text": "Thay cellulose bằng tinh bột vẫn thu được cellulose nitrate.", "answer": false },
+        { "text": "Đốt sản phẩm sau bước 4 thấy có nhiều khói trắng xuất hiện.", "answer": false }
+      ],
+      "explain": "**a, b) Đúng.** **c) Sai:** Tinh bột không phải cellulose. **d) Sai:** Cellulose trinitrate là thuốc súng không khói."
+    },
+    {
+      "type": "tf",
+      "topic": "Bài 5: Glucose & Fructose",
+      "question": "[Carb - Đ/S 5] Thí nghiệm với $\\text{Cu(OH)}_2$ trên $3$ ống: (1) ethanol, (2) glycerol, (3) glucose $1\\%$.",
+      "statements": [
+        { "text": "Kết thúc bước tạo kết tủa, cả $3$ ống đều có kết tủa xanh $\\text{Cu(OH)}_2$.", "answer": true },
+        { "text": "Có thể thay $\\text{NaOH}$ bằng $\\text{KOH}$ khi điều chế $\\text{Cu(OH)}_2$.", "answer": true },
+        { "text": "Phức đồng-glucose có công thức $\\text{Cu}(\\text{C}_6\\text{H}_{10}\\text{O}_6)_2$.", "answer": false },
+        { "text": "Ống (1) và (2) đều hòa tan $\\text{Cu(OH)}_2$ tạo dung dịch xanh lam.", "answer": false }
+      ],
+      "explain": "**a, b) Đúng.** **c) Sai:** Phức đồng-glucose là $(\\text{C}_6\\text{H}_{11}\\text{O}_6)_2\\text{Cu}$. **d) Sai:** Ethanol không hòa tan $\\text{Cu(OH)}_2$."
+    },
+    {
+      "type": "tf",
+      "topic": "Bài 7: Tinh bột & Cellulose",
+      "question": "[Carb - Đ/S 6] Thí nghiệm hồ tinh bột với iodine: (1) Lấy $2\\text{ mL}$ hồ tinh bột $1\\%$; (2) Nhỏ vài giọt dung dịch $\\text{I}_2$, lắc đều.",
+      "statements": [
+        { "text": "Ở bước 2, xuất hiện màu xanh tím đặc trưng.", "answer": true },
+        { "text": "Iodine hấp phụ vào mạch phân nhánh amylopectin tạo màu xanh tím.", "answer": false },
+        { "text": "Có thể dùng dung dịch $\\text{I}_2$ để thử tinh bột trên quả chuối chín.", "answer": false },
+        { "text": "Có thể thay hồ tinh bột bằng nước cơm (gạo đã nấu).", "answer": true }
+      ],
+      "explain": "**a, d) Đúng.** **b) Sai:** Phân tử tạo màu xanh tím với $\\text{I}_2$ là **amylose**. **c) Sai:** Chuối chín đã chuyển tinh bột thành đường."
+    },
+    {
+      "type": "tf",
+      "topic": "Bài 4: Khái quát Carbohydrate",
+      "question": "[Carb - Đ/S 7] Cho các phát biểu về carbohydrate:",
+      "statements": [
+        { "text": "Ở điều kiện thường, glucose và saccharose đều là chất rắn, dễ tan trong nước.", "answer": true },
+        { "text": "Cellulose trinitrate dùng làm tơ nhân tạo và thuốc súng không khói.", "answer": false },
+        { "text": "Amylopectin chỉ có liên kết $\\alpha$-1,4-glycoside.", "answer": false },
+        { "text": "Saccharose bị hóa đen trong $\\text{H}_2\\text{SO}_4$ đặc.", "answer": true }
+      ],
+      "explain": "**a, d) Đúng.** **b) Sai:** Cellulose trinitrate chỉ làm thuốc súng không khói. **c) Sai:** Amylopectin có cả liên kết $\\alpha$-1,4 và $\\alpha$-1,6-glycoside."
+    },
+    {
+      "type": "short",
+      "topic": "Bài 6: Saccharose & Maltose",
+      "question": "[Carb - Ngắn 1] Cho các chất: methyl formate, phenyl acetate, cellulose, mỡ bò, maltose. Có bao nhiêu chất tham gia phản ứng thủy phân?",
+      "answer": ["5"],
+      "explain": "Cả **5** chất đều tham gia phản ứng thủy phân."
+    },
+    {
+      "type": "short",
+      "topic": "Bài 7: Tinh bột & Cellulose",
+      "question": "[Carb - Ngắn 2] Cho các chất: cellulose (1), saccharose (2), aniline (3), tristearin (4), methyl acetate (5). Có bao nhiêu chất bị thủy phân trong môi trường acid?",
+      "answer": ["4"],
+      "explain": "Gồm **4** chất: (1), (2), (4) và (5) (trừ aniline)."
+    },
+    {
+      "type": "short",
+      "topic": "Bài 7: Tinh bột & Cellulose",
+      "question": "[Carb - Ngắn 3] Cho các chất: glucose, ethyl formate, triolein, tripalmitin, tinh bột. Có bao nhiêu chất bị thủy phân trong môi trường acid?",
+      "answer": ["4"],
+      "explain": "Gồm **4** chất: ethyl formate, triolein, tripalmitin và tinh bột."
+    },
+    {
+      "type": "short",
+      "topic": "Bài 5: Glucose & Fructose",
+      "question": "[Carb - Ngắn 4] Để lên men $1$ tấn glucose cần bổ sung $120.000\\text{ kJ}$ nhiệt từ đốt khí biogas ($60\\%$ $\\text{CH}_4$, $40\\%$ $\\text{CO}_2$ theo thể tích), hiệu suất nhiệt $70\\%$, $\\Delta_r H^\\circ = -802{,}3\\text{ kJ/mol}$ $\\text{CH}_4$. Tính thể tích biogas ở đkc ($24{,}79\\text{ L/mol}$, đơn vị $\\text{m}^3$, làm tròn đến hàng phần trăm).",
+      "answer": ["8.83", "8.83m3"],
+      "explain": "$n_{\\text{CH}_4} = \\dfrac{120000}{802{,}3\\times 0{,}7} \\approx 213{,}67\\text{ mol} \\Rightarrow V_{\\text{CH}_4} \\approx 5{,}297\\text{ m}^3 \\Rightarrow V_{\\text{biogas}} = \\dfrac{5{,}297}{0{,}6} \\approx 8{,}83\\text{ m}^3$."
+    },
+    {
+      "type": "short",
+      "topic": "Bài 5: Glucose & Fructose",
+      "question": "[Carb - Ngắn 5] Chuyển hóa glucose thành lactic acid ($\\Delta_r H^\\circ = -150\\text{ kJ}$). Cơ thể dùng $98\\%$ năng lượng từ $\\text{O}_2$, $2\\%$ từ lactic acid. Người chạy tiêu tốn $300\\text{ kcal}$ ($1\\text{ cal} = 4{,}184\\text{ J}$). Khối lượng lactic acid ($M = 90$) tạo ra là bao nhiêu gam (làm tròn đến hàng phần mười)?",
+      "answer": ["30.1", "30.1g"],
+      "explain": "$Q = 0{,}02 \\times 300 \\times 4{,}184 = 25{,}104\\text{ kJ} \\Rightarrow n_{\\text{Glu}} = 0{,}16736\\text{ mol} \\Rightarrow m_{\\text{lactic}} = 2 \\times 0{,}16736 \\times 90 \\approx 30{,}1\\text{ g}$."
+    },
+    {
+      "type": "short",
+      "topic": "Bài 5: Glucose & Fructose",
+      "question": "[Carb - Ngắn 6] Đốt cháy $m\\text{ g}$ $\\text{C}_2\\text{H}_5\\text{OH}$ ($\\Delta H = -1367{,}52\\text{ kJ/mol}$, hiệu suất $80\\%$) để đun ấm nhôm $0{,}5\\text{ kg}$ ($0{,}88\\text{ J/g}\\cdot\\text{K}$) chứa $1{,}5\\text{ L}$ nước ($4{,}18\\text{ J/g}\\cdot\\text{K}$) từ $25^\\circ\\text{C}$ đến $75^\\circ\\text{C}$. Tính $m$ (làm tròn đến hàng phần mười).",
+      "answer": ["14.1", "14.1g"],
+      "explain": "$Q_{\\text{thu}} = (1500\\times 4{,}18 + 500\\times 0{,}88)\\times 50 = 335{,}5\\text{ kJ} \\Rightarrow n_{\\text{C}_2\\text{H}_5\\text{OH}} = \\dfrac{335{,}5}{0{,}8\\times 1367{,}52} \\approx 0{,}3067\\text{ mol} \\Rightarrow m \\approx 14{,}1\\text{ g}$."
+    },
+    {
+      "type": "short",
+      "topic": "Bài 6: Saccharose & Maltose",
+      "question": "[Carb - Ngắn 7] Thủy phân $129{,}76\\text{ g}$ saccharose ($M = 342$, $H = 80\\%$) rồi tráng bạc ($H = 75\\%$, $1\\text{ sac} \\rightarrow 4\\text{Ag}$). Bạc tráng gương diện tích $10^4\\text{ cm}^2$, dày $10^{-5}\\text{ cm}$, $D = 10{,}49\\text{ g/cm}^3$. Số gương tối đa tráng được là bao nhiêu?",
+      "answer": ["93", "94"],
+      "explain": "$m_{\\text{Ag}} = \\dfrac{129{,}76}{342}\\times 4 \\times 0{,}8 \\times 0{,}75 \\times 108 \\approx 98{,}34\\text{ g}$; mỗi gương cần $1{,}049\\text{ g} \\Rightarrow \\approx 93{,}75$ gương."
+    },
+    {
+      "type": "short",
+      "topic": "Bài 7: Tinh bột & Cellulose",
+      "question": "[Carb - Ngắn 8] Cellulose tác dụng với anhydride acetic thu được $6{,}6\\text{ g}$ $\\text{CH}_3\\text{COOH}$ và $11{,}1\\text{ g}$ hỗn hợp gồm cellulose triacetate ($M = 288$) và cellulose diacetate ($M = 246$). Tính $\\%$ khối lượng cellulose triacetate (làm tròn đến hàng phần mười).",
+      "answer": ["77.8", "77.8%"],
+      "explain": "$3x + 2y = 0{,}11$ và $288x + 246y = 11{,}1 \\Rightarrow x = 0{,}03,\\; y = 0{,}01 \\Rightarrow \\%m_{\\text{tri}} = \\dfrac{0{,}03\\times 288}{11{,}1}\\times 100\\% \\approx 77{,}8\\%$."
+    },
+    {
+      "type": "short",
+      "topic": "Bài 5: Glucose & Fructose",
+      "question": "[Carb - Ngắn 9] Oxi hóa glucose ($\\Delta_r H^\\circ = -2803{,}0\\text{ kJ/mol}$). Năng lượng tối đa nhận được khi truyền $500\\text{ mL}$ dung dịch glucose $5\\%$ ($D = 1{,}02\\text{ g/mL}$) là bao nhiêu kJ (lấy phần nguyên)?",
+      "answer": ["397", "397kJ"],
+      "explain": "$m_{\\text{Glu}} = 500 \\times 1{,}02 \\times 0{,}05 = 25{,}5\\text{ g} \\Rightarrow Q = \\dfrac{25{,}5}{180}\\times 2803{,}0 \\approx 397{,}09\\text{ kJ}$."
+    }
+  ]
+}

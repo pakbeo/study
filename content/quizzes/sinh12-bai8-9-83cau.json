@@ -1,0 +1,825 @@
+{
+  "title": "Sinh 12 — Tổng ôn Bài 8 & 9: Quy luật Mendel & Mở rộng (83 câu)",
+  "description": "83 câu trắc nghiệm chuẩn (đã lọc sạch 5 câu trùng từ bộ 88 câu lớp 12A2), phân loại rõ Lý thuyết – Bài tập Mendel – Mở rộng & Nâng cao, kèm lời giải chi tiết.",
+  "questions": [
+    {
+      "type": "mcq",
+      "topic": "Bài 8: Khái niệm & Phân li",
+      "question": "[Câu 1] Kiểu gene của cơ thể mang tính trạng trội có thể xác định được bằng phép lai",
+      "options": ["khác dòng.", "khác thứ.", "thuận nghịch.", "phân tích."],
+      "answer": 3,
+      "explain": "Phép lai phân tích (lai cá thể trội với cá thể đồng hợp lặn) giúp xác định kiểu gene của cá thể mang tính trạng trội (đồng hợp hay dị hợp)."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 8: Khái niệm & Phân li",
+      "question": "[Câu 2] Cơ thể có kiểu gene nào sau đây được gọi là thể đồng hợp tử về cả hai cặp gene đang xét?",
+      "options": ["$AABb$.", "$AaBB$.", "$AAbb$.", "$AaBb$."],
+      "answer": 2,
+      "explain": "Thể đồng hợp về cả $2$ cặp gene phải có $2$ allele giống nhau ở mỗi cặp. **$AAbb$** đồng hợp trội cặp $A$ ($AA$) và đồng hợp lặn cặp $B$ ($bb$)."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 8: Khái niệm & Phân li",
+      "question": "[Câu 3] Kiểu gene là tổ hợp gồm toàn bộ các gene",
+      "options": [
+        "trên NST thường của tế bào.",
+        "trên NST giới tính trong tế bào.",
+        "trên NST của tế bào sinh dưỡng.",
+        "trong tế bào của cơ thể sinh vật."
+      ],
+      "answer": 3,
+      "explain": "Kiểu gene là tổ hợp toàn bộ các gene **trong tế bào của cơ thể sinh vật** (gồm cả gene trong nhân và ngoài nhân)."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 8: Khái niệm & Phân li",
+      "question": "[Câu 4] Theo Mendel, khi lai bố mẹ thuần chủng khác nhau về một cặp tính trạng tương phản, sau đó cho $F_1$ tự thụ phấn, thì ở thế hệ thứ hai",
+      "options": [
+        "có sự phân li theo tỉ lệ $3$ trội : $1$ lặn.",
+        "có sự phân li theo tỉ lệ $1$ trội : $1$ lặn.",
+        "đều có kiểu hình khác bố mẹ.",
+        "đều có kiểu hình giống bố mẹ."
+      ],
+      "answer": 0,
+      "explain": "$P$ thuần chủng: $AA \\times aa \\rightarrow F_1: 100\\%\\, Aa \\rightarrow F_1$ tự thụ phấn cho $F_2$ phân li kiểu hình **$3$ trội : $1$ lặn**."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 8: Khái niệm & Phân li",
+      "question": "[Câu 5] Theo Mendel, trong phép lai về một cặp tính trạng tương phản, chỉ một tính trạng biểu hiện ở $F_1$. Tính trạng biểu hiện ở $F_1$ được gọi là",
+      "options": ["tính trạng ưu việt.", "tính trạng trung gian.", "tính trạng trội.", "tính trạng lặn."],
+      "answer": 2,
+      "explain": "Khi lai bố mẹ thuần chủng tương phản, tính trạng biểu hiện ở $F_1$ là **tính trạng trội**, tính trạng chưa biểu hiện ở $F_1$ là tính trạng lặn."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 8: Khái niệm & Phân li",
+      "question": "[Câu 6] Cho biết một gene quy định một tính trạng, các gene nằm trên NST thường và sự biểu hiện của gene không chịu ảnh hưởng của môi trường. Tính trạng lặn là tính trạng được biểu hiện ở cơ thể có kiểu gene",
+      "options": ["đồng hợp lặn.", "dị hợp.", "đồng hợp trội.", "đồng hợp trội và dị hợp."],
+      "answer": 0,
+      "explain": "Trong trường hợp trội hoàn toàn, allele lặn bị allele trội lấn át ở thể dị hợp nên tính trạng lặn chỉ biểu hiện ở kiểu gene **đồng hợp lặn** ($aa$)."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 8: Phân li độc lập",
+      "question": "[Câu 7] Một loài thực vật, xét $2$ cặp gene phân li độc lập quy định $2$ tính trạng, các allele trội là trội hoàn toàn. Cho $2$ cây ($P$) có kiểu hình khác nhau về $2$ tính trạng giao phấn với nhau thu được $F_1$. Theo lí thuyết, phát biểu nào sau đây **sai** về $F_1$?",
+      "options": [
+        "Có thể có tỉ lệ kiểu gene $1 : 2 : 1$.",
+        "Có thể gồm toàn cá thể dị hợp $2$ cặp gene.",
+        "Có thể có tỉ lệ kiểu gene là $1 : 1$.",
+        "Có thể có tỉ lệ kiểu gene là $1 : 1 : 1 : 1$."
+      ],
+      "answer": 0,
+      "explain": "Hai cây $P$ khác nhau về cả $2$ tính trạng nên mỗi cặp chỉ có dạng trội $\\times$ lặn ($AA \\times aa \\rightarrow 1$ KG hoặc $Aa \\times aa \\rightarrow 1:1$). Tích hai cặp chỉ ra $100\\%$, $1:1$ hoặc $1:1:1:1$, **không thể ra $1:2:1$**."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 8: Khái niệm & Phân li",
+      "question": "[Câu 8] Khi đề xuất giả thuyết mỗi tính trạng do một cặp nhân tố di truyền quy định, không hòa trộn và phân li đồng đều về các giao tử, Mendel đã kiểm tra giả thuyết bằng cách nào?",
+      "options": ["Cho $F_1$ lai phân tích.", "Cho $F_2$ tự thụ phấn.", "Cho $F_1$ giao phấn với nhau.", "Cho $F_1$ tự thụ phấn."],
+      "answer": 0,
+      "explain": "Mendel đã sử dụng phép **lai phân tích** (cho $F_1$ dị hợp lai với cơ thể đồng hợp lặn) để kiểm chứng giả thuyết của mình."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 8: Khái niệm & Phân li",
+      "question": "[Câu 9] Tính trạng là những đặc điểm",
+      "options": [
+        "về hình thái, cấu tạo, sinh lí riêng biệt của cơ thể sinh vật.",
+        "khác biệt về kiểu hình giữa các cá thể sinh vật.",
+        "về đặc tính của cơ thể sinh vật.",
+        "về sinh lí, sinh hóa, di truyền của sinh vật."
+      ],
+      "answer": 0,
+      "explain": "Tính trạng là những đặc điểm về **hình thái, cấu tạo, sinh lí riêng biệt** của cơ thể sinh vật."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 8: Khái niệm & Phân li",
+      "question": "[Câu 10] Kiểu hình là",
+      "options": [
+        "do kiểu gene quy định, không chịu ảnh hưởng của các yếu tố khác.",
+        "sự biểu hiện ra bên ngoài của kiểu gene.",
+        "tổ hợp toàn bộ các tính trạng và đặc tính của cơ thể.",
+        "kết quả của sự tác động qua lại giữa kiểu gene và môi trường."
+      ],
+      "answer": 2,
+      "explain": "Định nghĩa chuẩn của kiểu hình là **tổ hợp toàn bộ các tính trạng và đặc tính của cơ thể**."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 8: Khái niệm & Phân li",
+      "question": "[Câu 11] Theo nhận xét của Mendel, cơ thể lai $F_1$ khi tạo giao tử thì",
+      "options": [
+        "mỗi giao tử đều chứa một nhân tố di truyền của bố và mẹ.",
+        "mỗi giao tử chỉ chứa một nhân tố di truyền của bố hoặc mẹ.",
+        "mỗi giao tử chứa cặp nhân tố di truyền của bố và mẹ, nhưng không có sự pha trộn.",
+        "mỗi giao tử đều chứa cặp nhân tố di truyền hoặc của bố hoặc của mẹ."
+      ],
+      "answer": 1,
+      "explain": "Khi tạo giao tử, cặp nhân tố di truyền phân li đồng đều nên **mỗi giao tử chỉ chứa một nhân tố di truyền của bố hoặc mẹ**."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 8: Khái niệm & Phân li",
+      "question": "[Câu 12] Cơ sở tế bào học của quy luật phân li là",
+      "options": [
+        "sự phân li và tổ hợp của cặp nhân tố di truyền trong giảm phân và thụ tinh.",
+        "sự phân li của cặp NST tương đồng trong giảm phân.",
+        "sự phân li và tổ hợp của cặp NST tương đồng trong giảm phân và thụ tinh.",
+        "sự tổ hợp của cặp NST tương đồng trong thụ tinh."
+      ],
+      "answer": 2,
+      "explain": "Cơ sở tế bào học của quy luật phân li là **sự phân li và tổ hợp của cặp NST tương đồng trong giảm phân và thụ tinh**."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 8: Phân li độc lập",
+      "question": "[Câu 13] Để đảm bảo cho các cặp tính trạng phân li một cách độc lập trong di truyền thì",
+      "options": [
+        "các gene không hòa lẫn vào nhau.",
+        "mỗi cặp gene phải nằm trên một cặp NST tương đồng khác nhau.",
+        "số lượng cá thể nghiên cứu phải lớn.",
+        "gene trội phải lấn át hoàn toàn gene lặn."
+      ],
+      "answer": 1,
+      "explain": "Điều kiện cơ bản để các cặp gene phân li độc lập là **mỗi cặp gene phải nằm trên một cặp NST tương đồng khác nhau**."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 8: Khái niệm & Phân li",
+      "question": "[Câu 14] Thể dị hợp là cơ thể mà",
+      "options": [
+        "trong kiểu gene không chứa hai allele giống nhau của cùng một gene.",
+        "trong kiểu gene chứa nhiều allele khác nhau của cùng một gene.",
+        "trong kiểu gene, mỗi cặp gene đều chứa hai allele khác nhau của cùng một gene.",
+        "trong kiểu gene có ít nhất một cặp gene chứa hai allele khác nhau của cùng một gene."
+      ],
+      "answer": 3,
+      "explain": "Chỉ cần có **ít nhất một cặp gene** chứa hai allele khác nhau (VD: $AABb, AaBB, AaBb$) thì cơ thể đó là thể dị hợp."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 8: Phân li độc lập",
+      "question": "[Câu 15] Trong trường hợp không xảy ra đột biến, nếu các cặp allele nằm trên các cặp NST tương đồng khác nhau thì chúng",
+      "options": [
+        "di truyền cùng nhau tạo thành nhóm gene liên kết.",
+        "sẽ phân li độc lập trong quá trình giảm phân hình thành giao tử.",
+        "luôn tương tác với nhau cùng quy định một tính trạng.",
+        "luôn có số lượng, thành phần và trật tự các nucleotide giống nhau."
+      ],
+      "answer": 1,
+      "explain": "Các cặp allele nằm trên các cặp NST tương đồng khác nhau sẽ **phân li độc lập trong quá trình giảm phân hình thành giao tử**."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 8: Khái niệm & Phân li",
+      "question": "[Câu 16] Biến dị tổ hợp",
+      "options": [
+        "không phải là nguyên liệu của tiến hóa.",
+        "không làm xuất hiện kiểu hình mới.",
+        "phát sinh do sự tổ hợp lại vật chất di truyền của bố và mẹ.",
+        "chỉ xuất hiện trong quần thể tự phối."
+      ],
+      "answer": 2,
+      "explain": "Biến dị tổ hợp **phát sinh do sự tổ hợp lại vật chất di truyền của bố và mẹ** qua giảm phân và thụ tinh."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 8: Khái niệm & Phân li",
+      "question": "[Câu 17] Đặc điểm **không đúng** với đậu Hà Lan là",
+      "options": [
+        "tự thụ phấn chặt chẽ.",
+        "có thể tiến hành giao phấn giữa các cá thể khác nhau.",
+        "thời gian sinh trưởng dài.",
+        "có nhiều cặp tính trạng tương phản."
+      ],
+      "answer": 2,
+      "explain": "Đậu Hà Lan có **thời gian sinh trưởng ngắn** (nhanh cho thế hệ con), không phải thời gian sinh trưởng dài."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 8: Phân li độc lập",
+      "question": "[Câu 18] Nội dung chủ yếu của định luật phân li độc lập là",
+      "options": [
+        "Khi bố mẹ thuần chủng khác nhau về nhiều cặp tính trạng tương phản thì $F_2$ có sự phân tính theo tỉ lệ $9 : 3 : 3 : 1$.",
+        "Các cặp nhân tố di truyền (cặp allele) phân li độc lập với nhau trong quá trình phát sinh giao tử và kết hợp ngẫu nhiên trong thụ tinh.",
+        "Khi lai bố mẹ thuần chủng khác nhau về nhiều cặp tính trạng tương phản thì xác suất xuất hiện mỗi kiểu hình ở $F_2$ bằng tích xác suất của các tính trạng hợp thành nó.",
+        "Khi lai bố mẹ thuần chủng khác nhau về nhiều cặp tính trạng tương phản thì ở $F_2$, mỗi cặp tính trạng xét riêng rẽ đều phân li theo tỉ lệ $3 : 1$."
+      ],
+      "answer": 1,
+      "explain": "Nội dung cốt lõi của quy luật phân li độc lập là **các cặp allele phân li độc lập với nhau trong quá trình phát sinh giao tử và kết hợp ngẫu nhiên trong thụ tinh**."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 8: Khái niệm & Phân li",
+      "question": "[Câu 19] Ở cà chua, allele $A$ quy định quả đỏ trội hoàn toàn so với allele $a$ quy định quả vàng. Lai hai cây quả đỏ ($P$) thu được $F_1$ gồm $899$ cây quả đỏ và $300$ cây quả vàng. Theo lí thuyết, trong tổng số cây $F_1$, số cây khi tự thụ phấn cho $F_2$ gồm toàn cây quả đỏ chiếm tỉ lệ",
+      "options": ["$\\dfrac{1}{2}$.", "$\\dfrac{2}{3}$.", "$\\dfrac{1}{4}$.", "$\\dfrac{3}{4}$."],
+      "answer": 2,
+      "explain": "$F_1$ tỉ lệ $899:300 \\approx 3:1 \\Rightarrow P: Aa \\times Aa \\rightarrow F_1: \\frac{1}{4}AA : \\frac{2}{4}Aa : \\frac{1}{4}aa$. Cây tự thụ phấn ra toàn quả đỏ có kiểu gene $AA$, chiếm **$\\dfrac{1}{4}$** tổng số cây $F_1$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 8: Khái niệm & Phân li",
+      "question": "[Câu 20] Ở đậu Hà Lan, $A$ hoa đỏ trội hoàn toàn so với $a$ hoa trắng. Cho cây hoa đỏ thuần chủng lai với cây hoa trắng ($P$) thu được $F_1$, cho $F_1$ tự thụ phấn thu được $F_2$. Trong số các cây hoa đỏ ở $F_2$, cây thuần chủng chiếm tỉ lệ",
+      "options": ["$\\dfrac{1}{3}$.", "$\\dfrac{3}{4}$.", "$\\dfrac{1}{4}$.", "$\\dfrac{2}{3}$."],
+      "answer": 0,
+      "explain": "$P: AA \\times aa \\rightarrow F_1: Aa \\rightarrow F_2: \\frac{1}{4}AA : \\frac{2}{4}Aa : \\frac{1}{4}aa$. Trong số cây hoa đỏ ($1\\,AA : 2\\,Aa$), cây thuần chủng $AA$ chiếm **$\\dfrac{1}{3}$**."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 8: Khái niệm & Phân li",
+      "question": "[Câu 21] Theo lí thuyết, phép lai nào sau đây cho đời con chỉ có kiểu gene đồng hợp tử trội?",
+      "options": ["$AA \\times Aa$.", "$Aa \\times Aa$.", "$Aa \\times aa$.", "$AA \\times AA$."],
+      "answer": 3,
+      "explain": "Phép lai **$AA \\times AA$** cho đời con $100\\%\\, AA$ (chỉ có kiểu gene đồng hợp tử trội)."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 8: Phân li độc lập",
+      "question": "[Câu 22] Phép lai hai cặp tính trạng phân li độc lập, $F_1$ thu được: cặp thứ nhất có tỉ lệ kiểu hình $3 : 1$, cặp thứ hai là $1 : 2 : 1$, thì tỉ lệ phân li kiểu hình chung của $F_1$ là",
+      "options": ["$3 : 6 : 3 : 1$.", "$3 : 3 : 1 : 1$.", "$1 : 2 : 1$.", "$3 : 6 : 3 : 1 : 2 : 1$."],
+      "answer": 3,
+      "explain": "Tỉ lệ chung bằng tích tỉ lệ từng cặp: $(3 : 1) \\times (1 : 2 : 1) = 3 : 6 : 3 : 1 : 2 : 1$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 8: Khái niệm & Phân li",
+      "question": "[Câu 23] Ở cà chua, gene $A$ quy định quả đỏ trội hoàn toàn so với allele $a$ quy định quả vàng. Phép lai nào sau đây cho $F_1$ có tỉ lệ kiểu hình $3$ quả đỏ : $1$ quả vàng?",
+      "options": ["$AA \\times aa$.", "$Aa \\times aa$.", "$Aa \\times Aa$.", "$AA \\times Aa$."],
+      "answer": 2,
+      "explain": "Phép lai **$Aa \\times Aa$** cho tỉ lệ kiểu hình $3$ quả đỏ : $1$ quả vàng."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 8: Khái niệm & Phân li",
+      "question": "[Câu 24] Theo lí thuyết, phép lai nào sau đây cho đời con gồm toàn kiểu gene dị hợp?",
+      "options": ["$Aa \\times Aa$.", "$AA \\times aa$.", "$Aa \\times aa$.", "$AA \\times Aa$."],
+      "answer": 1,
+      "explain": "Phép lai **$AA \\times aa$** cho $100\\%\\, Aa$ (toàn kiểu gene dị hợp)."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 8: Khái niệm & Phân li",
+      "question": "[Câu 25] Ở đậu Hà Lan, $A$ hoa đỏ trội hoàn toàn so với $a$ hoa trắng. Phép lai cho đời con phân li tỉ lệ $1$ cây hoa đỏ : $1$ cây hoa trắng là",
+      "options": ["$Aa \\times aa$.", "$AA \\times Aa$.", "$AA \\times aa$.", "$Aa \\times Aa$."],
+      "answer": 0,
+      "explain": "Phép lai phân tích **$Aa \\times aa$** tạo $1\\,Aa$ (đỏ) : $1\\,aa$ (trắng)."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 8: Khái niệm & Phân li",
+      "question": "[Câu 26] Ở cà chua, $A$ quả đỏ trội hoàn toàn so với $a$ quả vàng. Theo lí thuyết, những phép lai nào sau đây cho đời con có cả cây quả đỏ và cây quả vàng?",
+      "options": [
+        "$Aa \\times aa$ và $AA \\times Aa$.",
+        "$AA \\times aa$ và $AA \\times Aa$.",
+        "$Aa \\times Aa$ và $Aa \\times aa$.",
+        "$Aa \\times Aa$ và $AA \\times Aa$."
+      ],
+      "answer": 2,
+      "explain": "Chỉ có **$Aa \\times Aa$** ($3:1$) và **$Aa \\times aa$** ($1:1$) tạo ra cả quả đỏ và quả vàng."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 8: Khái niệm & Phân li",
+      "question": "[Câu 27] Ở người, kiểu tóc do $1$ gene gồm $2$ allele ($A, a$) nằm trên NST thường. Một người đàn ông tóc xoăn lấy vợ cũng tóc xoăn, sinh con đầu trai tóc xoăn và con thứ hai gái tóc thẳng. Cặp vợ chồng này có kiểu gene là",
+      "options": ["$AA \\times Aa$.", "$AA \\times AA$.", "$Aa \\times Aa$.", "$AA \\times aa$."],
+      "answer": 2,
+      "explain": "Bố mẹ cùng tóc xoăn sinh con tóc thẳng ($aa$) $\\Rightarrow$ tóc xoăn trội hoàn toàn và cả hai đều dị hợp **$Aa \\times Aa$**."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 9: Mở rộng Mendel",
+      "question": "[Câu 28] Ở bò, lông đen trội không hoàn toàn so với lông vàng; kiểu gene dị hợp quy định lông lang trắng đen. Phép lai nào sau đây **không** thể tạo ra bò lang trắng đen chiếm tỉ lệ $50\\%$?",
+      "options": [
+        "Bò lông đen $\\times$ bò lông lang trắng đen.",
+        "Bò lông lang trắng đen $\\times$ bò lông lang trắng đen.",
+        "Bò lông lang trắng đen $\\times$ bò lông vàng.",
+        "Bò lông đen $\\times$ bò lông đen."
+      ],
+      "answer": 3,
+      "explain": "Quy ước $AA$ (đen), $Aa$ (lang trắng đen), $aa$ (vàng). Các phép lai A, B, C đều cho $50\\%\\, Aa$; riêng **D ($AA \\times AA$)** cho $100\\%\\, AA$ ($0\\%$ lang trắng đen)."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 8: Phân li độc lập",
+      "question": "[Câu 29] Trong trường hợp mỗi gene quy định một tính trạng, trội hoàn toàn, phân li độc lập. Phép lai $AaBb \\times aabb$ cho đời con có tỉ lệ kiểu hình là",
+      "options": ["$3 : 1$.", "$1 : 1 : 1 : 1$.", "$9 : 3 : 3 : 1$.", "$1 : 1$."],
+      "answer": 1,
+      "explain": "Tách từng cặp: $(Aa \\times aa)(Bb \\times bb) \\rightarrow (1:1)(1:1) = 1:1:1:1$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 8: Phân li độc lập",
+      "question": "[Câu 30] Không phát sinh đột biến mới, phép lai nào sau đây cho đời con có nhiều loại kiểu gene nhất?",
+      "options": ["$AABB \\times aaBb$.", "$AaBb \\times AaBb$.", "$AaBb \\times AaBB$.", "$AaBb \\times AABb$."],
+      "answer": 1,
+      "explain": "Số loại kiểu gene: A $= 1\\times 2 = 2$; **B $= 3\\times 3 = 9$**; C $= 3\\times 2 = 6$; D $= 2\\times 3 = 6$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 8: Phân li độc lập",
+      "question": "[Câu 31] Theo lí thuyết, phép lai $AaBb \\times AaBb$ (phân li độc lập) cho đời con có kiểu gene $aabb$ chiếm tỉ lệ",
+      "options": ["$25\\%$.", "$6{,}25\\%$.", "$50\\%$.", "$12{,}5\\%$."],
+      "answer": 1,
+      "explain": "Tỉ lệ $aabb = \\frac{1}{4} \\times \\frac{1}{4} = \\frac{1}{16} = 6{,}25\\%$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 8: Phân li độc lập",
+      "question": "[Câu 32] Các gene phân li độc lập, tỉ lệ kiểu gene $AaBbDd$ thu được từ phép lai $AaBbDd \\times AaBbdd$ là",
+      "options": ["$\\dfrac{1}{16}$.", "$\\dfrac{1}{8}$.", "$\\dfrac{1}{4}$.", "$\\dfrac{1}{2}$."],
+      "answer": 1,
+      "explain": "Tỉ lệ $AaBbDd = \\frac{1}{2}(Aa) \\times \\frac{1}{2}(Bb) \\times \\frac{1}{2}(Dd) = \\dfrac{1}{8}$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 8: Phân li độc lập",
+      "question": "[Câu 33] Các gene phân li độc lập. Trong tổng số cá thể thu được từ phép lai $AaBbddEe \\times AabbDdEe$, số cá thể có kiểu gene $AAbbDdee$ chiếm tỉ lệ",
+      "options": ["$\\dfrac{1}{32}$.", "$\\dfrac{1}{16}$.", "$\\dfrac{1}{8}$.", "$\\dfrac{1}{64}$."],
+      "answer": 3,
+      "explain": "Tỉ lệ $AAbbDdee = \\frac{1}{4}(AA) \\times \\frac{1}{2}(bb) \\times \\frac{1}{2}(Dd) \\times \\frac{1}{4}(ee) = \\dfrac{1}{64}$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 9: Mở rộng Mendel",
+      "question": "[Câu 34] Gene chi phối đến sự hình thành nhiều tính trạng được gọi là",
+      "options": ["gene trội.", "gene điều hòa.", "gene đa hiệu.", "gene tăng cường."],
+      "answer": 2,
+      "explain": "**Gene đa hiệu** là gene có sản phẩm tác động chi phối đến sự hình thành của nhiều tính trạng khác nhau."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 9: Mở rộng Mendel",
+      "question": "[Câu 35] Hai cặp gene phân li độc lập quy định màu hoa: gene $A$ tạo enzyme A chuyển cơ chất 1 (trắng) thành cơ chất 2 (trắng); gene $B$ tạo enzyme B chuyển cơ chất 2 thành sắc tố đỏ; $a, b$ không tạo enzyme. Cơ thể có kiểu gene nào sau đây cho kiểu hình hoa trắng?",
+      "options": ["$AABb$.", "$aaBB$.", "$AaBB$.", "$AaBb$."],
+      "answer": 1,
+      "explain": "Để tạo sắc tố đỏ cần cả 2 enzyme ($A-B-$). Cơ thể **$aaBB$** thiếu enzyme A nên dừng ở cơ chất 1 $\\rightarrow$ cho hoa trắng."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 9: Mở rộng Mendel",
+      "question": "[Câu 36] Trường hợp hai cặp gene không allele nằm trên hai cặp NST tương đồng cùng tác động đến sự hình thành một tính trạng được gọi là hiện tượng",
+      "options": ["tương tác bổ trợ.", "tương tác át chế.", "tương tác cộng gộp.", "tương tác gene không allele."],
+      "answer": 3,
+      "explain": "Định nghĩa tổng quát là **tương tác gene không allele**."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 9: Mở rộng Mendel",
+      "question": "[Câu 37] Trường hợp mỗi allele cùng loại (trội hoặc lặn của các gene không allele) đóng góp một phần như nhau vào sự biểu hiện tính trạng là biểu hiện của dạng",
+      "options": ["tương tác bổ trợ.", "tương tác át chế.", "tương tác cộng gộp.", "tương tác đồng trội."],
+      "answer": 2,
+      "explain": "Đó là đặc trưng của **tương tác cộng gộp**."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 9: Mở rộng Mendel",
+      "question": "[Câu 38] Khi lai hai thứ bí ngô quả tròn thuần chủng thu được $F_1$ toàn quả dẹt. Cho $F_1$ tự thụ phấn thu được $F_2$ tỉ lệ $9$ quả dẹt : $6$ quả tròn : $1$ quả dài. Tính trạng hình dạng quả bí ngô di truyền theo quy luật",
+      "options": ["một cặp gene quy định.", "tương tác cộng gộp.", "tương tác bổ sung.", "liên kết gene."],
+      "answer": 2,
+      "explain": "Tỉ lệ $9\\,A-B-$ (dẹt) : $6\\,(A-bb, aaB-)$ (tròn) : $1\\,aabb$ (dài) là ví dụ điển hình của **tương tác bổ sung**."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 9: Mở rộng Mendel",
+      "question": "[Câu 39] Quan hệ giữa gene và tính trạng trong tương tác gene là mối quan hệ nào sau đây?",
+      "options": [
+        "Mỗi gene quy định một tính trạng.",
+        "Nhiều gene quy định một tính trạng.",
+        "Một gene quy định nhiều tính trạng.",
+        "Một gene quy định 1 hoặc nhiều tính trạng."
+      ],
+      "answer": 1,
+      "explain": "Tương tác gene thể hiện mối quan hệ **nhiều gene quy định một tính trạng**."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 9: Mở rộng Mendel",
+      "question": "[Câu 40] Khi một gene đa hiệu bị đột biến sẽ dẫn tới sự biến đổi",
+      "options": [
+        "ở một tính trạng.",
+        "ở một loạt tính trạng do nó chi phối.",
+        "ở một trong số tính trạng mà nó chi phối.",
+        "ở toàn bộ kiểu hình của cơ thể."
+      ],
+      "answer": 1,
+      "explain": "Vì một gene đa hiệu kiểm soát nhiều tính trạng nên khi nó bị đột biến sẽ làm biến đổi **một loạt tính trạng do nó chi phối**."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 9: Mở rộng Mendel",
+      "question": "[Câu 41] Điều **không đúng** về tính trạng chất lượng là",
+      "options": [
+        "biểu hiện không liên tục.",
+        "hoặc ở trạng thái này, hoặc ở trạng thái khác.",
+        "bị chi phối bởi ít gene.",
+        "biểu hiện liên tục, do nhiều gene chi phối."
+      ],
+      "answer": 3,
+      "explain": "\"Biểu hiện liên tục, do nhiều gene chi phối\" là đặc điểm của **tính trạng số lượng**, không phải chất lượng."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 9: Mở rộng Mendel",
+      "question": "[Câu 42] Lai lúa mì thuần chủng hạt đỏ thẫm với hạt trắng thu được $F_1$ toàn đỏ nhạt. Cho $F_1$ giao phấn thu được $F_2$: $1$ đỏ thẫm : $4$ đỏ : $6$ đỏ nhạt : $4$ hồng : $1$ trắng. Quy luật chi phối màu hạt lúa mì là",
+      "options": ["tương tác cộng gộp.", "tương tác bổ sung.", "tương tác át chế.", "phân li độc lập."],
+      "answer": 0,
+      "explain": "Tỉ lệ $1 : 4 : 6 : 4 : 1$ tương ứng số allele trội $4, 3, 2, 1, 0$ là đặc trưng của **tương tác cộng gộp**."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 9: Mở rộng Mendel",
+      "question": "[Câu 43] Gene đa hiệu giải thích",
+      "options": [
+        "hiện tượng biến dị tương quan.",
+        "sự xúc tác qua lại giữa các gene allele để cùng chi phối một tính trạng.",
+        "kết quả của hiện tượng đột biến gene.",
+        "hiện tượng biến dị tổ hợp."
+      ],
+      "answer": 0,
+      "explain": "Gene đa hiệu là cơ sở giải thích hiện tượng **biến dị tương quan** (một tính trạng biến đổi kéo theo các tính trạng liên quan biến đổi theo)."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 9: Mở rộng Mendel",
+      "question": "[Câu 44] Sự tác động của nhiều gene lên một tính trạng",
+      "options": [
+        "chỉ xuất hiện kiểu hình đã có ở bố mẹ.",
+        "hạn chế sự biểu hiện tính trạng đã có của bố mẹ ở đời lai.",
+        "làm cho sinh vật thích nghi với môi trường.",
+        "có thể làm xuất hiện tính trạng mới chưa có ở bố mẹ."
+      ],
+      "answer": 3,
+      "explain": "Tương tác giữa nhiều gene **có thể làm xuất hiện tính trạng mới chưa có ở bố mẹ** (như lai 2 bí tròn ra bí dẹt, 2 hoa trắng ra hoa đỏ)."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 9: Mở rộng Mendel",
+      "question": "[Câu 45] Điểm khác nhau giữa hiện tượng di truyền phân li độc lập và tương tác gene là",
+      "options": [
+        "thế hệ lai dị hợp về cả $2$ cặp gene.",
+        "làm tăng biến dị tổ hợp.",
+        "tỉ lệ phân li kiểu gene và kiểu hình ở thế hệ lai.",
+        "tỉ lệ phân li kiểu hình ở thế hệ lai."
+      ],
+      "answer": 3,
+      "explain": "Cả hai đều có tỉ lệ kiểu gene giống nhau (nằm trên các cặp NST khác nhau); chỉ khác nhau ở **tỉ lệ phân li kiểu hình ở thế hệ lai**."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 9: Mở rộng Mendel",
+      "question": "[Câu 46] Tính trạng số lượng là",
+      "options": [
+        "tính trạng di truyền biểu hiện không liên tục, bị chi phối bởi ít gene.",
+        "tính trạng biểu hiện liên tục, do nhiều gene chi phối, chịu ảnh hưởng nhiều của môi trường.",
+        "tính trạng di truyền biểu hiện không liên tục, do nhiều gene chi phối.",
+        "tính trạng di truyền biểu hiện không liên tục và ít chịu ảnh hưởng của môi trường."
+      ],
+      "answer": 1,
+      "explain": "Tính trạng số lượng **biểu hiện liên tục, do nhiều gene chi phối và chịu ảnh hưởng nhiều của môi trường**."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 9: Mở rộng Mendel",
+      "question": "[Câu 47] Gene đa hiệu là gì?",
+      "options": [
+        "Gene tạo ra được nhiều phân tử mRNA khác nhau.",
+        "Gene mà sản phẩm của nó ảnh hưởng đến nhiều tính trạng.",
+        "Gene điều khiển sự hoạt động cùng lúc nhiều gene khác nhau.",
+        "Gene tạo ra sản phẩm với hiệu quả cao."
+      ],
+      "answer": 1,
+      "explain": "Gene đa hiệu là **gene mà sản phẩm của nó ảnh hưởng đến nhiều tính trạng**."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 9: Mở rộng Mendel",
+      "question": "[Câu 48] Tính trạng trung gian là tính trạng biểu hiện ở cơ thể lai có kiểu gene dị hợp do",
+      "options": [
+        "gene trội trong cặp gene tương ứng lấn át không hoàn toàn gene lặn.",
+        "gene trội gây chết ở trạng thái dị hợp.",
+        "gene lặn gây chết ở trạng thái đồng hợp.",
+        "gene lặn át chế sự biểu hiện của gene trội."
+      ],
+      "answer": 0,
+      "explain": "Trội không hoàn toàn xảy ra khi **gene trội lấn át không hoàn toàn gene lặn**, tạo tính trạng trung gian ở thể dị hợp."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 8: Phân li độc lập",
+      "question": "[Câu 49] Phép lai nào sau đây có khả năng tạo nhiều biến dị tổ hợp nhất ở đời con?",
+      "options": ["$AabbDd \\times aaBbDd$.", "$AaBbDd \\times Aabbdd$.", "$AaBbDd \\times AaBbDd$.", "$AaBbDD \\times AaBbdd$."],
+      "answer": 2,
+      "explain": "Phép lai **$AaBbDd \\times AaBbDd$** dị hợp cả $3$ cặp ở hai bên, tạo tối đa $27$ kiểu gene và $8$ kiểu hình."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 8: Phân li độc lập",
+      "question": "[Câu 50] Cá thể có kiểu gene $AaBbDd$ giảm phân bình thường tạo loại giao tử $aBd$ với tỉ lệ là",
+      "options": ["$\\dfrac{1}{8}$.", "$\\dfrac{1}{2}$.", "$\\dfrac{1}{4}$.", "$\\dfrac{1}{16}$."],
+      "answer": 0,
+      "explain": "Tỉ lệ giao tử $aBd = \\frac{1}{2}(a) \\times \\frac{1}{2}(B) \\times \\frac{1}{2}(d) = \\dfrac{1}{8}$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 8: Phân li độc lập",
+      "question": "[Câu 51] Cơ thể mang kiểu gene $AABbDdeeFfHh$ giảm phân bình thường cho tối đa bao nhiêu loại giao tử?",
+      "options": ["$16$.", "$8$.", "$32$.", "$4$."],
+      "answer": 0,
+      "explain": "Có $4$ cặp gene dị hợp ($Bb, Dd, Ff, Hh$) $\\Rightarrow 2^4 = 16$ loại giao tử."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 8: Phân li độc lập",
+      "question": "[Câu 52] Mỗi cặp tính trạng do một cặp gene quy định, trội hoàn toàn, phân li độc lập. Ở phép lai $AaBbDd \\times AabbDD$, đời con có",
+      "options": [
+        "$16$ loại kiểu gene : $4$ loại kiểu hình.",
+        "$16$ loại kiểu gene : $8$ loại kiểu hình.",
+        "$12$ loại kiểu gene : $4$ loại kiểu hình.",
+        "$12$ loại kiểu gene : $8$ loại kiểu hình."
+      ],
+      "answer": 2,
+      "explain": "Số loại KG $= 3(Aa\\times Aa) \\times 2(Bb\\times bb) \\times 2(Dd\\times DD) = 12$; số loại KH $= 2 \\times 2 \\times 1 = 4$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 8: Phân li độc lập",
+      "question": "[Câu 53] Mỗi gene quy định một tính trạng, trội hoàn toàn, phân li độc lập. Phép lai $AaBbDd \\times AaBbDD$ cho tỉ lệ kiểu hình $A-bbD-$ ở đời con là",
+      "options": ["$\\dfrac{9}{32}$.", "$\\dfrac{3}{16}$.", "$\\dfrac{1}{4}$.", "$\\dfrac{1}{8}$."],
+      "answer": 1,
+      "explain": "Tỉ lệ $A-bbD- = \\frac{3}{4}(A-) \\times \\frac{1}{4}(bb) \\times 1(D-) = \\dfrac{3}{16}$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 8: Phân li độc lập",
+      "question": "[Câu 54] Các gene phân li độc lập. Phép lai $AaBbDd \\times AaBbDD$ cho tỉ lệ kiểu gene $aaBbDD$ ở đời con là",
+      "options": ["$\\dfrac{1}{16}$.", "$\\dfrac{1}{4}$.", "$\\dfrac{1}{32}$.", "$\\dfrac{1}{8}$."],
+      "answer": 0,
+      "explain": "Tỉ lệ $aaBbDD = \\frac{1}{4}(aa) \\times \\frac{1}{2}(Bb) \\times \\frac{1}{2}(DD) = \\dfrac{1}{16}$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 8: Phân li độc lập",
+      "question": "[Câu 55] Một gene quy định một tính trạng, trội hoàn toàn, phân li độc lập. Phép lai $Aabb \\times aaBb$ cho kiểu hình trội về cả hai tính trạng chiếm tỉ lệ",
+      "options": ["$25\\%$.", "$75\\%$.", "$56{,}25\\%$.", "$50\\%$."],
+      "answer": 0,
+      "explain": "Tỉ lệ $A-B- = \\frac{1}{2}(A-) \\times \\frac{1}{2}(B-) = \\frac{1}{4} = 25\\%$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 8: Phân li độc lập",
+      "question": "[Câu 56] Ở người, bố dị hợp $2$ cặp gene (mắt nâu, tóc quăn), mẹ đồng hợp lặn (mắt xanh, tóc thẳng), phân li độc lập, trội hoàn toàn. Xác suất con họ sinh ra mang **ít nhất một tính trạng trội** là",
+      "options": ["$12{,}5\\%$.", "$25\\%$.", "$50\\%$.", "$75\\%$."],
+      "answer": 3,
+      "explain": "$AaBb \\times aabb$: xác suất mang toàn lặn ($aabb$) $= \\frac{1}{2} \\times \\frac{1}{2} = 25\\%$. Xác suất mang ít nhất một tính trạng trội $= 100\\% - 25\\% = 75\\%$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 8: Phân li độc lập",
+      "question": "[Câu 57] Ở phép lai $AaBbDdEe \\times aaBbDdEe$ (phân li độc lập), đời $F_1$ có tỉ lệ cá thể **dị hợp** (dị hợp ít nhất 1 cặp) là",
+      "options": ["$32\\%$.", "$68\\%$.", "$93{,}75\\%$.", "$6{,}25\\%$."],
+      "answer": 2,
+      "explain": "Tỉ lệ đồng hợp cả $4$ cặp $= \\left(\\frac{1}{2}\\right)^4 = \\frac{1}{16} = 6{,}25\\%$. Tỉ lệ cá thể dị hợp $= 1 - 6{,}25\\% = 93{,}75\\%$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 8: Phân li độc lập",
+      "question": "[Câu 58] Mỗi gene quy định một tính trạng, trội hoàn toàn. Những phép lai nào sau đây cho đời con có **tỉ lệ kiểu gene trùng với tỉ lệ kiểu hình**?<br>(1) $aaBb \\times AaBB$. &nbsp; (2) $Aabb \\times aaBb$. &nbsp; (3) $AaBb \\times aaBb$. &nbsp; (4) $AaBb \\times aabb$.",
+      "options": ["(2), (3), (4).", "(1), (2), (3), (4).", "(2), (4).", "(1), (3)."],
+      "answer": 2,
+      "explain": "Chỉ có **(2) $Aabb \\times aaBb$** và **(4) $AaBb \\times aabb$** đều cho tỉ lệ KG và KH cùng bằng $1:1:1:1$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 8: Phân li độc lập",
+      "question": "[Câu 59] Mỗi tính trạng do một cặp gene quy định, trội hoàn toàn, phân li độc lập. Ở đời con của phép lai $AaBbDdEe \\times AaBbDdEe$, kiểu hình chỉ có **đúng hai tính trạng trội** chiếm tỉ lệ",
+      "options": ["$\\dfrac{9}{16}$.", "$\\dfrac{27}{64}$.", "$\\dfrac{27}{256}$.", "$\\dfrac{27}{128}$."],
+      "answer": 3,
+      "explain": "Tỉ lệ $= C_4^2 \\times \\left(\\dfrac{3}{4}\\right)^2 \\times \\left(\\dfrac{1}{4}\\right)^2 = 6 \\times \\dfrac{9}{256} = \\dfrac{27}{128}$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 9: Mở rộng Mendel",
+      "question": "[Câu 60] Ở một loài thực vật, $A$ trội hoàn toàn $a$, $B$ trội hoàn toàn $b$, $D$ **trội không hoàn toàn** so với $d$; phân li độc lập. Phép lai nào cho đời con thu được $32$ tổ hợp giao tử và $8$ kiểu hình?",
+      "options": [
+        "$aaBbDd \\times aaBBDd$.",
+        "$AaBbDd \\times AaBbDd$.",
+        "$AaBbDD \\times AaBbDd$.",
+        "$AaBbDd \\times AaBBDd$."
+      ],
+      "answer": 2,
+      "explain": "**$AaBbDD \\times AaBbDd$** có $4 \\times 8 = 32$ tổ hợp giao tử. Số kiểu hình $= 2(Aa\\times Aa) \\times 2(Bb\\times Bb) \\times 2(DD\\times Dd\\text{ cho }DD, Dd) = 8$ kiểu hình."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 8: Phân li độc lập",
+      "question": "[Câu 61] Ở đậu Hà Lan, $A$ hạt vàng $> a$ hạt xanh, $B$ hạt trơn $> b$ hạt nhăn, phân li độc lập. Lai phân tích $1$ cơ thể kiểu hình trội thu được $50\\%$ vàng, trơn : $50\\%$ xanh, trơn. Kiểu gene cơ thể đem lai là",
+      "options": ["$AaBb$.", "$AaBB$.", "$AABb$.", "$AABB$."],
+      "answer": 1,
+      "explain": "Lai phân tích cho $1$ vàng : $1$ xanh $\\Rightarrow Aa$; $100\\%$ trơn $\\Rightarrow BB$. Vậy kiểu gene là **$AaBB$**."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 8: Phân li độc lập",
+      "question": "[Câu 62] Ở phép lai $AaBbDd \\times aaBbdd$, theo lí thuyết đời $F_1$ có bao nhiêu phần trăm cá thể **thuần chủng**?",
+      "options": ["$6{,}25\\%$.", "$12{,}5\\%$.", "$18{,}75\\%$.", "$0\\%$."],
+      "answer": 1,
+      "explain": "Tỉ lệ thuần chủng (đồng hợp cả 3 cặp) $= \\frac{1}{2}(aa) \\times \\frac{1}{2}(BB,bb) \\times \\frac{1}{2}(dd) = \\frac{1}{8} = 12{,}5\\%$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 8: Phân li độc lập",
+      "question": "[Câu 63] Cho đậu Hà Lan hạt vàng, trơn lai với hạt xanh, trơn thu được tỉ lệ $1$ vàng, trơn : $1$ xanh, trơn. Thế hệ $P$ có kiểu gene là",
+      "options": ["$AaBb \\times Aabb$.", "$Aabb \\times AaBB$.", "$AaBB \\times aaBb$.", "$AaBb \\times AABB$."],
+      "answer": 2,
+      "explain": "$P$ gồm vàng-trơn ($A-B-$) $\\times$ xanh-trơn ($aaB-$). Đời con $1$ vàng : $1$ xanh ($Aa \\times aa$) và $100\\%$ trơn $\\Rightarrow$ **$AaBB \\times aaBb$**."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 8: Phân li độc lập",
+      "question": "[Câu 64] Trong phép lai $aaBbDdeeFf \\times AABbDdeeff$, kiểu hình $A-bbD-eeff$ ở đời con chiếm tỉ lệ",
+      "options": ["$\\dfrac{1}{16}$.", "$\\dfrac{1}{4}$.", "$\\dfrac{3}{32}$.", "$\\dfrac{1}{8}$."],
+      "answer": 2,
+      "explain": "Tỉ lệ $= 1(A-) \\times \\frac{1}{4}(bb) \\times \\frac{3}{4}(D-) \\times 1(ee) \\times \\frac{1}{2}(ff) = \\dfrac{3}{32}$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 8: Phân li độc lập",
+      "question": "[Câu 65] Phép lai $AaBbddFfee \\times aaBbDdffEe$ (các gene phân li độc lập, trội hoàn toàn) cho kiểu hình $aaB-ddF-E-$ chiếm tỉ lệ",
+      "options": ["$\\dfrac{3}{64}$.", "$\\dfrac{3}{8}$.", "$\\dfrac{3}{16}$.", "$\\dfrac{3}{32}$."],
+      "answer": 0,
+      "explain": "Tỉ lệ $= \\frac{1}{2}(aa) \\times \\frac{3}{4}(B-) \\times \\frac{1}{2}(dd) \\times \\frac{1}{2}(F-) \\times \\frac{1}{2}(E-) = \\dfrac{3}{64}$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 8: Phân li độc lập",
+      "question": "[Câu 66] Một cơ thể có kiểu gene $AaBbDdEE$ giảm phân bình thường cho giao tử mang đầy đủ các gene trội chiếm tỉ lệ",
+      "options": ["$37{,}5\\%$.", "$6{,}25\\%$.", "$12{,}5\\%$.", "$25\\%$."],
+      "answer": 2,
+      "explain": "Giao tử mang đầy đủ gene trội là $ABDE$, chiếm $\\frac{1}{2} \\times \\frac{1}{2} \\times \\frac{1}{2} \\times 1 = \\frac{1}{8} = 12{,}5\\%$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Nâng cao: Đột biến & Giảm phân",
+      "question": "[Câu 69] Ở cà chua, hạt phấn $(n+1)$ của thể ba không nảy mầm được, hạt phấn $n$ nảy mầm bình thường. Cho tự thụ phấn thể ba có kiểu gene $AAa$. Tỉ lệ hạt **không có gene $A$** là",
+      "options": ["$\\dfrac{1}{6}$.", "$\\dfrac{1}{18}$.", "$\\dfrac{1}{12}$.", "$\\dfrac{1}{3}$."],
+      "answer": 1,
+      "explain": "Noãn của $AAa$ cho $\\frac{1}{6}AA : \\frac{2}{6}Aa : \\frac{2}{6}A : \\frac{1}{6}a$ (noãn $a = \\frac{1}{6}$). Hạt phấn hữu thụ chỉ còn nhóm $n$ ($2A : 1a$) $\\Rightarrow$ hạt phấn $a = \\frac{1}{3}$. Tỉ lệ hạt $aa = \\frac{1}{6} \\times \\frac{1}{3} = \\dfrac{1}{18}$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 8: Phân li độc lập",
+      "question": "[Câu 70] Phép lai nào sau đây cho tỉ lệ kiểu hình ở đời con là $1 : 1 : 1 : 1$?",
+      "options": ["$Aabbdd \\times aaBbdd$.", "$AaBbDd \\times AaBBdd$.", "$AaBbDd \\times Aabbdd$.", "$AabbDd \\times AaBbdd$."],
+      "answer": 0,
+      "explain": "**$Aabbdd \\times aaBbdd$** cho $(1:1)(1:1)(1) = 1:1:1:1$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 8: Phân li độc lập",
+      "question": "[Câu 71] Phép lai $AaBb \\times AAbb$ cho tỉ lệ về **kiểu gene** ở đời $F_1$ là",
+      "options": ["$1 : 2 : 1$.", "$1 : 1$.", "$100\\%$.", "$1 : 1 : 1 : 1$."],
+      "answer": 3,
+      "explain": "$(Aa \\times AA \\rightarrow 1:1) \\times (Bb \\times bb \\rightarrow 1:1) = 1:1:1:1$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 9: Mở rộng Mendel",
+      "question": "[Câu 72] Biết $AA$: cây cao, $Aa$: trung bình, $aa$: thấp; $B$: hạt trơn $> b$: hạt nhăn; $D$: hạt lớn $> d$: hạt bé (phân li độc lập). Kiểu gene của $P$ thế nào để $F_1$ phân li kiểu hình theo tỉ lệ $18:9:9:6:6:3:3:3:3:2:1:1$?",
+      "options": ["$AaBbDd \\times aabbdd$.", "$AaBbDd \\times aaBbdd$.", "$AaBbDd \\times AaBbDd$.", "$AaBbDd \\times AaBbdd$."],
+      "answer": 2,
+      "explain": "Tổng tỉ lệ $= 64$ tổ hợp và phân tích thành $(1:2:1)(3:1)(3:1) \\Rightarrow P: AaBbDd \\times AaBbDd$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 8: Phân li độc lập",
+      "question": "[Câu 73] Cơ thể $AaBbDDEe$ tự thụ phấn sẽ tạo ra đời con có **đúng $2$ kiểu hình trội** chiếm tỉ lệ",
+      "options": ["$\\dfrac{3}{64}$.", "$\\dfrac{1}{64}$.", "$\\dfrac{9}{64}$.", "$\\dfrac{27}{64}$."],
+      "answer": 2,
+      "explain": "Cặp $DD \\times DD$ luôn cho $100\\%$ trội ($1$ tính trạng trội cố định). Cần đúng $1$ trội trong $3$ cặp còn lại: $C_3^1 \\times \\left(\\frac{3}{4}\\right)^1 \\times \\left(\\frac{1}{4}\\right)^2 \\times 1 = \\dfrac{9}{64}$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 8: Phân li độc lập",
+      "question": "[Câu 74] Các gene phân li độc lập, trội hoàn toàn. Ở đời con của phép lai nào sau đây **mỗi kiểu hình chỉ có một kiểu gene**?",
+      "options": ["$AaBb \\times aabb$.", "$AaBb \\times AaBb$.", "$AaBb \\times aaBb$.", "$AABb \\times AaBb$."],
+      "answer": 0,
+      "explain": "Phép lai phân tích **$AaBb \\times aabb$** cho $4$ kiểu gene tương ứng $4$ kiểu hình riêng biệt."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 8: Phân li độc lập",
+      "question": "[Câu 75] Mỗi gene quy định một tính trạng, trội hoàn toàn, phân li độc lập. Ở đời con của phép lai $AaBBDd \\times AaBbdd$, tỉ lệ kiểu gene và tỉ lệ kiểu hình lần lượt là",
+      "options": [
+        "$2:2:1:1:1:1:1:1$ và $3:3:1:1$.",
+        "$2:2:2:2:1:1:1:1$ và $3:3:1:1$.",
+        "$2:2:2:2:1:1:1:1:1:1:1:1$ và $3:3:1:1$.",
+        "$2:2:2:2:1:1:1:1:1:1:1:1$ và $9:3:3:1$."
+      ],
+      "answer": 2,
+      "explain": "Tỉ lệ KG $= (1:2:1)(1:1)(1:1) = 2:2:2:2:1:1:1:1:1:1:1:1$ ($12$ loại); tỉ lệ KH $= (3:1)(1)(1:1) = 3:3:1:1$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 8: Phân li độc lập",
+      "question": "[Câu 76] Ở đậu Hà Lan (phân li độc lập), lai cây cao, hoa trắng, hạt vàng với cây thấp, hoa đỏ, hạt xanh thu được $F_1$ toàn cao, đỏ, vàng. Cho $F_1$ lai với cây $X$ thu được $F_2$ tỉ lệ $3:3:3:3:1:1:1:1$. Kiểu gene của cây $X$ có thể là",
+      "options": ["$AaBbDD$.", "$AaBbdd$.", "$Aabbdd$.", "$AabbDD$."],
+      "answer": 2,
+      "explain": "$F_1$ dị hợp $3$ cặp $AaBbDd$. $F_2$ có tỉ lệ $3:3:3:3:1:1:1:1 = (3:1)(1:1)(1:1) \\Rightarrow$ cây $X$ có $1$ cặp dị hợp và $2$ cặp đồng hợp lặn (**$Aabbdd$**)."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 9: Mở rộng Mendel",
+      "question": "[Câu 77] Cho $3$ cặp allele $Aa, Bb, Dd$ phân li độc lập, tính trạng thứ nhất **trội không hoàn toàn**, hai tính trạng sau trội hoàn toàn. Kiểu gene $P$ thế nào để $F_1$ phân li tỉ lệ $6:6:3:3:3:3:2:2:1:1:1:1$?",
+      "options": [
+        "$AaBbDd \\times AaBbdd$ hoặc $AaBbDd \\times AabbDd$.",
+        "$AaBbDd \\times AaBbdd$ hoặc $AaBbDd \\times Aabbdd$.",
+        "$AaBbDd \\times AabbDd$ hoặc $AaBbDd \\times Aabbdd$.",
+        "Cả A, B và C đều đúng."
+      ],
+      "answer": 0,
+      "explain": "Phân tích tỉ lệ $= (1:2:1)(3:1)(1:1)$. Cặp $A$ là $Aa \\times Aa$; hai cặp $B, D$ gồm $1$ cặp $3:1$ và $1$ cặp $1:1 \\Rightarrow$ **$AaBbDd \\times AaBbdd$ hoặc $AaBbDd \\times AabbDd$**."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 8: Khái niệm & Phân li",
+      "question": "[Câu 78] Lai cây hoa đỏ thuần chủng với hoa trắng thuần chủng được $F_1$ toàn đỏ, $F_2$ tỉ lệ $3$ đỏ : $1$ trắng. Cách lai nào sau đây **không** xác định được kiểu gene của cây hoa đỏ $F_2$?",
+      "options": [
+        "Lai cây hoa đỏ $F_2$ với cây $F_1$.",
+        "Lai cây hoa đỏ $F_2$ với cây hoa đỏ $P$.",
+        "Lai phân tích cây hoa đỏ $F_2$.",
+        "Cho cây hoa đỏ $F_2$ tự thụ phấn."
+      ],
+      "answer": 1,
+      "explain": "Cây hoa đỏ $P$ thuần chủng ($AA$). Lai với $AA$ thì cả cây $AA$ lẫn $Aa$ ở $F_2$ đều cho $100\\%$ hoa đỏ nên không phân biệt được."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 9: Mở rộng Mendel",
+      "question": "[Câu 79] Kiểu gene của cá chép không vảy là $Aa$, cá chép có vảy là $aa$, kiểu gene $AA$ làm trứng không nở. Phép lai giữa các cá chép không vảy cho tỉ lệ kiểu hình ở đời con là",
+      "options": [
+        "$3$ cá chép không vảy : $1$ cá chép có vảy.",
+        "$1$ cá chép không vảy : $2$ cá chép có vảy.",
+        "$100\\%$ cá chép không vảy.",
+        "$2$ cá chép không vảy : $1$ cá chép có vảy."
+      ],
+      "answer": 3,
+      "explain": "$Aa \\times Aa \\rightarrow 1\\,AA$ (trứng không nở) : $2\\,Aa$ (không vảy) : $1\\,aa$ (có vảy) $\\Rightarrow$ **$2$ không vảy : $1$ có vảy**."
+    },
+    {
+      "type": "mcq",
+      "topic": "Nâng cao: Đột biến & Giảm phân",
+      "question": "[Câu 80] Cho rằng cây thể ba ($2n + 1$) giảm phân chỉ cho hai loại giao tử là $(n+1)$ và $n$. Hai gene khảo sát di truyền độc lập. Tỉ lệ giao tử đơn bội $n$ sinh ra từ cây thể ba $AAaBBb$ là",
+      "options": ["$\\dfrac{1}{9}$.", "$\\dfrac{4}{9}$.", "$\\dfrac{1}{4}$.", "$\\dfrac{1}{36}$."],
+      "answer": 2,
+      "explain": "Mỗi cặp thể ba tạo $\\frac{1}{2}$ giao tử mang $1$ NST ($n$) và $\\frac{1}{2}$ giao tử mang $2$ NST ($n+1$). Với $2$ cặp độc lập, tỉ lệ giao tử $n = \\frac{1}{2} \\times \\frac{1}{2} = \\dfrac{1}{4}$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 8: Phân li độc lập",
+      "question": "[Câu 81] Mỗi tính trạng do $1$ cặp gene quy định, trội hoàn toàn. Xét các phép lai:<br>(1) $AaBb \\times AaBB$. &nbsp; (2) $AaBb \\times aabb$. &nbsp; (3) $AAbb \\times aaBb$.<br>(4) $aaBb \\times aaBb$. &nbsp; (5) $AaBb \\times aaBb$. &nbsp; (6) $AABb \\times AaBb$.<br>Những phép lai nào cho tỉ lệ kiểu hình là $3 : 1$?",
+      "options": ["(1), (3), (6).", "(1), (3), (5).", "(1), (4), (6).", "(2), (4), (5)."],
+      "answer": 2,
+      "explain": "Phép lai cho KH $3:1$ phải gồm $1$ cặp ra $3:1$ và $1$ cặp đồng tính ($100\\%$): **(1), (4), (6)**."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 8: Phân li độc lập",
+      "question": "[Câu 83] Mỗi gene quy định một tính trạng, trội hoàn toàn, không đột biến. Một phép lai cho đời con có tỉ lệ $3\\,A-B- : 3\\,aaB- : 1\\,A-bb : 1\\,aabb$. Phép lai phù hợp là",
+      "options": ["$AaBb \\times aaBb$.", "$AaBb \\times AaBb$.", "$AaBb \\times Aabb$.", "$Aabb \\times aaBb$."],
+      "answer": 0,
+      "explain": "Xét từng cặp: $A- : aa = 1:1 \\Rightarrow Aa \\times aa$; $B- : bb = 3:1 \\Rightarrow Bb \\times Bb$. Ghép lại: **$AaBb \\times aaBb$**."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 8: Phân li độc lập",
+      "question": "[Câu 85] Ở một loài thực vật, $A$ thân cao $> a$ thân thấp, $B$ quả đỏ $> b$ quả vàng. Những phép lai nào sau đây cho đời con có **tỉ lệ kiểu gene trùng với tỉ lệ kiểu hình**?<br>(1) $aaBb \\times AaBB$. &nbsp; (2) $Aabb \\times aaBb$. &nbsp; (3) $AABB \\times Aabb$.<br>(4) $AaBb \\times aaBb$. &nbsp; (5) $AaBb \\times AABb$. &nbsp; (6) $AaBb \\times aabb$.",
+      "options": ["(3), (4), (5).", "(2), (4), (5).", "(2), (6).", "(2), (4), (6)."],
+      "answer": 2,
+      "explain": "Chỉ có **(2) $Aabb \\times aaBb$** và **(6) $AaBb \\times aabb$** đều cho tỉ lệ kiểu gene và kiểu hình trùng nhau ($1:1:1:1$)."
+    },
+    {
+      "type": "mcq",
+      "topic": "Nâng cao: Đột biến & Giảm phân",
+      "question": "[Câu 87] Trong giảm phân của cơ thể đực có $16\\%$ tế bào có cặp NST mang $Aa$ không phân li trong giảm phân I (GP II bình thường), các tế bào khác và cơ thể cái giảm phân bình thường. Ở đời con phép lai $\\text{♂}AaBb \\times \\text{♀}AaBb$, kiểu gene $aaBb$ chiếm tỉ lệ",
+      "options": ["$8\\%$.", "$16\\%$.", "$21\\%$.", "$10{,}5\\%$."],
+      "answer": 3,
+      "explain": "Ở $\\text{♂}Aa$: có $84\\%$ tế bào giảm phân bình thường $\\rightarrow$ tạo giao tử $a = 42\\%$. Ở $\\text{♀}Aa$ tạo $a = 50\\% \\Rightarrow aa = 42\\% \\times 50\\% = 21\\%$. Nhân với $50\\%\\, Bb$ được $aaBb = 10{,}5\\%$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Bài 9: Mở rộng Mendel",
+      "question": "[Câu 88] Ở người, hệ nhóm máu ABO có $I^A I^A, I^A I^O$ (máu A); $I^B I^B, I^B I^O$ (máu B); $I^A I^B$ (máu AB); $I^O I^O$ (máu O). Trong một gia đình, cha máu AB, mẹ máu O; hai con có một bé máu O và một bé máu AB (không có đột biến). Khẳng định nào sau đây đúng?",
+      "options": [
+        "Chắc chắn bé trai là nhóm máu AB, bé gái là nhóm máu O.",
+        "Chắc chắn bé trai là nhóm máu O, bé gái là nhóm máu AB.",
+        "Hai đứa bé là con ruột nhưng không xác định được giới tính.",
+        "Hai đứa bé đều không phải là con đẻ của cặp vợ chồng trên."
+      ],
+      "answer": 3,
+      "explain": "Cha $I^A I^B \\times$ Mẹ $I^O I^O$ chỉ có thể sinh con ruột mang kiểu gene $I^A I^O$ (máu A) hoặc $I^B I^O$ (máu B). Do đó **cả hai bé máu O và AB đều không phải con đẻ** của cặp vợ chồng này."
+    }
+  ]
+}
