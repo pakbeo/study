@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" />
-  <link rel="stylesheet" href="style.css?v=3" />
+  <link rel="stylesheet" href="style.css?v=4" />
 </head>
 <body>
   <div class="bg-glow" aria-hidden="true"></div>
@@ -21,11 +21,23 @@
         </span>
         <span>Study Hub</span>
       </a>
+
       <div class="topbar-actions">
-        <button class="btn-outline btn-sm" id="copy-link-btn" style="display:none;">
+        <a href="#mistakes" class="btn-outline btn-sm" id="mistakes-nav-btn" title="Sổ tay câu hay sai">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg>
+          <span class="hide-xs">Câu sai</span>
+          <span class="nav-pill-count" id="mistakes-badge" style="display:none;">0</span>
+        </a>
+
+        <button class="btn-outline btn-sm" id="copy-link-btn" style="display:none;" title="Sao chép đường dẫn">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
-          <span>Copy link</span>
+          <span class="hide-xs">Copy link</span>
         </button>
+
+        <button class="icon-btn" id="backup-btn" title="Sao lưu & Khôi phục dữ liệu học tập" aria-label="Sao lưu dữ liệu">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></svg>
+        </button>
+
         <button class="icon-btn" id="theme-toggle" title="Đổi giao diện Sáng / Tối" aria-label="Đổi giao diện"></button>
       </div>
     </div>
@@ -33,6 +45,7 @@
 
   <main class="container" id="app"></main>
 
+  <div id="modal-root"></div>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <button class="fab-top" id="back-to-top" title="Lên đầu trang" aria-label="Lên đầu trang">
@@ -42,8 +55,8 @@
   <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
-  <script src="js/notes.js?v=3"></script>
-  <script src="js/quiz.js?v=3"></script>
-  <script src="js/app.js?v=3"></script>
+  <script src="js/notes.js?v=4"></script>
+  <script src="js/quiz.js?v=4"></script>
+  <script src="js/app.js?v=4"></script>
 </body>
 </html>
