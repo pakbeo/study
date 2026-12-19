@@ -4,7 +4,13 @@ const QuizModule = (() => {
   let currentData = null;
   let originalQuestions = [];
   let questions = [];
+
   let isMistakeMode = false;
+  let isMixMode = false;
+  let mixConfig = null;
+  let activeSeed = "";
+  let activeChallenge = null;
+  let pendingFocusOrigIdx = null;
 
   let activeTopic = "Tất cả";
   let activeType = "all"; // "all" | "mcq" | "tf" | "short"
@@ -21,7 +27,6 @@ const QuizModule = (() => {
   let timerId = null;
   let keyHandler = null;
   let seconds = 0;
-  let restoredDraftInfo = null;
 
   function cleanup() {
     if (timerId) {
@@ -36,6 +41,12 @@ const QuizModule = (() => {
 
   function normalize(str) {
     return String(str || "").trim().replace(/,/g, ".").replace(/\s+/g, "").toLowerCase();
+  }
+
+  function stripHtml(html) {
+    const tmp = document.createElement("div");
+    tmp.innerHTML = String(html || "");
+    return (tmp.textContent || tmp.innerText || "").replace(/\s+/g, " ").trim();
   }
 
   function makeMistakeId(sourceFile, qText) {
@@ -53,13 +64,9 @@ const QuizModule = (() => {
     const text = String(q.question || "");
     const baiMatch = text.match(/^\[\s*(Bài\s*\d+|Chương\s*\d+|Chủ đề\s*\d+)/i);
     if (baiMatch) return baiMatch[1].replace(/\s+/g, " ");
-
-    const partMatch = text.match(/^\[\s*(P\s*1|P\.?\s*I(?!I)|Phần\s*1|Phần\s*I(?!I))/i);
-    if (partMatch) return "Phần I";
-    const part2Match = text.match(/^\[\s*(P\s*2|P\.?\s*II(?!I)|Phần\s*2|Phần\s*II(?!I))/i);
-    if (part2Match) return "Phần II";
-    const part3Match = text.match(/^\[\s*(P\s*3|P\.?\s*III|Phần\s*3|Phần\s*III)/i);
-    if (part3Match) return "Phần III";
+    if (/^\[\s*(P\s*1|P\.?\s*I(?!I)|Phần\s*1|Phần\s*I(?!I))/i.test(text)) return "Phần I";
+    if (/^\[\s*(P\s*2|P\.?\s*II(?!I)|Phần\s*2|Phần\s*II(?!I))/i.test(text)) return "Phần II";
+    if (/^\[\s*(P\s*3|P\.?\s*III|Phần\s*3|Phần\s*III)/i.test(text)) return "Phần III";
 
     const typeMap = { mcq: "Trắc nghiệm", tf: "Đúng / Sai", short: "Trả lời ngắn" };
     return typeMap[q.type || "mcq"] || "Tổng hợp";
@@ -79,14 +86,17 @@ const QuizModule = (() => {
   }
 
   function formatTime(sec) {
-    const sAbs = Math.max(0, sec);
+    const sAbs = Math.max(0, Number(sec) || 0);
     const m = String(Math.floor(sAbs / 60)).padStart(2, "0");
     const s = String(sAbs % 60).padStart(2, "0");
     return `${m}:${s}`;
   }
 
-  function shuffleArray(arr) {
-    const a = [...arr];
+  function shuffleWithSeed(list, seed) {
+    if (window.NamTools?.seededShuffle) {
+      return window.NamTools.seededShuffle(list, seed);
+    }
+    const a = [...list];
     for (let i = a.length - 1; i > 0; i--) {
       const j = Math.floor(Math.random() * (i + 1));
       [a[i], a[j]] = [a[j], a[i]];
@@ -94,12 +104,13 @@ const QuizModule = (() => {
     return a;
   }
 
-  function shuffleQuestionsAndOptions(list) {
-    return shuffleArray(list).map((q) => {
+  function shuffleQuestionsAndOptions(list, seed) {
+    const ordered = shuffleWithSeed(list, `${seed}::order`);
+    return ordered.map((q, qPos) => {
       const type = q.type || "mcq";
       if (type !== "mcq" || !Array.isArray(q.options)) return { ...q };
       const mapped = q.options.map((text, idx) => ({ text, isCorrect: idx === q.answer }));
-      const mixed = shuffleArray(mapped);
+      const mixed = shuffleWithSeed(mapped, `${seed}::opt::${q._origIdx ?? qPos}`);
       return {
         ...q,
         options: mixed.map((x) => x.text),
@@ -141,7 +152,7 @@ const QuizModule = (() => {
   }
 
   function persistDraft() {
-    if (isMistakeMode || isSubmitted || !currentFile) return;
+    if (isMistakeMode || isMixMode || activeChallenge || activeSeed || isSubmitted || !currentFile) return;
     if (questions.length !== originalQuestions.length) return;
     const answers = {};
     questions.forEach((q, idx) => {
@@ -154,7 +165,9 @@ const QuizModule = (() => {
       window.StudyStore.clearDraft(currentFile);
       return;
     }
-    const flaggedOrig = Array.from(flagged).map((i) => questions[i]?._origIdx).filter((v) => v !== undefined);
+    const flaggedOrig = Array.from(flagged)
+      .map((i) => questions[i]?._origIdx)
+      .filter((v) => v !== undefined);
     window.StudyStore.saveDraft(currentFile, {
       answers,
       flagged: flaggedOrig,
@@ -385,14 +398,15 @@ const QuizModule = (() => {
     const exp = document.getElementById(`exp-${idx}`);
     if (exp) exp.style.display = "block";
 
-    // Auto-record wrong questions to Mistake Bank
-    if (!isMistakeMode && score < 1 && currentFile) {
-      const { _origIdx, _topic, _mistakeId, ...cleanQ } = q;
+    // Auto-record wrong questions into Mistake Bank
+    const srcFile = q._sourceFile || currentFile;
+    if (!isMistakeMode && score < 1 && srcFile) {
+      const { _origIdx, _topic, _mistakeId, _sourceFile, _sourceOrigIdx, ...cleanQ } = q;
       window.StudyStore.addMistake({
-        id: makeMistakeId(currentFile, cleanQ.question),
+        id: makeMistakeId(srcFile, cleanQ.question),
         subject: currentSubject || "Khác",
-        sourceFile: currentFile,
-        sourceTitle: currentData?.title || currentFile,
+        sourceFile: srcFile,
+        sourceTitle: currentData?.title || srcFile,
         questionObj: cleanQ
       });
     }
@@ -411,6 +425,66 @@ const QuizModule = (() => {
       }
     });
     updateFocusView();
+  }
+
+  function getPlayerNameOrPrompt() {
+    let name = window.StudyStore.getProfile().name;
+    if (!name) {
+      const entered = prompt("Nhập biệt danh của bạn để hiện trên Thẻ điểm / Link thách đấu:", "Nam");
+      if (entered && entered.trim()) {
+        name = window.StudyStore.setProfileName(entered.trim());
+      }
+    }
+    return name || "Bạn học NamFarm";
+  }
+
+  function buildChallengeComparison(myScoreNum, myTimeSec) {
+    if (!activeChallenge || typeof activeChallenge.sc !== "number") return null;
+    const oppName = activeChallenge.n || "Bạn của bạn";
+    const oppScore = Number(activeChallenge.sc);
+    const oppTime = Number(activeChallenge.t || 0);
+    const oppTimeStr = formatTime(oppTime);
+
+    let outcome = "tie";
+    let text = "";
+    if (myScoreNum > oppScore || (myScoreNum === oppScore && oppTime > 0 && myTimeSec < oppTime)) {
+      outcome = "win";
+      text = `Bạn đã phá kỷ lục của ${oppName} (${oppScore.toFixed(2)}đ trong ${oppTimeStr})!`;
+    } else if (myScoreNum === oppScore && (oppTime === 0 || myTimeSec === oppTime)) {
+      outcome = "tie";
+      text = `Bất phân thắng bại với ${oppName} (${oppScore.toFixed(2)}đ trong ${oppTimeStr})!`;
+    } else {
+      outcome = "lose";
+      text = `Chưa vượt qua ${oppName} (${oppScore.toFixed(2)}đ trong ${oppTimeStr}) — làm lại phục thù nhé!`;
+    }
+    return { outcome, text };
+  }
+
+  function buildChallengeShareUrl(scoreNum) {
+    const base = window.location.href.split("#")[0];
+    const playerName = getPlayerNameOrPrompt();
+    const payload = {
+      n: playerName,
+      sc: Number(scoreNum),
+      t: seconds,
+      sd: activeSeed || ""
+    };
+    const encoded = window.NamTools ? window.NamTools.encodeChallenge(payload) : "";
+    if (!encoded) return window.location.href;
+
+    if (isMixMode && mixConfig) {
+      const params = new URLSearchParams({
+        sub: mixConfig.subject,
+        files: mixConfig.filesParam,
+        n: String(mixConfig.count),
+        type: mixConfig.qType,
+        t: String(mixConfig.timeLimitMin),
+        seed: mixConfig.seed,
+        ch: encoded
+      });
+      return `${base}#mixquiz=${params.toString()}`;
+    }
+    return `${base}#quiz=${encodeURIComponent(currentFile)}&ch=${encoded}`;
   }
 
   function gradeAll() {
@@ -433,12 +507,15 @@ const QuizModule = (() => {
     });
 
     const total = questions.length;
-    const score10 = total ? ((earned / total) * 10).toFixed(2) : "0.00";
-    const isFullExam = !isMistakeMode && total === originalQuestions.length;
+    const scoreNum = total ? Number(((earned / total) * 10).toFixed(2)) : 0;
+    const score10 = scoreNum.toFixed(2);
+    const isFullExam = !isMistakeMode && !isMixMode && total === originalQuestions.length;
 
     if (isFullExam) {
       window.StudyStore.saveScore(currentFile, score10);
       window.StudyStore.clearDraft(currentFile);
+    } else if (window.StudyStore?.touchStreak) {
+      window.StudyStore.touchStreak();
     }
 
     const submitMain = document.getElementById("btn-submit");
@@ -448,6 +525,8 @@ const QuizModule = (() => {
 
     const earnedStr = earned.toFixed(2).replace(/\.00$/, "");
     const timeStr = formatTime(seconds);
+    const vs = buildChallengeComparison(scoreNum, seconds);
+    const esc = window.StudyStore.escapeHtml;
 
     document.getElementById("score-area").innerHTML = `
       <div class="score-card">
@@ -456,25 +535,59 @@ const QuizModule = (() => {
           <div class="score-sub">
             Đạt ${earnedStr} / ${total} điểm câu • Thời gian: ${timeStr}
             ${scoringMode === "thpt2025" ? " • Thang Đúng/Sai THPT 2025" : ""}
-            ${!isFullExam && !isMistakeMode ? " • (Phiên lọc bài — không ghi đè điểm cả đề)" : ""}
+            ${!isFullExam && !isMistakeMode && !isMixMode ? " • (Phiên lọc bài — không ghi đè điểm cả đề)" : ""}
           </div>
         </div>
         <div class="score-actions">
-          <button class="btn-outline btn-sm" id="btn-copy-score">Copy kết quả</button>
-          ${isMistakeMode && masteredMistakeIds.length > 0 ? `<button class="btn btn-sm" id="btn-clear-mastered">Gỡ ${masteredMistakeIds.length} câu đã làm đúng khỏi sổ tay</button>` : ""}
+          ${window.NamTools?.openScoreCardModal ? `<button class="btn btn-sm" id="btn-score-card">🖼️ Xuất ảnh điểm</button>` : ""}
+          ${!isMistakeMode && (isFullExam || isMixMode) ? `<button class="btn-outline btn-sm" id="btn-challenge-link">⚔️ Thách đấu bạn bè</button>` : ""}
+          <button class="btn-outline btn-sm" id="btn-copy-score">Copy chữ</button>
+          ${isMistakeMode && masteredMistakeIds.length > 0 ? `<button class="btn btn-sm" id="btn-clear-mastered">Gỡ ${masteredMistakeIds.length} câu đã thuộc</button>` : ""}
           ${missedQuestions.length > 0 ? `
             <button class="btn-outline btn-sm" id="btn-filter-wrong">Xem câu chưa đúng (${missedQuestions.length})</button>
             <button class="btn-outline btn-sm" id="btn-retry-wrong">Ôn lại ${missedQuestions.length} câu sai</button>
           ` : `<span class="badge badge-score">Tuyệt đối 100%!</span>`}
-          <button class="btn btn-sm" id="btn-retry-top">${isMistakeMode ? "Làm lại sổ tay" : "Làm lại đề này"}</button>
+          <button class="btn-outline btn-sm" id="btn-retry-top">${isMistakeMode ? "Làm lại sổ tay" : "Làm lại"}</button>
         </div>
+        ${vs ? `<div class="challenge-vs-box ${vs.outcome}">⚔️ ${esc(vs.text)}</div>` : ""}
       </div>
     `;
 
+    const scBtn = document.getElementById("btn-score-card");
+    if (scBtn) {
+      scBtn.onclick = () => {
+        const playerName = getPlayerNameOrPrompt();
+        window.NamTools.openScoreCardModal({
+          playerName,
+          subject: currentSubject || "NamFarm",
+          title: currentData?.title || currentFile,
+          score10,
+          detail: `Đạt ${earnedStr} / ${total} điểm câu`,
+          timeStr,
+          challengeLine: vs ? vs.text : ""
+        });
+      };
+    }
+
+    const chBtn = document.getElementById("btn-challenge-link");
+    if (chBtn) {
+      chBtn.onclick = async () => {
+        const url = buildChallengeShareUrl(scoreNum);
+        try {
+          await navigator.clipboard.writeText(url);
+          window.showToast("Đã copy link Thách đấu! Gửi cho bạn bè phá kỷ lục ngay.");
+        } catch (_) {
+          prompt("Copy đường dẫn thách đấu bên dưới:", url);
+        }
+      };
+    }
+
     document.getElementById("btn-copy-score").onclick = async () => {
-      const summary = `${currentData.title}: ${score10}/10 điểm (${earnedStr}/${total}) • Thời gian ${timeStr}`;
-      await navigator.clipboard.writeText(summary);
-      window.showToast("Đã copy kết quả vào bộ nhớ tạm!");
+      const summary = `${currentData.title}: ${score10}/10 điểm (${earnedStr}/${total} câu) • Thời gian ${timeStr}`;
+      try {
+        await navigator.clipboard.writeText(summary);
+        window.showToast("Đã copy kết quả vào bộ nhớ tạm!");
+      } catch (_) {}
     };
 
     const clearMasteredBtn = document.getElementById("btn-clear-mastered");
@@ -501,7 +614,7 @@ const QuizModule = (() => {
     if (retryWrongBtn) {
       retryWrongBtn.onclick = () => {
         questions = missedQuestions;
-        renderQuestions(document.getElementById("app"));
+        renderQuestions(document.getElementById("app"), false);
         window.showToast(`Đang ôn lại ${missedQuestions.length} câu chưa đúng`);
       };
     }
@@ -513,13 +626,54 @@ const QuizModule = (() => {
     window.scrollTo({ top: 0, behavior: "smooth" });
   }
 
+  /* ---------- Question Share (Deep-link) & Report Issue ---------- */
+  async function shareSingleQuestion(q, idx) {
+    const base = window.location.href.split("#")[0];
+    const targetFile = q._sourceFile || (!isMistakeMode && !isMixMode ? currentFile : "");
+    const targetIdx = q._sourceOrigIdx !== undefined ? q._sourceOrigIdx : q._origIdx;
+
+    if (targetFile && targetIdx !== undefined) {
+      const link = `${base}#quiz=${encodeURIComponent(targetFile)}&q=${targetIdx}`;
+      try {
+        await navigator.clipboard.writeText(link);
+        window.showToast(`Đã copy link Câu ${idx + 1} — gửi bạn mở đúng câu này!`);
+        return;
+      } catch (_) {}
+    }
+
+    const plain = `[${currentData?.title || "NamFarm"} - Câu ${idx + 1}] ${stripHtml(q.question)}`;
+    try {
+      await navigator.clipboard.writeText(plain);
+      window.showToast("Đã copy nội dung câu hỏi để gửi hỏi bạn!");
+    } catch (_) {
+      window.showToast("Không thể copy tự động trên trình duyệt này.");
+    }
+  }
+
+  function reportSingleQuestion(q, idx) {
+    const srcFile = q._sourceFile || currentFile || "unknown";
+    const snippet = stripHtml(q.question).slice(0, 220);
+    const issueTitle = `[Báo lỗi câu hỏi] ${currentData?.title || srcFile} — Câu ${idx + 1}`;
+    const issueBody =
+      `- **Môn:** ${currentSubject}\n` +
+      `- **File đề:** \`${srcFile}\` (vị trí gốc: #${(q._sourceOrigIdx ?? q._origIdx ?? idx) + 1})\n` +
+      `- **Trích nội dung:** ${snippet}\n\n` +
+      `**Mô tả lỗi / Đề xuất sửa:**\n(Nhập ghi chú của bạn ở đây)`;
+    const url = `https://github.com/pakbeo/study/issues/new?title=${encodeURIComponent(issueTitle)}&body=${encodeURIComponent(issueBody)}`;
+    window.open(url, "_blank", "noopener");
+  }
+
   /* ---------- Topic & Type Filtering ---------- */
   function getFilteredBaseQuestions() {
-    return originalQuestions.filter((q) => {
+    let list = originalQuestions.filter((q) => {
       const topicOk = activeTopic === "Tất cả" || q._topic === activeTopic;
       const typeOk = activeType === "all" || (q.type || "mcq") === activeType;
       return topicOk && typeOk;
     });
+    if (activeSeed && !isMixMode) {
+      list = shuffleQuestionsAndOptions(list, activeSeed);
+    }
+    return list;
   }
 
   function applyFiltersAndRender(rootEl, shouldRestoreDraft = false) {
@@ -535,13 +689,11 @@ const QuizModule = (() => {
     isSubmitted = false;
     showWrongOnly = false;
     focusIdx = 0;
-    restoredDraftInfo = null;
 
     const esc = window.StudyStore.escapeHtml;
     const letters = ["A", "B", "C", "D", "E", "F"];
     const typeLabel = { mcq: "Trắc nghiệm", tf: "Đúng / Sai", short: "Trả lời ngắn" };
 
-    // Build topic & type counts from originalQuestions
     const topicCounts = new Map();
     const typeCounts = { mcq: 0, tf: 0, short: 0 };
     originalQuestions.forEach((q) => {
@@ -550,8 +702,8 @@ const QuizModule = (() => {
       if (typeCounts[t] !== undefined) typeCounts[t]++;
     });
     const topics = ["Tất cả", ...topicCounts.keys()];
-    const hasMultipleTopics = topicCounts.size > 1;
-    const hasMultipleTypes = Object.values(typeCounts).filter((c) => c > 0).length > 1;
+    const hasMultipleTopics = !isMixMode && topicCounts.size > 1;
+    const hasMultipleTypes = !isMixMode && Object.values(typeCounts).filter((c) => c > 0).length > 1;
 
     let listHtml = "";
     questions.forEach((q, idx) => {
@@ -564,8 +716,10 @@ const QuizModule = (() => {
             <span class="q-topic-tag">${esc(q._topic)}</span>
             <span class="q-type-tag">${typeLabel[type] || "Câu hỏi"}</span>
           </div>
-          <div style="display:flex;gap:6px;align-items:center;">
+          <div class="q-actions">
             ${isMistakeMode && q._mistakeId ? `<button type="button" class="flag-btn btn-remove-mistake" data-mid="${esc(q._mistakeId)}" title="Gỡ khỏi sổ tay">✓ Đã thuộc</button>` : ""}
+            <button type="button" class="q-action-btn btn-share-q" data-idx="${idx}" title="Copy link mở đúng câu này để hỏi bạn">Hỏi bạn</button>
+            <button type="button" class="q-action-btn btn-report-q" data-idx="${idx}" title="Báo lỗi chính tả hoặc đáp án câu này">Báo lỗi</button>
             <button type="button" class="flag-btn" id="flag-btn-${idx}" data-idx="${idx}" title="Đánh dấu xem lại">⚑ Xem lại</button>
           </div>
         </div>
@@ -614,14 +768,33 @@ const QuizModule = (() => {
       .map((_, i) => `<button class="nav-dot" id="nav-dot-${i}" data-jump="${i}">${i + 1}</button>`)
       .join("");
 
-    const backHref = isMistakeMode ? "#" : `#subject=${encodeURIComponent(currentSubject)}`;
-    const backText = isMistakeMode ? "← Trang chủ" : `← Môn ${esc(currentSubject)}`;
+    const backHref = isMistakeMode ? "#" : isMixMode ? `#mix=${encodeURIComponent(currentSubject)}` : `#subject=${encodeURIComponent(currentSubject)}`;
+    const backText = isMistakeMode ? "← Trang chủ" : isMixMode ? "← Đổi cấu hình trộn" : `← Môn ${esc(currentSubject)}`;
+
+    const challengeBannerHtml = activeChallenge
+      ? `
+        <div class="challenge-banner">
+          <div>
+            <div class="challenge-banner-title">⚔️ Lời thách đấu từ ${esc(activeChallenge.n || "một người bạn")}</div>
+            <div class="challenge-banner-sub">
+              Kỷ lục cần vượt qua: <strong>${Number(activeChallenge.sc || 0).toFixed(2)} / 10 điểm</strong> trong <strong>${formatTime(activeChallenge.t || 0)}</strong>
+              ${activeChallenge.sd ? ` • Đã đồng bộ cùng mã đảo đề #${esc(activeChallenge.sd)}` : ""}
+            </div>
+          </div>
+          <span class="badge">Chế độ Thách đấu</span>
+        </div>
+      `
+      : "";
 
     rootEl.innerHTML = `
       <nav class="breadcrumb">
         <a href="#">Trang chủ</a>
         <span>/</span>
-        ${isMistakeMode ? `<span class="crumb-current">Sổ tay câu sai</span>` : `
+        ${isMistakeMode ? `<span class="crumb-current">Sổ tay câu sai</span>` : isMixMode ? `
+          <a href="#mix=${encodeURIComponent(currentSubject)}">Trộn đề</a>
+          <span>/</span>
+          <span class="crumb-current">${esc(currentData.title)}</span>
+        ` : `
           <a href="#subject=${encodeURIComponent(currentSubject)}">${esc(currentSubject)}</a>
           <span>/</span>
           <span class="crumb-current">${esc(currentData.title)}</span>
@@ -631,10 +804,14 @@ const QuizModule = (() => {
       <div class="toolbar">
         <a href="${backHref}" class="btn-outline btn-sm">${backText}</a>
         <div style="display:flex;gap:8px;flex-wrap:wrap;">
-          <button class="btn-outline btn-sm" id="btn-shuffle">Đảo câu & đáp án</button>
+          ${!isMistakeMode && !isMixMode ? `<a href="#flashcards=quiz:${encodeURIComponent(currentFile)}" class="btn-outline btn-sm">Lật Flashcards</a>` : ""}
+          <button class="btn-outline btn-sm" id="btn-open-pad">✏️ Bảng nháp</button>
+          ${!isMixMode ? `<button class="btn-outline btn-sm" id="btn-shuffle">Đảo câu & đáp án</button>` : ""}
           <button class="btn-outline btn-sm" id="btn-reset">Làm lại</button>
         </div>
       </div>
+
+      ${challengeBannerHtml}
 
       <div class="quiz-header-card">
         <div class="quiz-header-top">
@@ -660,6 +837,7 @@ const QuizModule = (() => {
             <option value="30" ${timeLimitMin === 30 ? "selected" : ""}>Đếm ngược 30 phút</option>
             <option value="45" ${timeLimitMin === 45 ? "selected" : ""}>Đếm ngược 45 phút</option>
             <option value="50" ${timeLimitMin === 50 ? "selected" : ""}>Đếm ngược 50 phút</option>
+            <option value="90" ${timeLimitMin === 90 ? "selected" : ""}>Đếm ngược 90 phút (Toán)</option>
           </select>
 
           <select class="select-pill" id="select-scoring" title="Cách tính điểm câu Đúng/Sai">
@@ -739,7 +917,7 @@ const QuizModule = (() => {
             <div class="nav-grid">${navDots}</div>
             <div class="nav-legend">
               <span class="legend-item"><i class="legend-swatch" style="background:var(--primary-soft);border:1px solid var(--primary)"></i>Đã làm</span>
-              <span class="legend-item"><i class="legend-swatch" style="background:#f59e0b"></i>Xem lại</span>
+              <span class="legend-item"><i class="legend-swatch" style="background:var(--warn-border)"></i>Xem lại</span>
               <span class="legend-item"><i class="legend-swatch" style="background:var(--ok-bg);border:1px solid var(--ok-border)"></i>Đúng</span>
               <span class="legend-item"><i class="legend-swatch" style="background:var(--err-bg);border:1px solid var(--err-border)"></i>Sai</span>
             </div>
@@ -749,7 +927,14 @@ const QuizModule = (() => {
       `}
     `;
 
-    // Render math & explanations
+    // Scratchpad quick button
+    const padBtn = document.getElementById("btn-open-pad");
+    if (padBtn) {
+      padBtn.onclick = () => {
+        if (window.NamTools?.Scratchpad) window.NamTools.Scratchpad.toggle();
+      };
+    }
+
     const quizListEl = document.getElementById("quiz-list");
     if (quizListEl) {
       questions.forEach((q, idx) => {
@@ -762,9 +947,9 @@ const QuizModule = (() => {
       });
       NotesModule.renderMath(quizListEl);
 
-      // Restore draft if available
+      // Restore draft if available (only for normal non-challenge full exams)
       let initialSeconds = 0;
-      if (shouldRestoreDraft && !isMistakeMode && questions.length === originalQuestions.length) {
+      if (shouldRestoreDraft && !isMistakeMode && !isMixMode && !activeChallenge && !activeSeed && questions.length === originalQuestions.length) {
         const savedDraft = window.StudyStore.getDraft(currentFile);
         if (savedDraft) {
           const count = applyDraftToDOM(savedDraft);
@@ -789,6 +974,25 @@ const QuizModule = (() => {
       updateFocusView();
       startTimer(initialSeconds);
 
+      // Deep-link jump to specific question (&q=...)
+      if (pendingFocusOrigIdx !== null) {
+        const targetIdx = questions.findIndex((q) => q._origIdx === pendingFocusOrigIdx);
+        pendingFocusOrigIdx = null;
+        if (targetIdx >= 0) {
+          if (viewMode === "focus") {
+            focusIdx = targetIdx;
+            updateFocusView();
+          } else {
+            const box = document.getElementById(`qbox-${targetIdx}`);
+            if (box) {
+              box.classList.add("is-linked");
+              setTimeout(() => box.scrollIntoView({ behavior: "smooth", block: "center" }), 120);
+              setTimeout(() => box.classList.remove("is-linked"), 4500);
+            }
+          }
+        }
+      }
+
       quizListEl.addEventListener("change", (e) => {
         updateProgress();
         persistDraft();
@@ -801,6 +1005,20 @@ const QuizModule = (() => {
           updateProgress();
           persistDraft();
         }
+      });
+
+      document.querySelectorAll(".btn-share-q").forEach((btn) => {
+        btn.onclick = () => {
+          const idx = Number(btn.dataset.idx);
+          shareSingleQuestion(questions[idx], idx);
+        };
+      });
+
+      document.querySelectorAll(".btn-report-q").forEach((btn) => {
+        btn.onclick = () => {
+          const idx = Number(btn.dataset.idx);
+          reportSingleQuestion(questions[idx], idx);
+        };
       });
 
       document.querySelectorAll(".flag-btn:not(.btn-remove-mistake)").forEach((btn) => {
@@ -853,7 +1071,6 @@ const QuizModule = (() => {
         };
       });
 
-      // Focus navigation buttons
       document.getElementById("focus-prev").onclick = () => {
         const visible = getVisibleIndices();
         const pos = visible.indexOf(focusIdx);
@@ -865,7 +1082,6 @@ const QuizModule = (() => {
         if (pos >= 0 && pos < visible.length - 1) { focusIdx = visible[pos + 1]; updateFocusView(); }
       };
 
-      // Keyboard shortcuts for Focus mode
       keyHandler = (e) => {
         if (viewMode !== "focus") return;
         const tag = document.activeElement?.tagName;
@@ -905,7 +1121,6 @@ const QuizModule = (() => {
       };
     }
 
-    // Topic & Type filter bindings
     const confirmResetIfNeeded = () => !hasAnyAnswer() || isSubmitted || confirm("Đổi bộ lọc sẽ tạo phiên làm mới. Bạn có muốn tiếp tục?");
 
     document.querySelectorAll("[data-topic]").forEach((btn) => {
@@ -925,7 +1140,6 @@ const QuizModule = (() => {
       };
     });
 
-    // Mode / View / Timer / Scoring controls
     document.getElementById("mode-exam").onclick = () => {
       if (mode === "exam") return;
       if (hasAnyAnswer() && !isSubmitted && !confirm("Chuyển sang chế độ Thi thử sẽ làm mới các câu đang chọn?")) return;
@@ -967,28 +1181,38 @@ const QuizModule = (() => {
 
     document.getElementById("btn-reset").onclick = () => {
       if (hasAnyAnswer() && !isSubmitted && !confirm("Đặt lại toàn bộ bài làm hiện tại?")) return;
-      if (!isMistakeMode) window.StudyStore.clearDraft(currentFile);
+      if (!isMistakeMode && !isMixMode) window.StudyStore.clearDraft(currentFile);
       applyFiltersAndRender(rootEl, false);
       window.showToast("Đã đặt lại toàn bộ bài làm");
     };
 
-    document.getElementById("btn-shuffle").onclick = () => {
-      if (hasAnyAnswer() && !isSubmitted && !confirm("Đảo câu sẽ làm mới các lựa chọn hiện tại. Tiếp tục?")) return;
-      questions = shuffleQuestionsAndOptions(questions);
-      renderQuestions(rootEl, false);
-      window.showToast("Đã đảo ngẫu nhiên câu hỏi và đáp án!");
-    };
+    const shuffleBtn = document.getElementById("btn-shuffle");
+    if (shuffleBtn) {
+      shuffleBtn.onclick = () => {
+        if (hasAnyAnswer() && !isSubmitted && !confirm("Đảo câu sẽ làm mới các lựa chọn hiện tại. Tiếp tục?")) return;
+        activeSeed = window.NamTools?.randomSeedCode ? window.NamTools.randomSeedCode() : String(Date.now());
+        applyFiltersAndRender(rootEl, false);
+        window.showToast(`Đã đảo ngẫu nhiên câu hỏi & đáp án (mã #${activeSeed})!`);
+      };
+    }
   }
 
-  /* ---------- Entry: Open Normal Quiz ---------- */
-  async function open(file, item, rootEl) {
+  /* ---------- Entry 1: Open Normal Quiz ---------- */
+  async function open(file, item, rootEl, opts = {}) {
     cleanup();
     isMistakeMode = false;
+    isMixMode = false;
+    mixConfig = null;
     currentFile = file;
     currentSubject = item?.subject || "Luyện đề";
     activeTopic = "Tất cả";
     activeType = "all";
     timeLimitMin = 0;
+
+    activeChallenge = opts.challenge || null;
+    activeSeed = activeChallenge?.sd ? String(activeChallenge.sd) : "";
+    pendingFocusOrigIdx = Number.isInteger(opts.focusOrigIdx) ? opts.focusOrigIdx : null;
+    if (activeChallenge) mode = "exam";
 
     rootEl.innerHTML = `<div class="panel"><p>Đang tải đề thi...</p></div>`;
     try {
@@ -999,6 +1223,8 @@ const QuizModule = (() => {
       originalQuestions = (currentData.questions || []).map((q, i) => ({
         ...q,
         _origIdx: i,
+        _sourceFile: file,
+        _sourceOrigIdx: i,
         _topic: extractTopic(q)
       }));
 
@@ -1009,17 +1235,106 @@ const QuizModule = (() => {
         href: `#quiz=${encodeURIComponent(file)}`
       });
 
-      applyFiltersAndRender(rootEl, true);
-      window.scrollTo({ top: 0 });
+      applyFiltersAndRender(rootEl, !activeChallenge && pendingFocusOrigIdx === null);
+      if (pendingFocusOrigIdx === null) window.scrollTo({ top: 0 });
     } catch (err) {
       rootEl.innerHTML = `<div class="panel"><p>Lỗi: ${window.StudyStore.escapeHtml(err.message)}</p><a href="#" class="btn-outline btn-sm">Quay lại</a></div>`;
     }
   }
 
-  /* ---------- Entry: Open Mistake Bank ---------- */
+  /* ---------- Entry 2: Open Seeded Mix Quiz (#mixquiz=...) ---------- */
+  async function openMix(cfg, rootEl) {
+    cleanup();
+    isMistakeMode = false;
+    isMixMode = true;
+    mixConfig = cfg;
+    currentFile = `__mix_${cfg.subject}_${cfg.seed}`;
+    currentSubject = cfg.subject || "Tổng hợp";
+    activeTopic = "Tất cả";
+    activeType = "all";
+    activeChallenge = cfg.challenge || null;
+    activeSeed = cfg.seed || "123456";
+    timeLimitMin = Number(cfg.timeLimitMin || 0);
+    pendingFocusOrigIdx = null;
+    mode = "exam";
+
+    const esc = window.StudyStore.escapeHtml;
+    const manifest = window.StudyStore.getManifest();
+    const subjectQuizzes = (manifest.quizzes || []).filter((q) => q.subject === cfg.subject);
+
+    let chosenQuizzes = subjectQuizzes;
+    if (cfg.filesParam && cfg.filesParam !== "all") {
+      const idxSet = new Set(cfg.filesParam.split(",").map((v) => Number(v)));
+      chosenQuizzes = subjectQuizzes.filter((_, i) => idxSet.has(i));
+    }
+    if (!chosenQuizzes.length) {
+      rootEl.innerHTML = `<div class="panel"><p>Không tìm thấy bộ đề nguồn cho môn ${esc(cfg.subject)}.</p><a href="#mix" class="btn-outline btn-sm">← Quay lại Trộn đề</a></div>`;
+      return;
+    }
+
+    rootEl.innerHTML = `<div class="panel"><p>Đang tổng hợp & trộn ${chosenQuizzes.length} bộ đề môn ${esc(cfg.subject)} (mã #${esc(activeSeed)})...</p></div>`;
+
+    try {
+      const loaded = await Promise.all(
+        chosenQuizzes.map(async (qz) => {
+          const res = await fetch(`content/quizzes/${qz.file}?t=${Date.now()}`);
+          if (!res.ok) return [];
+          const data = await res.json();
+          return (data.questions || []).map((q, i) => ({
+            ...q,
+            _sourceFile: qz.file,
+            _sourceOrigIdx: i,
+            _topic: extractTopic(q)
+          }));
+        })
+      );
+
+      let pool = loaded.flat();
+      if (cfg.qType && cfg.qType !== "all") {
+        pool = pool.filter((q) => (q.type || "mcq") === cfg.qType);
+      }
+
+      if (!pool.length) {
+        rootEl.innerHTML = `<div class="panel"><p>Không có câu hỏi nào thuộc dạng đã chọn trong các bộ đề nguồn.</p><a href="#mix=${encodeURIComponent(cfg.subject)}" class="btn-outline btn-sm">← Chọn lại cấu hình</a></div>`;
+        return;
+      }
+
+      const targetCount = Math.min(Math.max(1, cfg.count || 20), pool.length);
+      const mixedAll = shuffleQuestionsAndOptions(pool, activeSeed);
+      originalQuestions = mixedAll.slice(0, targetCount).map((q, idx) => ({
+        ...q,
+        _origIdx: idx
+      }));
+
+      const typeDesc = {
+        all: "đủ 3 dạng",
+        mcq: "chỉ Trắc nghiệm",
+        tf: "chỉ Đúng/Sai",
+        short: "chỉ Trả lời ngắn"
+      }[cfg.qType || "all"] || "tổng hợp";
+
+      currentData = {
+        title: `Đề trộn ${cfg.subject} — Mã #${activeSeed}`,
+        description: `${originalQuestions.length} câu (${typeDesc}) trộn từ ${chosenQuizzes.length} bộ đề. Gửi link trang này cho bạn bè để cùng làm đúng 1 đề.`
+      };
+
+      questions = [...originalQuestions];
+      renderQuestions(rootEl, false);
+      window.scrollTo({ top: 0 });
+    } catch (err) {
+      rootEl.innerHTML = `<div class="panel"><p>Lỗi tạo đề trộn: ${esc(err.message)}</p><a href="#mix" class="btn-outline btn-sm">← Quay lại</a></div>`;
+    }
+  }
+
+  /* ---------- Entry 3: Open Mistake Bank ---------- */
   function openMistakes(subject, rootEl) {
     cleanup();
     isMistakeMode = true;
+    isMixMode = false;
+    mixConfig = null;
+    activeChallenge = null;
+    activeSeed = "";
+    pendingFocusOrigIdx = null;
     currentFile = "__mistakes__";
     currentSubject = subject || "Tất cả";
     activeTopic = "Tất cả";
@@ -1028,8 +1343,6 @@ const QuizModule = (() => {
     mode = "practice";
 
     const allMistakes = window.StudyStore.getMistakes();
-    const esc = window.StudyStore.escapeHtml;
-
     if (!allMistakes.length) {
       rootEl.innerHTML = `
         <nav class="breadcrumb"><a href="#">Trang chủ</a><span>/</span><span class="crumb-current">Sổ tay câu sai</span></nav>
@@ -1054,6 +1367,7 @@ const QuizModule = (() => {
       ...m.questionObj,
       _origIdx: i,
       _mistakeId: m.id,
+      _sourceFile: m.sourceFile || "",
       _topic: m.subject || extractTopic(m.questionObj)
     }));
 
@@ -1061,5 +1375,5 @@ const QuizModule = (() => {
     window.scrollTo({ top: 0 });
   }
 
-  return { open, openMistakes, cleanup };
+  return { open, openMix, openMistakes, cleanup };
 })();
