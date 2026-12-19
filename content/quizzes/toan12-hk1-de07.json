@@ -1,0 +1,252 @@
+{
+  "title": "Toán 12 — Đề ôn tập HK1 (Đề số 7)",
+  "description": "22 câu theo cấu trúc mới (12 Trắc nghiệm, 4 Đúng/Sai, 6 Trả lời ngắn) bám sát SGK Kết nối tri thức, kèm đồ thị, bảng biến thiên và lời giải chi tiết.",
+  "questions": [
+    {
+      "type": "mcq",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P1 - Câu 1] Cho hàm số $y = \\dfrac{x - 3}{x + 1}$. Mệnh đề nào dưới đây đúng?",
+      "options": [
+        "Hàm số đồng biến trên $\\mathbb{R} \\setminus \\{-1\\}$.",
+        "Hàm số nghịch biến trên $(-\\infty; -1)$.",
+        "Hàm số đồng biến trên $(-\\infty; +\\infty)$.",
+        "Hàm số đồng biến trên $(-\\infty; -1)$."
+      ],
+      "answer": 3,
+      "explain": "Ta có $y' = \\dfrac{4}{(x + 1)^2} > 0$ trên từng khoảng $(-\\infty; -1)$ và $(-1; +\\infty)$. Vậy hàm số **đồng biến trên $(-\\infty; -1)$**."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P1 - Câu 2] Cho hàm số $y = f(x)$ xác định trên $\\mathbb{R}$ và có đạo hàm $f'(x) = (x - 1)^2(x + 2)(3 - x)$ với mọi $x \\in \\mathbb{R}$. Hàm số đã cho đồng biến trên khoảng nào dưới đây?",
+      "options": [
+        "$(-\\infty; -2)$.",
+        "$(3; +\\infty)$.",
+        "$(-2; 3)$.",
+        "$(-3; 1)$."
+      ],
+      "answer": 2,
+      "explain": "Ta có $f'(x) \\ge 0 \\Leftrightarrow (x + 2)(3 - x) \\ge 0 \\Leftrightarrow -2 \\le x \\le 3$ (bằng $0$ tại hữu hạn điểm). Vậy hàm số đồng biến trên **$(-2; 3)$**."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P1 - Câu 3] Tìm giá trị lớn nhất của hàm số $f(x) = x^4 - 2x^2 + 1$ trên đoạn $[0; 2]$.",
+      "options": [
+        "$\\max_{[0;2]} f(x) = 0$.",
+        "$\\max_{[0;2]} f(x) = 1$.",
+        "$\\max_{[0;2]} f(x) = 9$.",
+        "$\\max_{[0;2]} f(x) = 64$."
+      ],
+      "answer": 2,
+      "explain": "Ta có $f'(x) = 4x^3 - 4x = 0 \\Leftrightarrow x \\in \\{0; \\pm 1\\}$. Trên $[0; 2]$: $f(0) = 1,\\; f(1) = 0,\\; f(2) = 9 \\Rightarrow \\max_{[0;2]} f(x) = 9$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P1 - Câu 4] Đường cong ở hình bên dưới là đồ thị của hàm số $y = \\dfrac{ax + b}{cx + d}$:<div style='margin:12px 0;text-align:center;'><svg viewBox='0 0 260 215' style='max-width:250px;width:100%;height:auto;background:#ffffff;border-radius:10px;border:1px solid #cbd5e1;padding:6px;' xmlns='http://www.w3.org/2000/svg'><defs><marker id='ax74' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M0 0 L10 5 L0 10 z' fill='#0f172a'/></marker></defs><line x1='15' y1='140' x2='248' y2='140' stroke='#0f172a' stroke-width='1.5' marker-end='url(#ax74)'/><line x1='85' y1='205' x2='85' y2='15' stroke='#0f172a' stroke-width='1.5' marker-end='url(#ax74)'/><line x1='18' y1='96' x2='242' y2='96' stroke='#475569' stroke-width='1.3' stroke-dasharray='5,4'/><line x1='132' y1='18' x2='132' y2='202' stroke='#475569' stroke-width='1.3' stroke-dasharray='5,4'/><path d='M145 20 C155 68, 178 86, 242 91' fill='none' stroke='#0f172a' stroke-width='2'/><path d='M18 104 C62 110, 92 128, 118 202' fill='none' stroke='#0f172a' stroke-width='2'/><text x='238' y='156' font-family='serif' font-style='italic' font-size='14' fill='#0f172a'>x</text><text x='70' y='24' font-family='serif' font-style='italic' font-size='14' fill='#0f172a'>y</text><text x='70' y='156' font-family='serif' font-style='italic' font-size='13' fill='#0f172a'>O</text><text x='137' y='156' font-family='serif' font-size='13' fill='#0f172a'>2</text><text x='70' y='92' font-family='serif' font-size='13' fill='#0f172a'>3</text></svg></div>Tiệm cận đứng của đồ thị hàm số đã cho là",
+      "options": [
+        "Đường thẳng $x = 2$.",
+        "Đường thẳng $x = -2$.",
+        "Đường thẳng $y = 2$.",
+        "Đường thẳng $y = 3$."
+      ],
+      "answer": 0,
+      "explain": "Từ đồ thị, đường nét đứt thẳng đứng cắt trục $Ox$ tại $x = 2$ nên tiệm cận đứng là **$x = 2$**."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P1 - Câu 5] Cho hàm số bậc ba $y = ax^3 + bx^2 + cx + d$ có đồ thị như hình dưới:<div style='margin:12px 0;text-align:center;'><svg viewBox='0 0 240 215' style='max-width:230px;width:100%;height:auto;background:#ffffff;border-radius:10px;border:1px solid #cbd5e1;padding:6px;' xmlns='http://www.w3.org/2000/svg'><defs><marker id='ax75' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M0 0 L10 5 L0 10 z' fill='#0f172a'/></marker></defs><line x1='15' y1='155' x2='228' y2='155' stroke='#0f172a' stroke-width='1.5' marker-end='url(#ax75)'/><line x1='172' y1='205' x2='172' y2='15' stroke='#0f172a' stroke-width='1.5' marker-end='url(#ax75)'/><path d='M28 24 C45 128, 60 144, 76 144 C96 144, 126 36, 148 36 C168 36, 182 118, 196 202' fill='none' stroke='#0f172a' stroke-width='2'/><text x='218' y='171' font-family='serif' font-style='italic' font-size='14' fill='#0f172a'>x</text><text x='158' y='24' font-family='serif' font-style='italic' font-size='14' fill='#0f172a'>y</text><text x='156' y='171' font-family='serif' font-style='italic' font-size='13' fill='#0f172a'>O</text></svg></div>Mệnh đề nào dưới đây đúng?",
+      "options": [
+        "$a < 0,\\; d > 0$.",
+        "$a > 0,\\; d > 0$.",
+        "$a > 0,\\; d < 0$.",
+        "$a < 0,\\; d < 0$."
+      ],
+      "answer": 0,
+      "explain": "Nhánh bên phải đi xuống ($\\lim_{x\\to+\\infty} y = -\\infty$) nên $a < 0$; đồ thị cắt trục $Oy$ phía trên trục $Ox$ nên $d > 0$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P1 - Câu 6] Cho hàm số $y = f(x)$ có đồ thị như hình vẽ bên dưới (tiệm cận đứng $x = 1$, tiệm cận xiên $y = x$, đi qua điểm cực tiểu $(2; 3)$). Đồ thị đó có thể là đồ thị của hàm số nào sau đây?<div style='margin:12px 0;text-align:center;'><svg viewBox='0 0 260 220' style='max-width:250px;width:100%;height:auto;background:#ffffff;border-radius:10px;border:1px solid #cbd5e1;padding:6px;' xmlns='http://www.w3.org/2000/svg'><defs><marker id='ax76' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M0 0 L10 5 L0 10 z' fill='#0f172a'/></marker></defs><line x1='15' y1='130' x2='248' y2='130' stroke='#0f172a' stroke-width='1.5' marker-end='url(#ax76)'/><line x1='115' y1='212' x2='115' y2='15' stroke='#0f172a' stroke-width='1.5' marker-end='url(#ax76)'/><line x1='140' y1='18' x2='140' y2='210' stroke='#475569' stroke-width='1.3' stroke-dasharray='5,4'/><line x1='22' y1='208' x2='242' y2='30' stroke='#475569' stroke-width='1.3' stroke-dasharray='5,4'/><line x1='115' y1='64' x2='165' y2='64' stroke='#94a3b8' stroke-width='1.1' stroke-dasharray='4,3'/><line x1='165' y1='64' x2='165' y2='130' stroke='#94a3b8' stroke-width='1.1' stroke-dasharray='4,3'/><path d='M147 20 C150 56, 156 64, 165 64 C180 64, 206 46, 240 22' fill='none' stroke='#0f172a' stroke-width='2'/><path d='M24 202 C68 168, 98 148, 115 148 C126 148, 132 168, 135 208' fill='none' stroke='#0f172a' stroke-width='2'/><text x='238' y='146' font-family='serif' font-style='italic' font-size='14' fill='#0f172a'>x</text><text x='100' y='24' font-family='serif' font-style='italic' font-size='14' fill='#0f172a'>y</text><text x='100' y='125' font-family='serif' font-style='italic' font-size='13' fill='#0f172a'>O</text><text x='130' y='145' font-family='serif' font-size='12' fill='#0f172a'>1</text><text x='161' y='145' font-family='serif' font-size='12' fill='#0f172a'>2</text><text x='101' y='68' font-family='serif' font-size='12' fill='#0f172a'>3</text></svg></div>",
+      "options": [
+        "$y = x^3 + 3x - 1$.",
+        "$y = \\dfrac{x^2 - x + 1}{x - 1}$.",
+        "$y = \\dfrac{x + 1}{x - 1}$.",
+        "$y = -x + 1 + \\dfrac{1}{x - 1}$."
+      ],
+      "answer": 1,
+      "explain": "Đồ thị có TCĐ $x = 1$ và TCX $y = x$ đi lên, đi qua $(2; 3)$. Thử $x = 2$ vào $y = \\dfrac{x^2 - x + 1}{x - 1} = x + \\dfrac{1}{x - 1}$ được $y = 3$ (thỏa mãn)."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 2: Vectơ & Oxyz",
+      "question": "[P1 - Câu 7] Cho lăng trụ đứng $ABC.A'B'C'$. Đáy là tam giác $ABC$ vuông tại $B$. Khi đó góc giữa vectơ $\\overrightarrow{BA}$ và vectơ $\\overrightarrow{B'C'}$ bằng bao nhiêu?",
+      "options": [
+        "$45^\\circ$.",
+        "$120^\\circ$.",
+        "$90^\\circ$.",
+        "$30^\\circ$."
+      ],
+      "answer": 2,
+      "explain": "Do $\\overrightarrow{B'C'} = \\overrightarrow{BC}$ nên $(\\overrightarrow{BA}, \\overrightarrow{B'C'}) = (\\overrightarrow{BA}, \\overrightarrow{BC}) = \\widehat{ABC} = 90^\\circ$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 2: Vectơ & Oxyz",
+      "question": "[P1 - Câu 8] Cho hình hộp $ABCD.A'B'C'D'$. Gọi $M$ và $N$ lần lượt là trung điểm của $BC$ và $CD$. Vectơ nào sau đây bằng $2\\overrightarrow{MN}$?",
+      "options": [
+        "$\\overrightarrow{AD}$.",
+        "$\\overrightarrow{A'C'}$.",
+        "$\\overrightarrow{B'D'}$.",
+        "$\\overrightarrow{BC}$."
+      ],
+      "answer": 2,
+      "explain": "Vì $MN$ là đường trung bình $\\triangle CBD$ nên $2\\overrightarrow{MN} = \\overrightarrow{BD} = \\overrightarrow{B'D'}$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 2: Vectơ & Oxyz",
+      "question": "[P1 - Câu 9] Trong không gian với hệ tọa độ $Oxyz$, cho điểm $D(-14; -7; -5)$. Tìm tọa độ hình chiếu của điểm $D$ trên mặt phẳng $(Oxy)$.",
+      "options": [
+        "$(-14; 0; -5)$.",
+        "$(0; -7; -5)$.",
+        "$(-14; -7; 0)$.",
+        "$(0; 0; -5)$."
+      ],
+      "answer": 2,
+      "explain": "Hình chiếu của $(x; y; z)$ lên $(Oxy)$ là $(x; y; 0)$, tức **$(-14; -7; 0)$**."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 2: Vectơ & Oxyz",
+      "question": "[P1 - Câu 10] Trong không gian $Oxyz$, cho tam giác $ABC$ có trọng tâm $G$. Biết $A(0; 2; 1),\\; B(1; -1; 2),\\; G(1; 1; 1)$. Khi đó điểm $C$ có tọa độ là",
+      "options": [
+        "$(2; 2; 4)$.",
+        "$(-2; 0; 2)$.",
+        "$(-2; -3; -2)$.",
+        "$(2; 2; 0)$."
+      ],
+      "answer": 3,
+      "explain": "Ta có $C = 3G - A - B = (3 - 0 - 1;\\; 3 - 2 + 1;\\; 3 - 1 - 2) = (2; 2; 0)$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 3: Thống kê",
+      "question": "[P1 - Câu 11] Kết quả khảo sát cân nặng của $25$ quả bơ được cho trong bảng sau:<table style='text-align:center;font-weight:400;font-size:0.88rem;'><tr><th>Cân nặng (g)</th><td>$[150;155)$</td><td>$[155;160)$</td><td>$[160;165)$</td><td>$[165;170)$</td><td>$[170;175)$</td><td>$[175;180]$</td></tr><tr><th>Số quả</th><td>2</td><td>4</td><td>7</td><td>8</td><td>3</td><td>1</td></tr></table>Tứ phân vị thứ ba ($Q_3$) của mẫu số liệu trên thuộc nhóm thứ mấy (từ trái sang phải)?",
+      "options": [
+        "Nhóm thứ $5$.",
+        "Nhóm thứ $2$.",
+        "Nhóm thứ $3$.",
+        "Nhóm thứ $4$."
+      ],
+      "answer": 3,
+      "explain": "Cỡ mẫu $n = 25 \\Rightarrow \\dfrac{3n}{4} = 18{,}75$. Tần số tích lũy lần lượt là $2; 6; 13; 21; 24; 25$. Vì $13 < 18{,}75 \\le 21$ nên $Q_3$ thuộc **nhóm thứ 4** ($[165; 170)$)."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 3: Thống kê",
+      "question": "[P1 - Câu 12] Quãng đường đi bộ mỗi ngày (km) của bác Hương trong $20$ ngày được thống kê ở bảng sau:<table style='text-align:center;font-weight:400;font-size:0.88rem;'><tr><th>Quãng đường (km)</th><td>$[2{,}7;3{,}0)$</td><td>$[3{,}0;3{,}3)$</td><td>$[3{,}3;3{,}6)$</td><td>$[3{,}6;3{,}9)$</td><td>$[3{,}9;4{,}2)$</td></tr><tr><th>Số ngày</th><td>3</td><td>6</td><td>5</td><td>4</td><td>2</td></tr></table>Phương sai của mẫu số liệu ghép nhóm là",
+      "options": [
+        "$3{,}39$.",
+        "$11{,}62$.",
+        "$0{,}1314$.",
+        "$0{,}36$."
+      ],
+      "answer": 2,
+      "explain": "Giá trị đại diện $2{,}85; 3{,}15; 3{,}45; 3{,}75; 4{,}05$. Số trung bình $\\overline{x} = 3{,}39$; phương sai $s^2 = \\dfrac{1}{20}\\sum m_i c_i^2 - 3{,}39^2 = 0{,}1314$."
+    },
+    {
+      "type": "tf",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P2 - Câu 1] Cho hàm số $y = f(x)$ xác định trên $\\mathbb{R}$ và có đạo hàm $f'(x) = 3x^3 - 3x^2,\\; \\forall x \\in \\mathbb{R}$. Xét tính đúng sai của các khẳng định sau:",
+      "statements": [
+        { "text": "Hàm số đồng biến trên khoảng $(1; +\\infty)$.", "answer": true },
+        { "text": "Hàm số nghịch biến trên khoảng $(-1; 1)$.", "answer": true },
+        { "text": "Đồ thị hàm số có hai điểm cực trị.", "answer": false },
+        { "text": "Đồ thị hàm số có một điểm cực tiểu.", "answer": true }
+      ],
+      "explain": "Ta có $f'(x) = 3x^2(x - 1)$. Đạo hàm $\\le 0$ trên $(-\\infty; 1)$ và $> 0$ trên $(1; +\\infty)$, chỉ đổi dấu một lần từ âm sang dương qua $x = 1$. Do đó **a, b, d Đúng** và **c Sai** (chỉ có 1 điểm cực trị là cực tiểu tại $x = 1$)."
+    },
+    {
+      "type": "tf",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P2 - Câu 2] Cho hàm số $y = \\dfrac{ax + 1}{bx - 2}$ $(1)$ với $a, b$ là các tham số.",
+      "statements": [
+        { "text": "Với $a = 1,\\; b = 2$ thì đồ thị hàm số $(1)$ có hai đường tiệm cận.", "answer": true },
+        { "text": "Điều kiện để đồ thị hàm số $(1)$ có tiệm cận là $2a + b \\ne 0$.", "answer": false },
+        { "text": "Khi đồ thị hàm số $(1)$ có tiệm cận thì tiệm cận đứng của nó là $y = \\dfrac{a}{b}$ và tiệm cận ngang của nó là $x = \\dfrac{2}{b}$.", "answer": false },
+        { "text": "Nếu đồ thị hàm số $(1)$ có tiệm cận đứng $x = 2$ và tiệm cận ngang $y = 3$ thì $a - 2b = 1$.", "answer": true }
+      ],
+      "explain": "**a) Đúng:** $y = \\dfrac{x+1}{2x-2}$ có TCĐ $x = 1$, TCN $y = \\dfrac{1}{2}$. **b) Sai:** Cần thêm điều kiện $b \\ne 0$ (nếu $b = 0$ thì thành hàm bậc nhất). **c) Sai:** Bị đảo ngược (TCĐ là $x = \\dfrac{2}{b}$, TCN là $y = \\dfrac{a}{b}$). **d) Đúng:** $\\dfrac{2}{b} = 2 \\Rightarrow b = 1$; $\\dfrac{a}{b} = 3 \\Rightarrow a = 3 \\Rightarrow a - 2b = 1$."
+    },
+    {
+      "type": "tf",
+      "topic": "Chương 2: Vectơ & Oxyz",
+      "question": "[P2 - Câu 3] Khung của một ngôi nhà trong không gian $Oxyz$ gồm hình hộp chữ nhật $OABC.DEFH$ với $A(6;0;0), C(0;4;0), D(0;0;4)$ và lăng trụ đứng $EMF.DNH$ với $M(6;2;6), N(0;2;6)$ (đỉnh $E$ nằm trên $A$, đỉnh $F$ nằm trên $B$). Xét tính đúng, sai của các mệnh đề sau:",
+      "statements": [
+        { "text": "Tọa độ của điểm $H$ là $(0; 4; 4)$.", "answer": true },
+        { "text": "Ta có $\\overrightarrow{ME} = (0; -2; -2)$.", "answer": true },
+        { "text": "Ta có $\\overrightarrow{MF} = (0; 2; -2)$.", "answer": true },
+        { "text": "$\\widehat{EMF} = 60^\\circ$.", "answer": false }
+      ],
+      "explain": "Từ hình hộp chữ nhật ta có $B(6;4;0), E(6;0;4), F(6;4;4), H(0;4;4)$ (**a Đúng**). Suy ra $\\overrightarrow{ME} = (0;-2;-2)$ (**b Đúng**) và $\\overrightarrow{MF} = (0;2;-2)$ (**c Đúng**). Tích vô hướng $\\overrightarrow{ME}\\cdot\\overrightarrow{MF} = 0 - 4 + 4 = 0 \\Rightarrow \\widehat{EMF} = 90^\\circ$ (**d Sai**)."
+    },
+    {
+      "type": "tf",
+      "topic": "Chương 3: Thống kê",
+      "question": "[P2 - Câu 4] Bảng số liệu ghép nhóm sau cho biết cân nặng của $42$ học sinh lớp 12C:<table style='text-align:center;font-weight:400;font-size:0.86rem;'><tr><th>Cân nặng (kg)</th><td>$[40{,}5;45{,}5)$</td><td>$[45{,}5;50{,}5)$</td><td>$[50{,}5;55{,}5)$</td><td>$[55{,}5;60{,}5)$</td><td>$[60{,}5;65{,}5)$</td><td>$[65{,}5;70{,}5)$</td></tr><tr><th>Số học sinh</th><td>10</td><td>7</td><td>16</td><td>4</td><td>2</td><td>3</td></tr></table>",
+      "statements": [
+        { "text": "Giá trị đại diện của nhóm $[40{,}5; 45{,}5)$ là $43$.", "answer": true },
+        { "text": "Số trung bình của mẫu số liệu ghép nhóm trên là $\\overline{x} = \\dfrac{1088}{21}$.", "answer": true },
+        { "text": "Phương sai của mẫu số liệu ghép nhóm trên là $s^2 \\approx 1{,}57$.", "answer": false },
+        { "text": "Độ lệch chuẩn của mẫu số liệu ghép nhóm trên là $s \\approx 7{,}06$.", "answer": true }
+      ],
+      "explain": "Các giá trị đại diện: $43; 48; 53; 58; 63; 68$ (**a Đúng**). Số trung bình $\\overline{x} = \\dfrac{1088}{21}$ (**b Đúng**). Phương sai $s^2 = \\dfrac{21950}{441} \\approx 49{,}77$ (**c Sai**). Độ lệch chuẩn $s = \\sqrt{s^2} \\approx 7{,}06$ (**d Đúng**)."
+    },
+    {
+      "type": "short",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P3 - Câu 1] Hàm số $y = (x + m)^3 + (x + n)^3 - x^3$ ($m, n$ là tham số) đồng biến trên $(-\\infty; +\\infty)$. Giá trị nhỏ nhất của biểu thức $P = 16(m^2 + n^2) - 8m - 8n$ bằng bao nhiêu?",
+      "answer": ["-1"],
+      "explain": "Ta có $y' = 3[x^2 + 2(m + n)x + m^2 + n^2] \\ge 0,\\; \\forall x \\in \\mathbb{R} \\Leftrightarrow \\Delta' = (m + n)^2 - (m^2 + n^2) = 2mn \\le 0 \\Leftrightarrow mn \\le 0$. Khi đó $P = 16(m + n)^2 - 8(m + n) - 32mn = [4(m + n) - 1]^2 - 32mn - 1 \\ge -1$. Vậy $\\min P = -1$."
+    },
+    {
+      "type": "short",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P3 - Câu 2] Số sản phẩm làm mỗi ngày sau $t$ ngày làm việc ($1 \\le t \\le 30,\\; t \\in \\mathbb{N}^*$) của một công nhân mới được mô hình hóa bởi $N(t) = 10(t - e^{kt}) + 5$. Biết sau $7$ ngày làm việc, người đó sản xuất được $55$ sản phẩm/ngày. Hỏi trong $30$ ngày liên tục, công nhân đó sản xuất tối đa bao nhiêu sản phẩm mỗi ngày (làm tròn đến hàng đơn vị)?",
+      "answer": ["137"],
+      "explain": "Từ $N(7) = 55 \\Rightarrow 10(7 - e^{7k}) + 5 = 55 \\Rightarrow e^{7k} = 2 \\Rightarrow e^{kt} = 2^{t/7}$. Ta có $N'(t) = 10 - \\dfrac{10\\ln 2}{7}\\cdot 2^{t/7} = 0 \\Leftrightarrow t = 7\\log_2\\left(\\dfrac{7}{\\ln 2}\\right) \\approx 23{,}4$. Vì $t \\in \\mathbb{N}^*$, so sánh $N(23) \\approx 137{,}48$ và $N(24) \\approx 137{,}33 \\Rightarrow$ tối đa là **137** sản phẩm."
+    },
+    {
+      "type": "short",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P3 - Câu 3] Cho hàm số $f(x) = \\dfrac{ax^2 + bx + c}{x - 1}$ có đồ thị $(C)$ và bảng biến thiên như sau:<table style='text-align:center;font-weight:400;font-size:0.88rem;'><tr><th>$x$</th><td>$-\\infty$</td><td></td><td>$-1$</td><td></td><td>$1$</td><td></td><td>$3$</td><td></td><td>$+\\infty$</td></tr><tr><th>$f'(x)$</th><td></td><td>$+$</td><td>$0$</td><td>$-$</td><td>$\\Vert$</td><td>$-$</td><td>$0$</td><td>$+$</td><td></td></tr><tr><th>$f(x)$</th><td>$-\\infty$</td><td>$\\nearrow$</td><td>$-1$</td><td>$\\searrow$</td><td>$-\\infty \\Vert +\\infty$</td><td>$\\searrow$</td><td>$7$</td><td>$\\nearrow$</td><td>$+\\infty$</td></tr></table>Đồ thị $(C)$ có đường tiệm cận xiên $y = mx + n$. Tính tổng $S = m + n$.",
+      "answer": ["3"],
+      "explain": "Từ $f(-1) = -1,\\; f(3) = 7,\\; f'(-1) = 0$ ta giải được $a = 1,\\; b = 1,\\; c = 2$. Khi đó $f(x) = \\dfrac{x^2 + x + 2}{x - 1} = x + 2 + \\dfrac{4}{x - 1}$. Tiệm cận xiên là $y = x + 2 \\Rightarrow m = 1,\\; n = 2 \\Rightarrow S = 3$."
+    },
+    {
+      "type": "short",
+      "topic": "Chương 2: Vectơ & Oxyz",
+      "question": "[P3 - Câu 4] Treo một vật nặng có trọng lượng $30\\text{ N}$ bởi ba sợi dây giống hệt nhau (lực căng bằng nhau), các sợi dây đôi một tạo với nhau góc $90^\\circ$. Độ lớn lực căng $\\overrightarrow{F_1}$ của mỗi sợi dây bằng bao nhiêu Niutơn (làm tròn đến hàng đơn vị)?",
+      "answer": ["17", "17n"],
+      "explain": "Ba vectơ lực căng $\\overrightarrow{F_1}, \\overrightarrow{F_2}, \\overrightarrow{F_3}$ đôi một vuông góc và có cùng độ lớn $F$. Cân bằng lực: $|\\overrightarrow{F_1} + \\overrightarrow{F_2} + \\overrightarrow{F_3}| = P = 30 \\Leftrightarrow \\sqrt{F^2 + F^2 + F^2} = 30 \\Leftrightarrow F\\sqrt{3} = 30 \\Leftrightarrow F = 10\\sqrt{3} \\approx 17\\text{ (N)}$."
+    },
+    {
+      "type": "short",
+      "topic": "Chương 2: Vectơ & Oxyz",
+      "question": "[P3 - Câu 5] Cho hình lập phương $ABCD.A'B'C'D'$ có cạnh $20\\text{ cm}$. Hai chú kiến vàng và đen xuất phát cùng lúc tại $A$ và $D$; kiến vàng đi thẳng từ $A$ đến $D'$ với vận tốc $2\\text{ cm/s}$, kiến đen đi thẳng từ $D$ đến $B$ với vận tốc $3\\text{ cm/s}$. Khoảng cách ngắn nhất giữa hai chú kiến là bao nhiêu cm (làm tròn đến hàng phần chục)?",
+      "answer": ["11.7", "11.7cm"],
+      "explain": "Chọn $Oxyz$ với $A(0;0;0), B(20;0;0), D(0;20;0), D'(0;20;20)$. Vận tốc kiến vàng $\\overrightarrow{v_1} = (0; \\sqrt{2}; \\sqrt{2})$, kiến đen $\\overrightarrow{v_2} = \\left(\\dfrac{3\\sqrt{2}}{2}; -\\dfrac{3\\sqrt{2}}{2}; 0\\right)$. Sau $t$ giây, vị trí $M(0; \\sqrt{2}t; \\sqrt{2}t)$ và $N\\left(\\dfrac{3\\sqrt{2}}{2}t; 20 - \\dfrac{3\\sqrt{2}}{2}t; 0\\right)$. Suy ra $MN^2(t) = 19t^2 - 100\\sqrt{2}t + 400$, đạt nhỏ nhất tại $t = \\dfrac{50\\sqrt{2}}{19}$ với $MN_{\\min} = \\sqrt{\\dfrac{2600}{19}} \\approx 11{,}7\\text{ cm}$."
+    },
+    {
+      "type": "short",
+      "topic": "Chương 3: Thống kê",
+      "question": "[P3 - Câu 6] Kiểm tra khối lượng (kg) của $35$ bao xi măng thu được bảng số liệu sau:<table style='text-align:center;font-weight:400;font-size:0.88rem;'><tr><th>Khối lượng (kg)</th><td>$[49{,}2;49{,}4)$</td><td>$[49{,}4;49{,}6)$</td><td>$[49{,}6;49{,}8)$</td><td>$[49{,}8;50{,}0)$</td><td>$[50{,}0;50{,}2)$</td></tr><tr><th>Số bao</th><td>5</td><td>9</td><td>10</td><td>7</td><td>4</td></tr></table>Tính khoảng tứ phân vị của mẫu số liệu (làm tròn đến hàng phần trăm).",
+      "answer": ["0.38", "0.38kg"],
+      "explain": "Cỡ mẫu $n = 35$. Ta có $\\dfrac{n}{4} = 8{,}75 \\in [49{,}4; 49{,}6) \\Rightarrow Q_1 = 49{,}4 + \\dfrac{8{,}75 - 5}{9}\\cdot 0{,}2 \\approx 49{,}483$; $\\dfrac{3n}{4} = 26{,}25 \\in [49{,}8; 50{,}0) \\Rightarrow Q_3 = 49{,}8 + \\dfrac{26{,}25 - 24}{7}\\cdot 0{,}2 \\approx 49{,}864$. Vậy $\\Delta_Q = Q_3 - Q_1 \\approx 0{,}38$."
+    }
+  ]
+}

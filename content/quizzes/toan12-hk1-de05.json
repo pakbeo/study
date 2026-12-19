@@ -1,0 +1,252 @@
+{
+  "title": "Toán 12 — Đề ôn tập HK1 (Đề số 5)",
+  "description": "22 câu theo cấu trúc mới (12 Trắc nghiệm, 4 Đúng/Sai, 6 Trả lời ngắn) bám sát SGK Kết nối tri thức, kèm bảng biến thiên và lời giải chi tiết.",
+  "questions": [
+    {
+      "type": "mcq",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P1 - Câu 1] Cho $f(x)$ là hàm số bậc ba có $f'(x) = 3(x + 2)(x - 3)$. Khẳng định nào dưới đây **sai**?",
+      "options": [
+        "Hàm số $f(x)$ có hai điểm cực trị.",
+        "Hàm số $f(x)$ đạt cực đại tại điểm $x_0 = -2$.",
+        "Hàm số $f(x)$ đạt cực tiểu tại điểm $x_0 = 3$.",
+        "Hàm số $f(x)$ đạt cực tiểu tại điểm $x_0 = -2$."
+      ],
+      "answer": 3,
+      "explain": "Giải $f'(x) = 0 \\Leftrightarrow x = -2$ hoặc $x = 3$. Vì $f'(x)$ đổi dấu từ $(+)$ sang $(-)$ qua $x = -2$ nên $x_0 = -2$ là điểm **cực đại**, không phải cực tiểu. Do đó **D sai**."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P1 - Câu 2] Hàm số nào dưới đây đơn điệu trên tập xác định của nó?",
+      "options": [
+        "$y = \\sqrt{x^3 + x - 5}$.",
+        "$y = \\dfrac{4x - 2}{x - 1}$.",
+        "$y = x^4 + x^3 + x + 11$.",
+        "$y = \\cot 2x$."
+      ],
+      "answer": 0,
+      "explain": "Hàm $y = \\sqrt{x^3 + x - 5}$ có tập xác định là một nửa khoảng liên tục $[a; +\\infty)$ (với $a^3 + a - 5 = 0$) và có $y' = \\dfrac{3x^2 + 1}{2\\sqrt{x^3 + x - 5}} > 0$ trên $(a; +\\infty)$ nên đồng biến trên toàn bộ tập xác định. Các hàm B, D bị gián đoạn; hàm C đổi dấu đạo hàm."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P1 - Câu 3] Tìm giá trị nhỏ nhất của hàm số $y = (x + 5)^{2024} - 10$.",
+      "options": [
+        "$-10$.",
+        "$10$.",
+        "$-5$.",
+        "$5$."
+      ],
+      "answer": 0,
+      "explain": "Vì $(x + 5)^{2024} \\ge 0,\\; \\forall x \\in \\mathbb{R}$ nên $y \\ge -10$ (dấu bằng xảy ra tại $x = -5$). Vậy $\\min y = -10$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P1 - Câu 4] Cho các hằng số $a, b, c, d, m$ khác $0$ thỏa mãn $ad - bc \\ne 0$. Đồ thị hàm số $y = ax + b + \\dfrac{m}{cx + d}$ có đường tiệm cận xiên là",
+      "options": [
+        "$y = cx + d$.",
+        "$y = a + bx$.",
+        "$y = c + dx$.",
+        "$y = ax + b$."
+      ],
+      "answer": 3,
+      "explain": "Ta có $\\lim\\limits_{x \\to \\pm\\infty}[y - (ax + b)] = \\lim\\limits_{x \\to \\pm\\infty} \\dfrac{m}{cx + d} = 0$, nên tiệm cận xiên là **$y = ax + b$**."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P1 - Câu 5] Đồ thị hàm số $y = \\dfrac{x^2 - x - 6}{x - 1}$ cắt trục tung $Oy$ tại điểm có tung độ bằng",
+      "options": [
+        "$-6$.",
+        "$6$.",
+        "$3$.",
+        "$-2$."
+      ],
+      "answer": 1,
+      "explain": "Cho $x = 0 \\Rightarrow y = \\dfrac{-6}{-1} = 6$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P1 - Câu 6] Hồ nuôi tôm giống của một anh nông dân chứa $30$ khối nước, cứ mỗi giờ máy bơm sẽ bơm thêm vào hồ $4$ khối nước, đồng thời anh ta cũng thêm vào $3\\text{ kg}$ bột xử lí nước. Nồng độ (kg/khối) của bột xử lí nước trong hồ không bao giờ vượt qua một mức giới hạn. Mức giới hạn nhỏ nhất như vậy là",
+      "options": [
+        "$12\\text{ kg/khối}$.",
+        "$1{,}33\\text{ kg/khối}$.",
+        "$0{,}75\\text{ kg/khối}$.",
+        "$0{,}5\\text{ kg/khối}$."
+      ],
+      "answer": 2,
+      "explain": "Nồng độ sau $t$ giờ là $f(t) = \\dfrac{3t}{4t + 30}$ ($t \\ge 0$). Hàm $f(t)$ đồng biến trên $[0; +\\infty)$ và có $\\lim\\limits_{t\\to+\\infty} f(t) = \\dfrac{3}{4} = 0{,}75$. Do đó $f(t) < 0{,}75$ với mọi $t \\ge 0$ và tiến dần tới **$0{,}75\\text{ kg/khối}$**."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 2: Vectơ & Oxyz",
+      "question": "[P1 - Câu 7] Cho hình hộp $ABCD.EFGH$, các vectơ khác vectơ $\\overrightarrow{0}$ cùng hướng với $\\overrightarrow{AD}$ là",
+      "options": [
+        "$\\overrightarrow{EF},\\; \\overrightarrow{FG},\\; \\overrightarrow{BA}$.",
+        "$\\overrightarrow{EH},\\; \\overrightarrow{FG},\\; \\overrightarrow{BC}$.",
+        "$\\overrightarrow{EH},\\; \\overrightarrow{FG},\\; \\overrightarrow{BD}$.",
+        "$\\overrightarrow{HE},\\; \\overrightarrow{FG},\\; \\overrightarrow{CB}$."
+      ],
+      "answer": 1,
+      "explain": "Trong hình hộp $ABCD.EFGH$, các cạnh song song và cùng chiều với $\\overrightarrow{AD}$ là **$\\overrightarrow{EH},\\; \\overrightarrow{FG},\\; \\overrightarrow{BC}$**."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 2: Vectơ & Oxyz",
+      "question": "[P1 - Câu 8] Cho hình lập phương $ABCD.EFGH$ có độ dài cạnh $4a$. Độ dài của vectơ $\\overrightarrow{x} = \\overrightarrow{EF} + \\overrightarrow{EH}$ bằng",
+      "options": [
+        "$4\\sqrt{3}a$.",
+        "$8a$.",
+        "$24a$.",
+        "$4\\sqrt{2}a$."
+      ],
+      "answer": 3,
+      "explain": "Theo quy tắc hình bình hành, $\\overrightarrow{x} = \\overrightarrow{EF} + \\overrightarrow{EH} = \\overrightarrow{EG}$. Vì $EFGH$ là hình vuông cạnh $4a$ nên $|\\overrightarrow{x}| = EG = 4\\sqrt{2}a$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 2: Vectơ & Oxyz",
+      "question": "[P1 - Câu 9] Trong không gian $Oxyz$, cho điểm $A$ thỏa mãn $\\overrightarrow{OA} = 2\\overrightarrow{i} + \\overrightarrow{j}$, với $\\overrightarrow{i}, \\overrightarrow{j}$ là hai vectơ đơn vị trên hai trục $Ox, Oy$. Tọa độ điểm $A$ là",
+      "options": [
+        "$A(2; 1; 0)$.",
+        "$A(0; 2; 1)$.",
+        "$A(0; 1; 1)$.",
+        "$A(1; 1; 1)$."
+      ],
+      "answer": 0,
+      "explain": "Vì $\\overrightarrow{OA} = 2\\overrightarrow{i} + 1\\overrightarrow{j} + 0\\overrightarrow{k}$ nên **$A(2; 1; 0)$**."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 2: Vectơ & Oxyz",
+      "question": "[P1 - Câu 10] Trong không gian $Oxyz$, cho hai điểm $A(1; 2; 0),\\; B(-1; 3; 5)$. Gọi $I(a; b; c)$ là điểm thỏa mãn $\\overrightarrow{IA} + 3\\overrightarrow{IB} = \\overrightarrow{0}$. Khi đó, giá trị của biểu thức $a + 2b + 2c$ bằng",
+      "options": [
+        "$\\dfrac{25}{2}$.",
+        "$-\\dfrac{25}{2}$.",
+        "$50$.",
+        "$\\dfrac{27}{2}$."
+      ],
+      "answer": 0,
+      "explain": "Từ $\\overrightarrow{IA} + 3\\overrightarrow{IB} = \\overrightarrow{0} \\Rightarrow I = \\dfrac{A + 3B}{4} = \\left(-\\dfrac{1}{2}; \\dfrac{11}{4}; \\dfrac{15}{4}\\right)$. Suy ra $a + 2b + 2c = -\\dfrac{1}{2} + \\dfrac{11}{2} + \\dfrac{15}{2} = \\dfrac{25}{2}$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 3: Thống kê",
+      "question": "[P1 - Câu 11] Mệnh đề nào sau đây **sai** khi nói về khoảng tứ phân vị của mẫu số liệu ghép nhóm?",
+      "options": [
+        "Là giá trị xấp xỉ cho khoảng tứ phân vị của mẫu số liệu gốc.",
+        "Ít bị ảnh hưởng bởi các giá trị bất thường trong mẫu số liệu.",
+        "Có thể nhận giá trị âm.",
+        "Là hiệu số giữa tứ phân vị thứ ba $Q_3$ và tứ phân vị thứ nhất $Q_1$ của mẫu số liệu ghép nhóm đó."
+      ],
+      "answer": 2,
+      "explain": "Vì $Q_3 \\ge Q_1$ nên khoảng tứ phân vị $\\Delta_Q = Q_3 - Q_1$ luôn **không âm**, không thể nhận giá trị âm. Do đó **C sai**."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 3: Thống kê",
+      "question": "[P1 - Câu 12] Độ dày (mm) của một số chi tiết máy được thống kê trong bảng sau:<table style='text-align:center;font-weight:400;font-size:0.9rem;'><tr><th>Độ dày (mm)</th><td>$[18;19)$</td><td>$[19;20)$</td><td>$[20;21)$</td><td>$[21;22)$</td><td>$[22;23)$</td></tr><tr><th>Tần số</th><td>3</td><td>7</td><td>23</td><td>25</td><td>2</td></tr></table>Nhận xét nào sau đây **sai**?",
+      "options": [
+        "Độ lệch chuẩn của mẫu lớn hơn $2$.",
+        "Số trung bình của mẫu số liệu gần bằng $20{,}77$.",
+        "Độ dày của chi tiết máy không bị sai lệch nhiều.",
+        "Cỡ mẫu của mẫu số liệu là $60$."
+      ],
+      "answer": 0,
+      "explain": "Cỡ mẫu $n = 60$. Số trung bình $\\overline{x} = \\dfrac{623}{30} \\approx 20{,}77$; phương sai $s^2 = \\dfrac{179}{225} \\Rightarrow$ độ lệch chuẩn $s = \\dfrac{\\sqrt{179}}{15} \\approx 0{,}89 < 2$. Vậy nhận xét **A sai**."
+    },
+    {
+      "type": "tf",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P2 - Câu 1] Cho hàm số $f(x) = 2\\cos x + x$.",
+      "statements": [
+        { "text": "$f'(x) = -2\\sin x + 1$.", "answer": true },
+        { "text": "$f'(x) = 0 \\Leftrightarrow x = \\pm\\dfrac{\\pi}{6} + k2\\pi\\; (k \\in \\mathbb{Z})$.", "answer": false },
+        { "text": "Trên đoạn $[0; \\pi]$, phương trình $f'(x) = 0$ có đúng $2$ nghiệm phân biệt.", "answer": true },
+        { "text": "Giá trị lớn nhất của hàm số $f(x)$ trên đoạn $[0; \\pi]$ là $\\sqrt{3} + \\dfrac{\\pi}{6}$.", "answer": true }
+      ],
+      "explain": "**a) Đúng.** **b) Sai:** $\\sin x = \\dfrac{1}{2} \\Leftrightarrow x = \\dfrac{\\pi}{6} + k2\\pi$ hoặc $x = \\dfrac{5\\pi}{6} + k2\\pi$. **c) Đúng:** Trên $[0; \\pi]$ có 2 nghiệm là $\\dfrac{\\pi}{6}$ và $\\dfrac{5\\pi}{6}$. **d) Đúng:** So sánh $f(0) = 2$, $f\\left(\\dfrac{\\pi}{6}\\right) = \\sqrt{3} + \\dfrac{\\pi}{6} \\approx 2{,}26$, $f\\left(\\dfrac{5\\pi}{6}\\right) = -\\sqrt{3} + \\dfrac{5\\pi}{6} \\approx 0{,}89$, $f(\\pi) = \\pi - 2 \\approx 1{,}14 \\Rightarrow \\max = \\sqrt{3} + \\dfrac{\\pi}{6}$."
+    },
+    {
+      "type": "tf",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P2 - Câu 2] Cho hàm số $y = f(x)$ có bảng biến thiên như sau:<table style='text-align:center;font-weight:400;font-size:0.9rem;'><tr><th>$x$</th><td>$-\\infty$</td><td></td><td>$0$</td><td></td><td>$2$</td><td></td><td>$+\\infty$</td></tr><tr><th>$y'$</th><td></td><td>$-$</td><td>$\\Vert$</td><td>$-$</td><td>$0$</td><td>$+$</td><td></td></tr><tr><th>$y$</th><td>$2$</td><td>$\\searrow$</td><td>$-\\infty \\Vert +\\infty$</td><td>$\\searrow$</td><td>$2$</td><td>$\\nearrow$</td><td>$+\\infty$</td></tr></table>Xét tính đúng, sai của các khẳng định sau:",
+      "statements": [
+        { "text": "$f(-5) < f(4)$.", "answer": true },
+        { "text": "Hàm số có giá trị nhỏ nhất bằng $2$.", "answer": false },
+        { "text": "Đồ thị hàm số có tiệm cận đứng $x = 0$.", "answer": true },
+        { "text": "Đồ thị hàm số không có tiệm cận ngang.", "answer": false }
+      ],
+      "explain": "**a) Đúng:** Từ bảng biến thiên ta có $f(-5) < 2$ và $f(4) > 2 \\Rightarrow f(-5) < f(4)$. **b) Sai:** Vì $\\lim\\limits_{x\\to 0^-} y = -\\infty$ nên hàm số không có giá trị nhỏ nhất. **c) Đúng.** **d) Sai:** Vì $\\lim\\limits_{x\\to -\\infty} y = 2$ nên đồ thị có tiệm cận ngang $y = 2$."
+    },
+    {
+      "type": "tf",
+      "topic": "Chương 2: Vectơ & Oxyz",
+      "question": "[P2 - Câu 3] Trong không gian, cho tứ diện $ABCD$. Trên cạnh $AD$ và $BC$ lần lượt lấy các điểm $M, N$ sao cho $AM = 3MD$ và $BN = 3NC$. Gọi $P, Q$ lần lượt là trung điểm của $AD$ và $BC$.",
+      "statements": [
+        { "text": "$\\overrightarrow{PQ} = \\overrightarrow{AC} + \\overrightarrow{DB}$.", "answer": false },
+        { "text": "$\\overrightarrow{MN} = \\overrightarrow{MA} + \\overrightarrow{AC} + \\overrightarrow{CN}$.", "answer": true },
+        { "text": "$\\overrightarrow{MN} = \\overrightarrow{MD} + \\overrightarrow{DB} + \\overrightarrow{BN}$.", "answer": true },
+        { "text": "$4\\overrightarrow{MN} = 3\\overrightarrow{AB} + \\overrightarrow{DC}$.", "answer": false }
+      ],
+      "explain": "**a) Sai:** Đúng phải là $2\\overrightarrow{PQ} = \\overrightarrow{AC} + \\overrightarrow{DB}$. **b) Đúng** (quy tắc nối đuôi). **c) Đúng** (quy tắc nối đuôi). **d) Sai:** Từ $\\overrightarrow{MA} + 3\\overrightarrow{MD} = \\overrightarrow{0}$ và $\\overrightarrow{BN} + 3\\overrightarrow{CN} = \\overrightarrow{0}$, cộng $\\overrightarrow{MN} = \\overrightarrow{MA} + \\overrightarrow{AB} + \\overrightarrow{BN}$ với $3\\overrightarrow{MN} = 3\\overrightarrow{MD} + 3\\overrightarrow{DC} + 3\\overrightarrow{CN}$ ta được $4\\overrightarrow{MN} = \\overrightarrow{AB} + 3\\overrightarrow{DC}$."
+    },
+    {
+      "type": "tf",
+      "topic": "Chương 3: Thống kê",
+      "question": "[P2 - Câu 4] Cho bảng số liệu ghép nhóm về điểm thi và số người dự thi như dưới đây (các kết quả làm tròn đến hàng phần trăm):<table style='text-align:center;font-weight:400;font-size:0.88rem;'><tr><th>Điểm thi</th><td>$[2;4{,}5)$</td><td>$[4{,}5;7)$</td><td>$[7;9{,}5)$</td><td>$[9{,}5;12)$</td><td>$[12;14{,}5)$</td><td>$[14{,}5;17)$</td></tr><tr><th>Số người</th><td>11</td><td>1</td><td>6</td><td>10</td><td>8</td><td>11</td></tr></table>",
+      "statements": [
+        { "text": "Khoảng biến thiên của mẫu số liệu là $16$.", "answer": false },
+        { "text": "Tứ phân vị thứ nhất bằng $6{,}38$.", "answer": true },
+        { "text": "Tứ phân vị thứ ba bằng $8{,}38$.", "answer": false },
+        { "text": "Khoảng tứ phân vị bằng $7{,}89$.", "answer": true }
+      ],
+      "explain": "Cỡ mẫu $n = 47$, tần số tích lũy: $11; 12; 18; 28; 36; 47$. **a) Sai:** $R = 17 - 2 = 15$. **b) Đúng:** $\\dfrac{n}{4} = 11{,}75 \\in [4{,}5; 7) \\Rightarrow Q_1 = 4{,}5 + \\dfrac{11{,}75 - 11}{1}\\cdot 2{,}5 = \\dfrac{51}{8} \\approx 6{,}38$. **c) Sai:** $\\dfrac{3n}{4} = 35{,}25 \\in [12; 14{,}5) \\Rightarrow Q_3 = 12 + \\dfrac{35{,}25 - 28}{8}\\cdot 2{,}5 = \\dfrac{913}{64} \\approx 14{,}27$. **d) Đúng:** $\\Delta_Q = \\dfrac{913}{64} - \\dfrac{51}{8} = \\dfrac{505}{64} \\approx 7{,}89$."
+    },
+    {
+      "type": "short",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P3 - Câu 1] Có bao nhiêu giá trị nguyên của tham số $m$ thuộc $[-2024; 2024]$ để hàm số $y = \\dfrac{\\sin x + m}{\\sin x - 1}$ nghịch biến trên khoảng $\\left(\\dfrac{\\pi}{2}; \\pi\\right)$?",
+      "answer": ["2023"],
+      "explain": "Đặt $t = \\sin x$. Khi $x \\in \\left(\\dfrac{\\pi}{2}; \\pi\\right)$ thì $t$ nghịch biến và $t \\in (0; 1)$. Để hàm số nghịch biến trên $\\left(\\dfrac{\\pi}{2}; \\pi\\right)$, hàm $y(t) = \\dfrac{t + m}{t - 1}$ phải **đồng biến** trên $(0; 1) \\Leftrightarrow y'(t) = \\dfrac{-1 - m}{(t - 1)^2} > 0 \\Leftrightarrow m < -1$. Với $m \\in \\mathbb{Z} \\cap [-2024; 2024]$, ta có $m \\in \\{-2024; -2023; \\dots; -2\\}$, gồm **2023** giá trị."
+    },
+    {
+      "type": "short",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P3 - Câu 2] Một doanh nghiệp vận tải muốn đóng các thùng gỗ hình hộp chữ nhật không nắp có thể tích $1\\text{ m}^3$, chiều dài đáy gấp $1{,}5$ lần chiều rộng đáy. Biết chi phí vật liệu làm mặt đáy là $240000\\text{ đồng/m}^2$ và chi phí làm mặt bên là $180000\\text{ đồng/m}^2$. Hỏi với $200$ triệu đồng, doanh nghiệp có thể sản xuất tối đa bao nhiêu thùng gỗ?",
+      "answer": ["209", "209thùng"],
+      "explain": "Gọi chiều rộng đáy là $x > 0$ (m) $\\Rightarrow$ chiều dài $1{,}5x$, chiều cao $h = \\dfrac{1}{1{,}5x^2} = \\dfrac{2}{3x^2}$. Diện tích đáy $1{,}5x^2$, diện tích xung quanh $5xh = \\dfrac{10}{3x}$. Chi phí 1 thùng: $C(x) = 240000\\cdot 1{,}5x^2 + 180000\\cdot\\dfrac{10}{3x} = 360000x^2 + \\dfrac{600000}{x}$. Giải $C'(x) = 720000x - \\dfrac{600000}{x^2} = 0 \\Leftrightarrow x = \\sqrt[3]{\\dfrac{5}{6}} \\Rightarrow C_{\\min} \\approx 956392{,}7\\text{ đồng}$. Số thùng tối đa là $\\left\\lfloor\\dfrac{200000000}{956392{,}7}\\right\\rfloor = 209$."
+    },
+    {
+      "type": "short",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P3 - Câu 3] Cho hàm số $y = \\dfrac{2x - 1}{x + 1}$ có đồ thị $(C)$ và $I$ là giao điểm của hai đường tiệm cận. Giả sử $M(x_0; y_0)$ là điểm trên $(C)$ có hoành độ dương sao cho tiếp tuyến tại $M$ với $(C)$ cắt tiệm cận đứng và tiệm cận ngang lần lượt tại $A, B$ thỏa mãn $IA^2 + IB^2 = 40$. Tính giá trị của biểu thức $P = x_0^2 + y_0^2 + x_0 y_0$.",
+      "answer": ["7"],
+      "explain": "Giao điểm hai tiệm cận là $I(-1; 2)$. Tiếp tuyến tại $M\\left(x_0; \\dfrac{2x_0 - 1}{x_0 + 1}\\right)$ cắt TCĐ $x = -1$ tại $A\\left(-1; \\dfrac{2x_0 - 4}{x_0 + 1}\\right)$ và TCN $y = 2$ tại $B(2x_0 + 1; 2)$. Suy ra $IA = \\dfrac{6}{x_0 + 1},\\; IB = 2(x_0 + 1)$. Ta có $\\dfrac{36}{(x_0 + 1)^2} + 4(x_0 + 1)^2 = 40 \\Leftrightarrow (x_0 + 1)^2 \\in \\{1; 9\\}$. Vì $x_0 > 0$ nên $x_0 + 1 = 3 \\Rightarrow x_0 = 2,\\; y_0 = 1$. Vậy $P = 2^2 + 1^2 + 2\\cdot 1 = 7$."
+    },
+    {
+      "type": "short",
+      "topic": "Chương 2: Vectơ & Oxyz",
+      "question": "[P3 - Câu 4] Cho hình lập phương $ABCD.A'B'C'D'$ có cạnh bằng $a$. Gọi $I$ là tâm của mặt bên $ADD'A'$ và $K$ là trung điểm của cạnh $CC'$. Biết $\\overrightarrow{IB}\\cdot\\overrightarrow{AK} = na^2$ ($n$ là số thực). Giá trị của $n$ bằng bao nhiêu?",
+      "answer": ["0.25"],
+      "explain": "Ta có $\\overrightarrow{IB} = \\overrightarrow{AB} - \\dfrac{1}{2}\\overrightarrow{AD} - \\dfrac{1}{2}\\overrightarrow{AA'}$ và $\\overrightarrow{AK} = \\overrightarrow{AB} + \\overrightarrow{AD} + \\dfrac{1}{2}\\overrightarrow{AA'}$. Do ba vectơ cạnh đôi một vuông góc và có độ dài $a$ nên $\\overrightarrow{IB}\\cdot\\overrightarrow{AK} = a^2 - \\dfrac{1}{2}a^2 - \\dfrac{1}{4}a^2 = \\dfrac{1}{4}a^2 = 0{,}25a^2 \\Rightarrow n = 0{,}25$."
+    },
+    {
+      "type": "short",
+      "topic": "Chương 2: Vectơ & Oxyz",
+      "question": "[P3 - Câu 5] Trong không gian $Oxyz$, cho ba điểm $N(-5; 8; -3),\\; H(-7; 11; -4),\\; B(-5; 5; -1)$. Điểm $C(a; b; c) \\in (Oxy)$ sao cho $T = CN^2 + CH^2 + CB^2$ đạt giá trị nhỏ nhất. Tính $a + b + c$ (làm tròn kết quả đến hàng phần mười).",
+      "answer": ["2.3"],
+      "explain": "Gọi $G$ là trọng tâm $\\triangle NHB \\Rightarrow G\\left(-\\dfrac{17}{3}; 8; -\\dfrac{8}{3}\\right)$. Ta có $T = 3CG^2 + GN^2 + GH^2 + GB^2$, nên $T$ nhỏ nhất khi $C$ là hình chiếu vuông góc của $G$ lên $(Oxy)$, tức $C\\left(-\\dfrac{17}{3}; 8; 0\\right)$. Suy ra $a + b + c = -\\dfrac{17}{3} + 8 + 0 = \\dfrac{7}{3} \\approx 2{,}3$."
+    },
+    {
+      "type": "short",
+      "topic": "Chương 3: Thống kê",
+      "question": "[P3 - Câu 6] Kiểm tra khối lượng của $30$ bao xi măng (đơn vị: kg) thu được kết quả:<table style='text-align:center;font-weight:400;font-size:0.86rem;'><tr><td>49,5</td><td>51,1</td><td>50,8</td><td>50,2</td><td>48,7</td><td>49,6</td><td>51,3</td><td>51,4</td><td>50,1</td><td>50,5</td></tr><tr><td>48,9</td><td>49,3</td><td>50,7</td><td>48,8</td><td>49,8</td><td>48,8</td><td>51,2</td><td>50,4</td><td>50,0</td><td>51,2</td></tr><tr><td>51,4</td><td>48,7</td><td>51,2</td><td>50,6</td><td>50,9</td><td>49,2</td><td>50,7</td><td>51,1</td><td>48,6</td><td>49,6</td></tr></table>Ghép các số liệu trên thành sáu nhóm $[48{,}5;49), [49;49{,}5), [49{,}5;50), [50;50{,}5), [50{,}5;51), [51;51{,}5)$. Tính độ lệch chuẩn của mẫu số liệu ghép nhóm (làm tròn kết quả đến hàng phần trăm).",
+      "answer": ["0.93", "0.93kg"],
+      "explain": "Tần số $6$ nhóm lần lượt là $6;\\; 2;\\; 4;\\; 4;\\; 6;\\; 8$ với giá trị đại diện $48{,}75;\\; 49{,}25;\\; 49{,}75;\\; 50{,}25;\\; 50{,}75;\\; 51{,}25$. Số trung bình $\\overline{x} = \\dfrac{3011}{60}$, phương sai $s^2 = \\dfrac{194}{225} \\Rightarrow$ độ lệch chuẩn $s = \\dfrac{\\sqrt{194}}{15} \\approx 0{,}93$."
+    }
+  ]
+}

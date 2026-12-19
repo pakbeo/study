@@ -1,0 +1,252 @@
+{
+  "title": "Toán 12 — Đề ôn tập HK1 (Đề số 4)",
+  "description": "22 câu theo cấu trúc mới (12 Trắc nghiệm, 4 Đúng/Sai, 6 Trả lời ngắn) bám sát SGK Kết nối tri thức, kèm đồ thị, bảng biến thiên và lời giải chi tiết.",
+  "questions": [
+    {
+      "type": "mcq",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P1 - Câu 1] Một hồ nước đang bị ô nhiễm và nồng độ chất gây ô nhiễm trong nước được mô tả bởi hàm số $C(t) = -t^2 + 10t + 20$, trong đó $C$ là nồng độ chất ô nhiễm (mg/l) và $t$ là thời gian tính bằng tháng kể từ khi phát hiện ô nhiễm ($0 \\le t \\le 10$). Trong khoảng thời gian nào nồng độ chất ô nhiễm trong hồ đang giảm?",
+      "options": [
+        "$t \\in (0; 5)$.",
+        "$t \\in (5; 10)$.",
+        "$t \\in (0; 10)$.",
+        "$t \\in (0; 4)$."
+      ],
+      "answer": 1,
+      "explain": "Ta có $C'(t) = -2t + 10$. Giải $C'(t) < 0 \\Leftrightarrow t > 5$. Kết hợp $0 \\le t \\le 10$, nồng độ chất ô nhiễm giảm trên khoảng **$t \\in (5; 10)$**."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P1 - Câu 2] Biết $M(-1; 4)$ và $N(1; 0)$ là các điểm cực trị của đồ thị hàm số bậc ba $y = f(x)$. Giá trị của hàm số tại $x = -2$ là",
+      "options": [
+        "$-6$.",
+        "$1$.",
+        "$4$.",
+        "$0$."
+      ],
+      "answer": 3,
+      "explain": "Đặt $f(x) = ax^3 + bx^2 + cx + d$ ($a \\ne 0$). Từ hệ $\\begin{cases} f(-1) = 4,\\; f(1) = 0 \\\\ f'(-1) = 0,\\; f'(1) = 0 \\end{cases}$ ta giải được $a = 1, b = 0, c = -3, d = 2 \\Rightarrow f(x) = x^3 - 3x + 2$. Do đó $f(-2) = (-2)^3 - 3(-2) + 2 = 0$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P1 - Câu 3] Cho bảng biến thiên của hàm số $y = f(x)$ như dưới đây:<table style='text-align:center;font-weight:400;font-size:0.9rem;'><tr><th>$x$</th><td>$-\\infty$</td><td></td><td>$-2$</td><td></td><td>$0$</td><td></td><td>$3$</td><td></td><td>$+\\infty$</td></tr><tr><th>$y$</th><td>$-\\infty$</td><td>$\\nearrow$</td><td>$1$</td><td>$\\nearrow$</td><td>$2$</td><td>$\\searrow$</td><td>$-1$</td><td>$\\nearrow$</td><td>$+\\infty$</td></tr></table>Gọi $M = \\max_{[-2; 3]} y$ và $m = \\min_{[-2; 3]} y$. Tìm giá trị của $M$ và $m$.",
+      "options": [
+        "$M = 3,\\; m = -2$.",
+        "$M = 0,\\; m = 3$.",
+        "$M = 2,\\; m = -1$.",
+        "$M = 1,\\; m = -1$."
+      ],
+      "answer": 2,
+      "explain": "Trên đoạn $[-2; 3]$, hàm số đồng biến trên $(-2; 0)$ từ $1$ lên $2$ và nghịch biến trên $(0; 3)$ từ $2$ xuống $-1$. Vậy **$M = f(0) = 2$** và **$m = f(3) = -1$**."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P1 - Câu 4] Cho hàm số $y = f(x)$ có đồ thị $(C)$ với $\\lim\\limits_{x \\to +\\infty} f(x) = 2$ và $\\lim\\limits_{x \\to -\\infty} f(x) = -2$. Khẳng định nào sau đây là đúng?",
+      "options": [
+        "Đồ thị $(C)$ không có tiệm cận ngang.",
+        "Đồ thị $(C)$ có hai tiệm cận đứng là $x = 2$ và $x = -2$.",
+        "Đồ thị $(C)$ có hai tiệm cận ngang là $y = 2$ và $y = -2$.",
+        "Đồ thị $(C)$ chỉ có một tiệm cận ngang là $y = 2$."
+      ],
+      "answer": 2,
+      "explain": "Theo định nghĩa, vì $\\lim\\limits_{x \\to +\\infty} f(x) = 2$ và $\\lim\\limits_{x \\to -\\infty} f(x) = -2$ nên đồ thị $(C)$ có **hai đường tiệm cận ngang** là $y = 2$ và $y = -2$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P1 - Câu 5] Cho bảng biến thiên bên dưới:<table style='text-align:center;font-weight:400;font-size:0.9rem;'><tr><th>$x$</th><td>$-\\infty$</td><td></td><td>$-1$</td><td></td><td>$1$</td><td></td><td>$+\\infty$</td></tr><tr><th>$y'$</th><td></td><td>$+$</td><td>$0$</td><td>$-$</td><td>$0$</td><td>$+$</td><td></td></tr><tr><th>$y$</th><td>$-\\infty$</td><td>$\\nearrow$</td><td>$2$</td><td>$\\searrow$</td><td>$-2$</td><td>$\\nearrow$</td><td>$+\\infty$</td></tr></table>Tìm hàm số thỏa mãn bảng biến thiên đã cho.",
+      "options": [
+        "$y = -x^3 + 3x$.",
+        "$y = -x^3 - 3x^2 + 1$.",
+        "$y = x^3 - 3x$.",
+        "$y = x^3 - 3x^2 - 1$."
+      ],
+      "answer": 2,
+      "explain": "Vì $\\lim\\limits_{x\\to+\\infty} y = +\\infty$ nên hệ số $a > 0$ (loại A, B). Với $y = x^3 - 3x$, ta có $y' = 3x^2 - 3 = 0 \\Leftrightarrow x = \\pm 1$ và $y(-1) = 2,\\; y(1) = -2$, khớp hoàn toàn với bảng biến thiên."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P1 - Câu 6] Cho hàm số $y = ax + b - \\dfrac{r}{x}$ ($abr \\ne 0$) có đồ thị $(C)$ như hình vẽ sau:<div style='margin:12px 0;text-align:center;'><svg viewBox='0 0 260 220' style='max-width:250px;width:100%;height:auto;background:#ffffff;border-radius:10px;border:1px solid #cbd5e1;padding:6px;' xmlns='http://www.w3.org/2000/svg'><defs><marker id='ax46' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M0 0 L10 5 L0 10 z' fill='#0f172a'/></marker></defs><line x1='15' y1='105' x2='248' y2='105' stroke='#0f172a' stroke-width='1.5' marker-end='url(#ax46)'/><line x1='125' y1='212' x2='125' y2='14' stroke='#0f172a' stroke-width='1.5' marker-end='url(#ax46)'/><line x1='24' y1='210' x2='240' y2='36' stroke='#475569' stroke-width='1.4' stroke-dasharray='5,4'/><path d='M24 202 C75 162, 102 125, 110 85 C114 62, 116 38, 118 18' fill='none' stroke='#0f172a' stroke-width='2'/><path d='M134 205 C138 165, 148 135, 165 110 C185 82, 212 64, 240 42' fill='none' stroke='#0f172a' stroke-width='2'/><text x='238' y='121' font-family='serif' font-style='italic' font-size='14' fill='#0f172a'>x</text><text x='110' y='24' font-family='serif' font-style='italic' font-size='14' fill='#0f172a'>y</text><text x='132' y='120' font-family='serif' font-style='italic' font-size='13' fill='#0f172a'>O</text></svg></div>Các hệ số $a, b, r$ phải thoả mãn điều kiện nào dưới đây?",
+      "options": [
+        "$a > 0,\\; b < 0,\\; r > 0$.",
+        "$a > 0,\\; b > 0,\\; r < 0$.",
+        "$a < 0,\\; b > 0,\\; r > 0$.",
+        "$a > 0,\\; b > 0,\\; r > 0$."
+      ],
+      "answer": 0,
+      "explain": "Tiệm cận xiên $y = ax + b$ đi lên nên $a > 0$ và cắt trục $Oy$ tại $(0; b)$ nằm phía dưới gốc $O$ nên $b < 0$. Đồ thị đồng biến trên từng khoảng xác định (không có cực trị) nên $y' = a + \\dfrac{r}{x^2} > 0$ với mọi $x \\ne 0 \\Rightarrow r > 0$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 2: Vectơ & Oxyz",
+      "question": "[P1 - Câu 7] Nếu một vật có khối lượng $m$ (kg) thì lực hấp dẫn $\\overrightarrow{P}$ của Trái Đất tác dụng lên vật được xác định theo công thức $\\overrightarrow{P} = m\\overrightarrow{g}$, trong đó gia tốc rơi tự do có độ lớn $g = 9{,}8\\text{ m/s}^2$. Tính độ lớn của lực hấp dẫn của Trái Đất tác dụng lên một quả táo có khối lượng $102\\text{ gam}$.",
+      "options": [
+        "$0{,}9996\\text{ N}$.",
+        "$0{,}5996\\text{ N}$.",
+        "$0{,}9196\\text{ N}$.",
+        "$0{,}8996\\text{ N}$."
+      ],
+      "answer": 0,
+      "explain": "Đổi $m = 102\\text{ g} = 0{,}102\\text{ kg}$. Độ lớn lực hấp dẫn là $P = m \\cdot g = 0{,}102 \\cdot 9{,}8 = 0{,}9996\\text{ (N)}$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 2: Vectơ & Oxyz",
+      "question": "[P1 - Câu 8] Cho hình lập phương $ABCD.A'B'C'D'$. Tìm mệnh đề **sai**.",
+      "options": [
+        "$(\\overrightarrow{A'A}; \\overrightarrow{CB'}) = 45^\\circ$.",
+        "$(\\overrightarrow{AD}; \\overrightarrow{A'B'}) = 90^\\circ$.",
+        "$(\\overrightarrow{AB}; \\overrightarrow{A'C'}) = 45^\\circ$.",
+        "$(\\overrightarrow{AC}; \\overrightarrow{B'D'}) = 90^\\circ$."
+      ],
+      "answer": 0,
+      "explain": "Ta có $\\overrightarrow{A'A} = \\overrightarrow{B'B}$, nên $(\\overrightarrow{A'A}; \\overrightarrow{CB'}) = (\\overrightarrow{B'B}; \\overrightarrow{CB'}) = 180^\\circ - \\widehat{BB'C} = 180^\\circ - 45^\\circ = 135^\\circ \\ne 45^\\circ$. Do đó **A sai**."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 2: Vectơ & Oxyz",
+      "question": "[P1 - Câu 9] Trong không gian với hệ trục tọa độ $Oxyz$, cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình thoi cạnh bằng $5$. Giao điểm của hai đường chéo $AC$ và $BD$ trùng với gốc tọa độ $O$. Các vectơ $\\overrightarrow{OB}, \\overrightarrow{OC}, \\overrightarrow{OS}$ lần lượt cùng hướng với các vectơ $\\overrightarrow{i}, \\overrightarrow{j}, \\overrightarrow{k}$ và $OA = 3,\\; OS = 2$. Gọi $M$ là trung điểm cạnh $SB$. Tọa độ của vectơ $\\overrightarrow{OM}$ là",
+      "options": [
+        "$(3; 1; 2)$.",
+        "$(2; 0; 1)$.",
+        "$(3; 0; -2)$.",
+        "$(1; 0; -2)$."
+      ],
+      "answer": 1,
+      "explain": "Ta có $OB = \\sqrt{AB^2 - OA^2} = \\sqrt{5^2 - 3^2} = 4 \\Rightarrow \\overrightarrow{OB} = (4; 0; 0)$ và $\\overrightarrow{OS} = (0; 0; 2)$. Vì $M$ là trung điểm $SB$ nên $\\overrightarrow{OM} = \\dfrac{1}{2}(\\overrightarrow{OS} + \\overrightarrow{OB}) = (2; 0; 1)$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 2: Vectơ & Oxyz",
+      "question": "[P1 - Câu 10] Trong không gian $Oxyz$, cho ba điểm $M(3; 2; 8),\\; N(0; 1; 3)$ và $P(2; m; 4)$. Tìm $m$ để tam giác $MNP$ vuông tại $N$.",
+      "options": [
+        "$m = 25$.",
+        "$m = 4$.",
+        "$m = -1$.",
+        "$m = -10$."
+      ],
+      "answer": 3,
+      "explain": "Ta có $\\overrightarrow{NM} = (3; 1; 5)$ và $\\overrightarrow{NP} = (2; m - 1; 1)$. Tam giác $MNP$ vuông tại $N \\Leftrightarrow \\overrightarrow{NM}\\cdot\\overrightarrow{NP} = 0 \\Leftrightarrow 6 + (m - 1) + 5 = 0 \\Leftrightarrow m = -10$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 3: Thống kê",
+      "question": "[P1 - Câu 11] Tìm hiểu thời gian xem tivi trong tuần trước của một số học sinh thu được kết quả sau:<table style='text-align:center;font-weight:400;font-size:0.9rem;'><tr><th>Thời gian (giờ)</th><td>$[0;5)$</td><td>$[5;10)$</td><td>$[10;15)$</td><td>$[15;20)$</td><td>$[20;25)$</td><td>$[25;30)$</td></tr><tr><th>Số học sinh</th><td>8</td><td>16</td><td>4</td><td>6</td><td>2</td><td>1</td></tr></table>Nhóm chứa tứ phân vị thứ ba là",
+      "options": [
+        "$[5; 10)$.",
+        "$[15; 20)$.",
+        "$[20; 25)$.",
+        "$[10; 15)$."
+      ],
+      "answer": 3,
+      "explain": "Cỡ mẫu $n = 37 \\Rightarrow \\dfrac{3n}{4} = 27{,}75$. Tần số tích lũy của ba nhóm đầu lần lượt là $8;\\; 24;\\; 28$. Nhóm đầu tiên có tần số tích lũy $\\ge 27{,}75$ là **$[10; 15)$**."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 3: Thống kê",
+      "question": "[P1 - Câu 12] Sau một tháng gieo trồng một giống hoa, người ta thu được số liệu về chiều cao (đơn vị: mm) của các cây hoa:<table style='text-align:center;font-weight:400;font-size:0.9rem;'><tr><th>Chiều cao (mm)</th><td>$100 - 199$</td><td>$200 - 299$</td><td>$300 - 399$</td><td>$400 - 499$</td><td>$500 - 599$</td></tr><tr><th>Số cây</th><td>20</td><td>75</td><td>70</td><td>25</td><td>10</td></tr></table>Phương sai của mẫu số liệu (lấy giá trị đại diện $150; 250; 350; 450; 550$) là",
+      "options": [
+        "$s_x^2 = 9775$.",
+        "$s_x^2 = 9757$.",
+        "$s_x^2 = 9577$.",
+        "$s_x^2 = 7957$."
+      ],
+      "answer": 0,
+      "explain": "Cỡ mẫu $N = 200$. Số trung bình $\\overline{x} = \\dfrac{20\\cdot 150 + 75\\cdot 250 + 70\\cdot 350 + 25\\cdot 450 + 10\\cdot 550}{200} = 315$. Phương sai $s_x^2 = \\dfrac{21800000}{200} - 315^2 = 109000 - 99225 = 9775$."
+    },
+    {
+      "type": "tf",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P2 - Câu 1] Cho hàm số $f(x) = x^3 - 6x^2 + 9x + 2$. Xét tính đúng sai của các khẳng định sau:",
+      "statements": [
+        { "text": "Tập xác định của hàm số là $D = \\mathbb{R}$.", "answer": true },
+        { "text": "Hàm số $y = f(x)$ đồng biến trên khoảng $(1; 3)$.", "answer": false },
+        { "text": "Giá trị cực tiểu của hàm số là $y_{CT} = 2$.", "answer": true },
+        { "text": "Gọi $A, B$ là các điểm cực trị của đồ thị hàm số đã cho. Diện tích tam giác $OAB$ bằng $8$.", "answer": true }
+      ],
+      "explain": "Ta có $f'(x) = 3x^2 - 12x + 9 = 0 \\Leftrightarrow x = 1$ hoặc $x = 3$, suy ra cực đại $A(1; 6)$ và cực tiểu $B(3; 2)$. **a) Đúng.** **b) Sai:** Hàm số nghịch biến trên $(1; 3)$. **c) Đúng:** $y_{CT} = f(3) = 2$. **d) Đúng:** $S_{\\triangle OAB} = \\dfrac{1}{2}|x_A y_B - x_B y_A| = \\dfrac{1}{2}|1\\cdot 2 - 3\\cdot 6| = 8$."
+    },
+    {
+      "type": "tf",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P2 - Câu 2] Cho hàm số $y = f(x)$ liên tục trên các khoảng xác định và có bảng biến thiên như sau:<table style='text-align:center;font-weight:400;font-size:0.88rem;'><tr><th>$x$</th><td>$-\\infty$</td><td></td><td>$-2$</td><td></td><td>$0$</td><td></td><td>$2$</td><td></td><td>$+\\infty$</td></tr><tr><th>$y'$</th><td></td><td>$+$</td><td>$\\Vert$</td><td>$+$</td><td>$\\Vert$</td><td>$+$</td><td>$0$</td><td>$-$</td><td></td></tr><tr><th>$y$</th><td>$2$</td><td>$\\nearrow$</td><td>$+\\infty \\Vert -\\infty$</td><td>$\\nearrow$</td><td>$1 \\Vert -\\infty$</td><td>$\\nearrow$</td><td>$1$</td><td>$\\searrow$</td><td>$-3$</td></tr></table>Xét tính đúng sai của các mệnh đề sau:",
+      "statements": [
+        { "text": "Số đường tiệm cận đứng của đồ thị hàm số đã cho là $2$.", "answer": true },
+        { "text": "Đồ thị hàm số $y = f(x)$ có hai đường tiệm cận ngang $y = 2;\\; y = 3$.", "answer": false },
+        { "text": "Hàm số $y = f(x)$ nghịch biến trong khoảng $(2; +\\infty)$.", "answer": true },
+        { "text": "Hàm số $y = f(x)$ có hai điểm cực trị.", "answer": false }
+      ],
+      "explain": "**a) Đúng:** Có 2 tiệm cận đứng là $x = -2$ và $x = 0$ (giới hạn một bên bằng $\\pm\\infty$). **b) Sai:** Hai tiệm cận ngang là $y = 2$ và $y = -3$ (không phải $y = 3$). **c) Đúng:** Trên $(2; +\\infty)$ có $y' < 0$. **d) Sai:** $y'$ chỉ đổi dấu một lần khi qua $x = 2$ nên hàm số chỉ có **1 điểm cực trị**."
+    },
+    {
+      "type": "tf",
+      "topic": "Chương 2: Vectơ & Oxyz",
+      "question": "[P2 - Câu 3] Trong không gian $Oxyz$, cho hai vectơ $\\overrightarrow{u} = (0; 2; 3)$ và $\\overrightarrow{v} = (m - 1; 2m; 3)$.",
+      "statements": [
+        { "text": "$|\\overrightarrow{u}| = \\sqrt{13}$.", "answer": true },
+        { "text": "$|\\overrightarrow{u}| = |\\overrightarrow{v}| \\Leftrightarrow m = -\\dfrac{3}{5}$.", "answer": false },
+        { "text": "$\\overrightarrow{u} = \\overrightarrow{v} \\Leftrightarrow m = 1$.", "answer": true },
+        { "text": "$\\overrightarrow{u} \\perp \\overrightarrow{v} \\Leftrightarrow m = \\dfrac{9}{4}$.", "answer": false }
+      ],
+      "explain": "**a) Đúng:** $|\\overrightarrow{u}| = \\sqrt{0^2 + 2^2 + 3^2} = \\sqrt{13}$. **b) Sai:** $(m - 1)^2 + 4m^2 + 9 = 13 \\Leftrightarrow 5m^2 - 2m - 3 = 0 \\Leftrightarrow m = 1$ hoặc $m = -\\dfrac{3}{5}$. **c) Đúng.** **d) Sai:** $\\overrightarrow{u}\\cdot\\overrightarrow{v} = 4m + 9 = 0 \\Leftrightarrow m = -\\dfrac{9}{4}$."
+    },
+    {
+      "type": "tf",
+      "topic": "Chương 3: Thống kê",
+      "question": "[P2 - Câu 4] Bạn Trang thống kê chiều cao (cm) của các bạn học sinh nữ lớp 12C và lớp 12D ở bảng sau:<table style='text-align:center;font-weight:400;font-size:0.88rem;'><tr><th>Chiều cao (cm)</th><td>$[155;160)$</td><td>$[160;165)$</td><td>$[165;170)$</td><td>$[170;175)$</td><td>$[175;180)$</td><td>$[180;185)$</td></tr><tr><th>Lớp 12C</th><td>2</td><td>7</td><td>12</td><td>3</td><td>0</td><td>1</td></tr><tr><th>Lớp 12D</th><td>5</td><td>9</td><td>8</td><td>2</td><td>1</td><td>0</td></tr></table>Xét tính đúng sai của các khẳng định sau:",
+      "statements": [
+        { "text": "Chiều cao cao nhất của các bạn học sinh trong lớp 12D là $185\\text{ cm}$.", "answer": false },
+        { "text": "Khoảng biến thiên của chiều cao của các bạn học sinh nữ lớp 12C là $30\\text{ cm}$.", "answer": true },
+        { "text": "Khoảng biến thiên của chiều cao của các bạn học sinh nữ lớp 12D là $25\\text{ cm}$.", "answer": true },
+        { "text": "Chiều cao của học sinh lớp 12C có độ phân tán bé hơn.", "answer": false }
+      ],
+      "explain": "**a) Sai:** Nhóm $[180; 185)$ ở lớp 12D có tần số bằng $0$ nên chiều cao lớn nhất nhỏ hơn $180\\text{ cm}$. **b) Đúng:** $R_{12C} = 185 - 155 = 30\\text{ cm}$. **c) Đúng:** Nhóm cuối có tần số khác $0$ của 12D là $[175; 180) \\Rightarrow R_{12D} = 180 - 155 = 25\\text{ cm}$. **d) Sai:** Vì $30 > 25$ nên chiều cao lớp 12C có độ phân tán lớn hơn."
+    },
+    {
+      "type": "short",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P3 - Câu 1] Trên một trục số thẳng đứng có chiều dương hướng lên trên, vị trí $s(t)$ của một chất điểm tại thời điểm $t$ giây ($t \\ge 0$) được xác định bởi $s(t) = t^3 - 18t^2 + 81t$ (mét). Trong $15$ giây chuyển động đầu tiên thì chất điểm di chuyển được quãng đường bằng bao nhiêu mét?",
+      "answer": ["756", "756m"],
+      "explain": "Vận tốc $v(t) = s'(t) = 3t^2 - 36t + 81 = 0 \\Leftrightarrow t = 3$ hoặc $t = 9$. Tính vị trí tại các mốc: $s(0) = 0,\\; s(3) = 108,\\; s(9) = 0,\\; s(15) = 540$. Tổng quãng đường đi được là $|s(3) - s(0)| + |s(9) - s(3)| + |s(15) - s(9)| = 108 + 108 + 540 = 756\\text{ (m)}$."
+    },
+    {
+      "type": "short",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P3 - Câu 2] Gọi $M, m$ lần lượt là giá trị lớn nhất và giá trị nhỏ nhất của hàm số $y = \\sqrt{x - 1} + \\sqrt{5 - x}$. Tính giá trị của biểu thức $T = M^2 + m^2$.",
+      "answer": ["12"],
+      "explain": "Tập xác định $D = [1; 5]$ và $y > 0$. Ta có $y^2 = 4 + 2\\sqrt{(x - 1)(5 - x)} = 4 + 2\\sqrt{4 - (x - 3)^2}$. Vì $0 \\le \\sqrt{4 - (x - 3)^2} \\le 2$ nên $4 \\le y^2 \\le 8 \\Rightarrow M^2 = 8$ (tại $x = 3$) và $m^2 = 4$ (tại $x = 1$ hoặc $x = 5$). Vậy $T = 8 + 4 = 12$."
+    },
+    {
+      "type": "short",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P3 - Câu 3] Cho hàm đa thức bậc ba $y = f(x)$ có đồ thị như hình vẽ (tiếp xúc $Ox$ tại $x = -1$, đi qua $(0; -1)$, đạt cực tiểu tại $(1; -2)$ và cắt $Ox$ tại $x = 2$).<div style='margin:12px 0;text-align:center;'><svg viewBox='0 0 260 225' style='max-width:250px;width:100%;height:auto;background:#ffffff;border-radius:10px;border:1px solid #cbd5e1;padding:6px;' xmlns='http://www.w3.org/2000/svg'><defs><marker id='ax43' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M0 0 L10 5 L0 10 z' fill='#0f172a'/></marker></defs><line x1='15' y1='105' x2='248' y2='105' stroke='#0f172a' stroke-width='1.5' marker-end='url(#ax43)'/><line x1='115' y1='215' x2='115' y2='15' stroke='#0f172a' stroke-width='1.5' marker-end='url(#ax43)'/><line x1='155' y1='105' x2='155' y2='165' stroke='#64748b' stroke-width='1.2' stroke-dasharray='4,4'/><line x1='115' y1='165' x2='155' y2='165' stroke='#64748b' stroke-width='1.2' stroke-dasharray='4,4'/><path d='M32 212 C48 135, 62 105, 75 105 C95 105, 115 140, 130 155 C140 165, 155 165, 155 165 C175 165, 185 135, 195 105 C205 72, 214 40, 222 18' fill='none' stroke='#0f172a' stroke-width='2'/><text x='238' y='121' font-family='serif' font-style='italic' font-size='14' fill='#0f172a'>x</text><text x='100' y='24' font-family='serif' font-style='italic' font-size='14' fill='#0f172a'>y</text><text x='120' y='100' font-family='serif' font-style='italic' font-size='13' fill='#0f172a'>O</text><text x='64' y='98' font-family='serif' font-size='13' fill='#0f172a'>-1</text><text x='152' y='98' font-family='serif' font-size='13' fill='#0f172a'>1</text><text x='190' y='98' font-family='serif' font-size='13' fill='#0f172a'>2</text><text x='93' y='140' font-family='serif' font-size='12' fill='#0f172a'>-1</text><text x='93' y='169' font-family='serif' font-size='12' fill='#0f172a'>-2</text></svg></div>Tổng số đường tiệm cận ngang và tiệm cận đứng của đồ thị $y = \\dfrac{(x + 1)(x^2 - 1)}{f(x)}$ là bao nhiêu?",
+      "answer": ["2"],
+      "explain": "Từ đồ thị ta tìm được $f(x) = \\dfrac{1}{2}(x + 1)^2(x - 2)$. Khi đó $y = \\dfrac{(x + 1)^2(x - 1)}{\\frac{1}{2}(x + 1)^2(x - 2)} = \\dfrac{2(x - 1)}{x - 2}$ với $x \\ne -1$. Đồ thị có $1$ tiệm cận đứng $x = 2$ (tại $x = -1$ giới hạn hữu hạn bằng $\\dfrac{4}{3}$) và $1$ tiệm cận ngang $y = 2$. Tổng cộng có **2** đường tiệm cận."
+    },
+    {
+      "type": "short",
+      "topic": "Chương 2: Vectơ & Oxyz",
+      "question": "[P3 - Câu 4] Cho lăng trụ $ABC.A'B'C'$ có đáy $ABC$ là tam giác vuông tại $A$ và hình chiếu vuông góc của điểm $A'$ lên mặt phẳng $(ABC)$ trùng với tâm đường tròn ngoại tiếp $\\triangle ABC$. Gọi $G$ là trọng tâm của $\\triangle ABC$. Biết $AB = 2,\\; AC = 4,\\; AA' = \\sqrt{14}$. Tính $\\cos\\widehat{B'GC'}$ (làm tròn kết quả đến hàng phần mười).",
+      "answer": ["0.6"],
+      "explain": "Gọi $M$ là trung điểm $BC \\Rightarrow A'M \\perp (ABC)$. Ta có $BC = 2\\sqrt{5},\\; AM = \\sqrt{5} \\Rightarrow A'M = \\sqrt{14 - 5} = 3$. Chọn hệ trục $Oxyz$ với $A(0;0;0), C(4;0;0), B(0;2;0), A'(2;1;3)$. Khi đó $G\\left(\\dfrac{4}{3}; \\dfrac{2}{3}; 0\\right)$, $B'(2;3;3)$, $C'(6;1;3) \\Rightarrow \\overrightarrow{GB'} = \\left(\\dfrac{2}{3}; \\dfrac{7}{3}; 3\\right),\\; \\overrightarrow{GC'} = \\left(\\dfrac{14}{3}; \\dfrac{1}{3}; 3\\right)$. Suy ra $\\cos\\widehat{B'GC'} = \\dfrac{116/9}{\\sqrt{134/9}\\cdot\\sqrt{278/9}} = \\dfrac{116}{\\sqrt{37252}} \\approx 0{,}6$."
+    },
+    {
+      "type": "short",
+      "topic": "Chương 2: Vectơ & Oxyz",
+      "question": "[P3 - Câu 5] Trong không gian $Oxyz$, cho ba điểm $A(2; -3; 7),\\; B(0; 4; -3),\\; C(4; 2; 3)$. Biết $M(a; b; c)$ là điểm thuộc $(Oxy)$ để biểu thức $T = |\\overrightarrow{MA} + \\overrightarrow{MB} + \\overrightarrow{MC}|$ đạt giá trị nhỏ nhất. Giá trị của biểu thức $a + b + c$ bằng bao nhiêu?",
+      "answer": ["3"],
+      "explain": "Gọi $G$ là trọng tâm $\\triangle ABC \\Rightarrow G\\left(2; 1; \\dfrac{7}{3}\\right)$ và $T = |3\\overrightarrow{MG}| = 3MG$. Để $T$ nhỏ nhất thì $M$ là hình chiếu vuông góc của $G$ lên $(Oxy)$, tức $M(2; 1; 0)$. Vậy $a + b + c = 2 + 1 + 0 = 3$."
+    },
+    {
+      "type": "short",
+      "topic": "Chương 3: Thống kê",
+      "question": "[P3 - Câu 6] Bạn Mai ghi lại thời gian sử dụng điện thoại di động mỗi ngày trong $10$ ngày liên tiếp (đơn vị: phút): $150;\\; 251;\\; 73;\\; 188;\\; 165;\\; 225;\\; 235;\\; 144;\\; 160;\\; 244$. Bạn Mai ghép số liệu trên thành $4$ nhóm có độ dài bằng nhau, với nhóm cuối cùng là $[220; 270)$. Tính tỉ số giữa độ lệch chuẩn và trung bình mẫu của mẫu số liệu ghép nhóm (làm tròn đến hàng phần trăm).",
+      "answer": ["0.29"],
+      "explain": "Bảng ghép nhóm gồm $[70;120): 1$, $[120;170): 4$, $[170;220): 1$, $[220;270): 4$ với các giá trị đại diện $95;\\; 145;\\; 195;\\; 245$. Số trung bình $\\overline{x} = 185$, phương sai $s^2 = 2900 \\Rightarrow s = \\sqrt{2900}$. Tỉ số $\\dfrac{s}{\\overline{x}} = \\dfrac{\\sqrt{2900}}{185} \\approx 0{,}29$."
+    }
+  ]
+}

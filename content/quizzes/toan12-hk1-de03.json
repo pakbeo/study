@@ -1,0 +1,252 @@
+{
+  "title": "Toán 12 — Đề ôn tập HK1 (Đề số 3)",
+  "description": "22 câu theo cấu trúc mới (12 Trắc nghiệm, 4 Đúng/Sai, 6 Trả lời ngắn) bám sát SGK Kết nối tri thức, kèm đồ thị, bảng biến thiên và lời giải chi tiết.",
+  "questions": [
+    {
+      "type": "mcq",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P1 - Câu 1] Tất cả các giá trị $m$ sao cho hàm số $f(x) = \\dfrac{x - m}{x + 1}$ đồng biến trên từng khoảng xác định là",
+      "options": [
+        "$m > 1$.",
+        "$m > -1$.",
+        "$m \\ge 1$.",
+        "$m \\ge -1$."
+      ],
+      "answer": 1,
+      "explain": "Tập xác định $D = \\mathbb{R} \\setminus \\{-1\\}$. Ta có $f'(x) = \\dfrac{1 + m}{(x + 1)^2}$. Hàm số đồng biến trên từng khoảng xác định $\\Leftrightarrow 1 + m > 0 \\Leftrightarrow m > -1$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P1 - Câu 2] Cho hàm số $y = f(x)$ xác định và liên tục trên $\\mathbb{R}$. Biết hàm số $y = f'(x)$ có đồ thị như hình vẽ bên dưới (tiếp xúc với trục $Ox$ tại $x = -1$ và $x = 1$). Nhận xét nào sau đây đúng?<div style='margin:12px 0;text-align:center;'><svg viewBox='0 0 280 210' style='max-width:260px;width:100%;height:auto;background:#ffffff;border-radius:10px;border:1px solid #cbd5e1;padding:6px;' xmlns='http://www.w3.org/2000/svg'><defs><marker id='ax32' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M0 0 L10 5 L0 10 z' fill='#0f172a'/></marker></defs><line x1='20' y1='170' x2='265' y2='170' stroke='#0f172a' stroke-width='1.5' marker-end='url(#ax32)'/><line x1='140' y1='200' x2='140' y2='15' stroke='#0f172a' stroke-width='1.5' marker-end='url(#ax32)'/><path d='M55 25 C68 115, 78 170, 95 170 C112 170, 122 118, 140 118 C158 118, 168 170, 185 170 C202 170, 212 115, 225 25' fill='none' stroke='#0f172a' stroke-width='2'/><circle cx='95' cy='170' r='3' fill='#0f172a'/><circle cx='185' cy='170' r='3' fill='#0f172a'/><circle cx='140' cy='118' r='3' fill='#0f172a'/><text x='255' y='186' font-family='serif' font-style='italic' font-size='14' fill='#0f172a'>x</text><text x='125' y='24' font-family='serif' font-style='italic' font-size='14' fill='#0f172a'>y</text><text x='86' y='188' font-family='serif' font-size='13' fill='#0f172a'>-1</text><text x='182' y='188' font-family='serif' font-size='13' fill='#0f172a'>1</text><text x='147' y='112' font-family='serif' font-size='13' fill='#0f172a'>1</text></svg></div>",
+      "options": [
+        "Hàm số $f(x)$ không có cực trị.",
+        "Đồ thị hàm số $f(x)$ có đúng $2$ điểm cực tiểu.",
+        "Đồ thị hàm số $f(x)$ có đúng một cực đại.",
+        "Hàm số $f(x)$ có $3$ cực trị."
+      ],
+      "answer": 0,
+      "explain": "Dựa vào đồ thị $y = f'(x)$, ta thấy $f'(x) \\ge 0,\\; \\forall x \\in \\mathbb{R}$ ($f'(x)$ không đổi dấu khi đi qua $x = -1$ và $x = 1$). Do đó hàm số $f(x)$ **không có cực trị**."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P1 - Câu 3] Tìm tất cả các giá trị thực của tham số $m$ để hàm số $y = x^3 - 3x^2 + m$ có giá trị nhỏ nhất trên đoạn $[-1; 1]$ bằng $\\sqrt{2}$.",
+      "options": [
+        "$m = \\sqrt{2}$.",
+        "$m = 2 + \\sqrt{2}$.",
+        "$m = 4 + \\sqrt{2}$.",
+        "$m = 2 + \\sqrt{2}$ hoặc $m = 4 + \\sqrt{2}$."
+      ],
+      "answer": 2,
+      "explain": "Ta có $y' = 3x^2 - 6x = 0 \\Leftrightarrow x = 0 \\in [-1; 1]$ hoặc $x = 2 \\notin [-1; 1]$. Tính $y(-1) = m - 4$, $y(0) = m$, $y(1) = m - 2 \\Rightarrow \\min_{[-1;1]} y = m - 4$. Theo đề $m - 4 = \\sqrt{2} \\Leftrightarrow m = 4 + \\sqrt{2}$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P1 - Câu 4] Cho hàm số $y = f(x)$ xác định trên khoảng $(-2; 1)$ và có $\\lim\\limits_{x \\to (-2)^+} f(x) = 2,\\; \\lim\\limits_{x \\to 1^-} f(x) = -\\infty$. Khẳng định nào sau đây là đúng?",
+      "options": [
+        "Đồ thị hàm số $y = f(x)$ có một tiệm cận ngang là đường thẳng $y = 2$.",
+        "Đồ thị hàm số $y = f(x)$ có một tiệm cận đứng là đường thẳng $x = 1$ và một tiệm cận ngang là đường thẳng $y = 2$.",
+        "Đồ thị hàm số $y = f(x)$ không có tiệm cận.",
+        "Đồ thị hàm số $y = f(x)$ có đúng một tiệm cận đứng là đường thẳng $x = 1$."
+      ],
+      "answer": 3,
+      "explain": "Hàm số chỉ xác định trên khoảng hữu hạn $(-2; 1)$ nên không có tiệm cận ngang. Tại $x = -2$, giới hạn bằng $2$ hữu hạn nên không là tiệm cận đứng. Vì $\\lim\\limits_{x \\to 1^-} f(x) = -\\infty$ nên đồ thị có đúng một tiệm cận đứng là **$x = 1$**."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P1 - Câu 5] Đường cong ở hình bên là đồ thị của hàm số $y = \\dfrac{ax + b}{cx + d}$ với $a, b, c, d$ là các số thực. Mệnh đề nào dưới đây đúng?<div style='margin:12px 0;text-align:center;'><svg viewBox='0 0 280 215' style='max-width:260px;width:100%;height:auto;background:#ffffff;border-radius:10px;border:1px solid #cbd5e1;padding:6px;' xmlns='http://www.w3.org/2000/svg'><defs><marker id='ax35' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M0 0 L10 5 L0 10 z' fill='#0f172a'/></marker></defs><line x1='15' y1='145' x2='265' y2='145' stroke='#0f172a' stroke-width='1.5' marker-end='url(#ax35)'/><line x1='115' y1='205' x2='115' y2='15' stroke='#0f172a' stroke-width='1.5' marker-end='url(#ax35)'/><line x1='15' y1='110' x2='260' y2='110' stroke='#475569' stroke-width='1.4' stroke-dasharray='5,4'/><line x1='155' y1='18' x2='155' y2='202' stroke='#475569' stroke-width='1.4' stroke-dasharray='5,4'/><path d='M168 20 C176 74, 200 98, 260 104' fill='none' stroke='#0f172a' stroke-width='2'/><path d='M18 118 C85 123, 132 142, 144 202' fill='none' stroke='#0f172a' stroke-width='2'/><text x='255' y='162' font-family='serif' font-style='italic' font-size='14' fill='#0f172a'>x</text><text x='98' y='24' font-family='serif' font-style='italic' font-size='14' fill='#0f172a'>y</text><text x='100' y='161' font-family='serif' font-style='italic' font-size='13' fill='#0f172a'>O</text><text x='161' y='161' font-family='serif' font-size='13' fill='#0f172a'>1</text></svg></div>",
+      "options": [
+        "$y' < 0,\\; \\forall x \\in \\mathbb{R}$.",
+        "$y' > 0,\\; \\forall x \\ne 1$.",
+        "$y' < 0,\\; \\forall x \\ne 1$.",
+        "$y' > 0,\\; \\forall x \\in \\mathbb{R}$."
+      ],
+      "answer": 2,
+      "explain": "Đồ thị có tiệm cận đứng $x = 1$ (xác định khi $x \\ne 1$) và cả hai nhánh đều đi xuống từ trái sang phải (nghịch biến trên từng khoảng xác định). Vậy **$y' < 0,\\; \\forall x \\ne 1$**."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P1 - Câu 6] Đường cong trong hình vẽ là đồ thị của hàm số bậc $3$. Đồ thị đã cho là đồ thị của hàm số nào sau đây?<div style='margin:12px 0;text-align:center;'><svg viewBox='0 0 240 220' style='max-width:230px;width:100%;height:auto;background:#ffffff;border-radius:10px;border:1px solid #cbd5e1;padding:6px;' xmlns='http://www.w3.org/2000/svg'><defs><marker id='ax36' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M0 0 L10 5 L0 10 z' fill='#0f172a'/></marker></defs><line x1='20' y1='155' x2='225' y2='155' stroke='#0f172a' stroke-width='1.5' marker-end='url(#ax36)'/><line x1='120' y1='210' x2='120' y2='15' stroke='#0f172a' stroke-width='1.5' marker-end='url(#ax36)'/><line x1='70' y1='65' x2='120' y2='65' stroke='#64748b' stroke-width='1.2' stroke-dasharray='4,4'/><line x1='70' y1='65' x2='70' y2='155' stroke='#64748b' stroke-width='1.2' stroke-dasharray='4,4'/><path d='M54 20 C68 78, 86 110, 120 110 C154 110, 170 142, 182 205' fill='none' stroke='#0f172a' stroke-width='2'/><text x='215' y='172' font-family='serif' font-style='italic' font-size='14' fill='#0f172a'>x</text><text x='104' y='24' font-family='serif' font-style='italic' font-size='14' fill='#0f172a'>y</text><text x='106' y='172' font-family='serif' font-style='italic' font-size='13' fill='#0f172a'>O</text><text x='62' y='172' font-family='serif' font-size='13' fill='#0f172a'>-1</text><text x='164' y='172' font-family='serif' font-size='13' fill='#0f172a'>1</text><text x='127' y='69' font-family='serif' font-size='13' fill='#0f172a'>2</text></svg></div>",
+      "options": [
+        "$y = 3x^2 + 1$.",
+        "$y = -2x^3 + x^2$.",
+        "$y = -4x^3 + 1$.",
+        "$y = -x^3 + 1$."
+      ],
+      "answer": 3,
+      "explain": "Đồ thị là hàm bậc ba có hệ số $a < 0$ (nhánh cuối đi xuống), đi qua các điểm $(-1; 2)$ và $(1; 0)$. Thử từng đáp án thấy chỉ có **$y = -x^3 + 1$** thỏa mãn."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 2: Vectơ & Oxyz",
+      "question": "[P1 - Câu 7] Trong không gian, cho ba điểm $I, Q, C$ bất kì. Tìm khẳng định đúng.",
+      "options": [
+        "$\\overrightarrow{IQ} - \\overrightarrow{CQ} = \\overrightarrow{IC}$.",
+        "$\\overrightarrow{CI} - \\overrightarrow{QC} = \\overrightarrow{IQ}$.",
+        "$\\overrightarrow{IC} + \\overrightarrow{QC} = \\overrightarrow{IQ}$.",
+        "$\\overrightarrow{IQ} + \\overrightarrow{IC} = \\overrightarrow{QC}$."
+      ],
+      "answer": 0,
+      "explain": "Ta có $\\overrightarrow{IQ} - \\overrightarrow{CQ} = \\overrightarrow{IQ} + \\overrightarrow{QC} = \\overrightarrow{IC}$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 2: Vectơ & Oxyz",
+      "question": "[P1 - Câu 8] Có ba lực $\\overrightarrow{F_1}, \\overrightarrow{F_2}, \\overrightarrow{F_3}$ cùng tác động vào một vật. Hai trong ba lực này hợp với nhau một góc $120^\\circ$ và có độ lớn lần lượt là $20\\text{ N}$ và $15\\text{ N}$. Lực thứ ba vuông góc với mặt phẳng tạo bởi hai lực đã cho và có độ lớn $10\\text{ N}$. Tính độ lớn hợp lực của ba lực trên.",
+      "options": [
+        "$5\\sqrt{15}\\text{ N}$.",
+        "$5\\sqrt{13}\\text{ N}$.",
+        "$5\\sqrt{17}\\text{ N}$.",
+        "$5\\sqrt{5}\\text{ N}$."
+      ],
+      "answer": 2,
+      "explain": "Vì $\\overrightarrow{F_3} \\perp \\overrightarrow{F_1}$ và $\\overrightarrow{F_3} \\perp \\overrightarrow{F_2}$ nên $|\\overrightarrow{F_1} + \\overrightarrow{F_2} + \\overrightarrow{F_3}|^2 = F_1^2 + F_2^2 + F_3^2 + 2F_1 F_2\\cos 120^\\circ = 20^2 + 15^2 + 10^2 + 2\\cdot 20\\cdot 15\\cdot\\left(-\\dfrac{1}{2}\\right) = 725 - 300 = 425$. Độ lớn hợp lực bằng $\\sqrt{425} = 5\\sqrt{17}\\text{ N}$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 2: Vectơ & Oxyz",
+      "question": "[P1 - Câu 9] Trong không gian $Oxyz$, điểm đối xứng với điểm $M(2; 2; -1)$ qua mặt phẳng $(Oyz)$ là",
+      "options": [
+        "$M'(2; -2; 1)$.",
+        "$M'(-2; 0; 0)$.",
+        "$M'(-2; -2; 1)$.",
+        "$M'(-2; 2; -1)$."
+      ],
+      "answer": 3,
+      "explain": "Điểm đối xứng với $M(x; y; z)$ qua mặt phẳng $(Oyz)$ có tọa độ $(-x; y; z)$. Vậy $M'(-2; 2; -1)$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 2: Vectơ & Oxyz",
+      "question": "[P1 - Câu 10] Trong không gian $Oxyz$, cho các vectơ $\\overrightarrow{a} = (2; -3; 1),\\; \\overrightarrow{b} = (-4; 1; -1)$ và $\\overrightarrow{c} = (-2; -7; 1)$. Biết rằng $\\overrightarrow{c} = x\\overrightarrow{a} + y\\overrightarrow{b}$ với $x, y$ là các số thực. Khi đó $x + y$ bằng",
+      "options": [
+        "$5$.",
+        "$1$.",
+        "$2$.",
+        "$4$."
+      ],
+      "answer": 0,
+      "explain": "Ta có $\\overrightarrow{c} = (2x - 4y; -3x + y; x - y) = (-2; -7; 1) \\Leftrightarrow \\begin{cases} 2x - 4y = -2 \\\\ -3x + y = -7 \\\\ x - y = 1 \\end{cases} \\Leftrightarrow \\begin{cases} x = 3 \\\\ y = 2 \\end{cases}$. Vậy $x + y = 5$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 3: Thống kê",
+      "question": "[P1 - Câu 11] Bảng dưới đây thống kê cân nặng của $45$ học sinh lớp $10$ (tính bằng kg) của một trường THPT:<table style='text-align:center;font-weight:400;font-size:0.9rem;'><tr><th>Nhóm</th><td>$[40;44)$</td><td>$[44;48)$</td><td>$[48;52)$</td><td>$[52;56)$</td><td>$[56;60)$</td></tr><tr><th>Tần số</th><td>8</td><td>12</td><td>8</td><td>10</td><td>7</td></tr></table>Xác định nhóm chứa tứ phân vị thứ nhất.",
+      "options": [
+        "$[40; 44)$.",
+        "$[48; 52)$.",
+        "$[44; 48)$.",
+        "$[52; 56)$."
+      ],
+      "answer": 2,
+      "explain": "Cỡ mẫu $n = 45 \\Rightarrow \\dfrac{n}{4} = 11{,}25$. Tần số tích lũy của các nhóm lần lượt là $8;\\; 20;\\; 28;\\; 38;\\; 45$. Nhóm đầu tiên có tần số tích lũy $\\ge 11{,}25$ là **$[44; 48)$**."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 3: Thống kê",
+      "question": "[P1 - Câu 12] Khối lượng của $30$ củ khoai tây được cho trong bảng sau:<table style='text-align:center;font-weight:400;font-size:0.9rem;'><tr><th>Khối lượng (g)</th><td>$[70;80)$</td><td>$[80;90)$</td><td>$[90;100)$</td><td>$[100;110)$</td><td>$[110;120)$</td></tr><tr><th>Số củ khoai</th><td>3</td><td>6</td><td>12</td><td>6</td><td>3</td></tr></table>Độ lệch chuẩn của mẫu số liệu được làm tròn đến chữ số thập phân thứ hai là",
+      "options": [
+        "$11$.",
+        "$10{,}95$.",
+        "$10{,}94$.",
+        "$10{,}96$."
+      ],
+      "answer": 1,
+      "explain": "Giá trị đại diện là $75;\\; 85;\\; 95;\\; 105;\\; 115$. Do đối xứng nên $\\overline{x} = 95$. Phương sai $s^2 = \\dfrac{3\\cdot 75^2 + 6\\cdot 85^2 + 12\\cdot 95^2 + 6\\cdot 105^2 + 3\\cdot 115^2}{30} - 95^2 = 120 \\Rightarrow s = \\sqrt{120} \\approx 10{,}95$."
+    },
+    {
+      "type": "tf",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P2 - Câu 1] Cho hàm số $y = f(x)$ liên tục trên $\\mathbb{R}$ và có bảng biến thiên như sau:<table style='text-align:center;font-weight:400;font-size:0.9rem;'><tr><th>$x$</th><td>$-\\infty$</td><td></td><td>$-1$</td><td></td><td>$1$</td><td></td><td>$+\\infty$</td></tr><tr><th>$y'$</th><td></td><td>$-$</td><td>$0$</td><td>$+$</td><td>$0$</td><td>$-$</td><td></td></tr><tr><th>$y$</th><td>$142$</td><td>$\\searrow$</td><td>$8$</td><td>$\\nearrow$</td><td>$38$</td><td>$\\searrow$</td><td>$14$</td></tr></table>",
+      "statements": [
+        { "text": "Đồ thị hàm số đã cho có hai đường tiệm cận ngang.", "answer": true },
+        { "text": "Giá trị nhỏ nhất của hàm số trên $(-\\infty; +\\infty)$ bằng $8$.", "answer": true },
+        { "text": "Hàm số đồng biến trên $(8; 38)$.", "answer": false },
+        { "text": "Giá trị lớn nhất của hàm số trên $\\mathbb{R}$ bằng $142$.", "answer": false }
+      ],
+      "explain": "**a) Đúng:** $\\lim\\limits_{x\\to -\\infty} f(x) = 142$ và $\\lim\\limits_{x\\to +\\infty} f(x) = 14$ nên có 2 tiệm cận ngang $y = 142$ và $y = 14$. **b) Đúng:** $f(x) \\ge f(-1) = 8,\\; \\forall x \\in \\mathbb{R}$. **c) Sai:** Hàm số đồng biến trên $(-1; 1)$, không phải $(8; 38)$ (nhầm sang giá trị $y$). **d) Sai:** $f(x) < 142,\\; \\forall x \\in \\mathbb{R}$ nên không đạt giá trị lớn nhất bằng $142$."
+    },
+    {
+      "type": "tf",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P2 - Câu 2] Cho hàm số $y = f(x) = \\dfrac{3 - 2x}{x + 1}$. Xét tính đúng sai của các khẳng định sau:",
+      "statements": [
+        { "text": "Tập xác định của hàm số là $\\mathbb{R} \\setminus \\{-1\\}$.", "answer": true },
+        { "text": "Đồ thị hàm số có đường tiệm cận đứng là $x = -1$.", "answer": true },
+        { "text": "Đồ thị hàm số có đường tiệm cận ngang là $y = 3$.", "answer": false },
+        { "text": "Hai đường tiệm cận (đứng và ngang) của đồ thị tạo với hai trục tọa độ một hình phẳng có diện tích bằng $3$.", "answer": false }
+      ],
+      "explain": "**a) Đúng.** **b) Đúng.** **c) Sai:** Tiệm cận ngang là $y = \\dfrac{-2}{1} = -2$. **d) Sai:** Hình chữ nhật tạo bởi $x = -1$, $y = -2$ và hai trục tọa độ có hai cạnh là $|-1| = 1$ và $|-2| = 2$, nên diện tích $S = 1 \\cdot 2 = 2 \\ne 3$."
+    },
+    {
+      "type": "tf",
+      "topic": "Chương 2: Vectơ & Oxyz",
+      "question": "[P2 - Câu 3] Cho tứ diện đều $ABCD$ có tất cả các cạnh đều bằng $a$. Xét tính đúng sai của các mệnh đề sau:",
+      "statements": [
+        { "text": "$\\overrightarrow{AD} + \\overrightarrow{CB} + \\overrightarrow{BC} + \\overrightarrow{DA} = \\overrightarrow{0}$.", "answer": true },
+        { "text": "$\\overrightarrow{AB}\\cdot\\overrightarrow{BC} = -\\dfrac{a^2}{2}$.", "answer": true },
+        { "text": "$\\overrightarrow{AC}\\cdot\\overrightarrow{AD} = \\overrightarrow{AC}\\cdot\\overrightarrow{CD}$.", "answer": false },
+        { "text": "$\\overrightarrow{AB}\\cdot\\overrightarrow{CD} = 0$.", "answer": true }
+      ],
+      "explain": "**a) Đúng:** $(\\overrightarrow{AD} + \\overrightarrow{DA}) + (\\overrightarrow{CB} + \\overrightarrow{BC}) = \\overrightarrow{0}$. **b) Đúng:** $\\overrightarrow{AB}\\cdot\\overrightarrow{BC} = -\\overrightarrow{BA}\\cdot\\overrightarrow{BC} = -a^2\\cos 60^\\circ = -\\dfrac{a^2}{2}$. **c) Sai:** $\\overrightarrow{AC}\\cdot\\overrightarrow{AD} = \\dfrac{a^2}{2}$, còn $\\overrightarrow{AC}\\cdot\\overrightarrow{CD} = -\\overrightarrow{CA}\\cdot\\overrightarrow{CD} = -\\dfrac{a^2}{2}$. **d) Đúng:** $\\overrightarrow{AB}\\cdot\\overrightarrow{CD} = \\overrightarrow{AB}\\cdot(\\overrightarrow{AD} - \\overrightarrow{AC}) = \\dfrac{a^2}{2} - \\dfrac{a^2}{2} = 0$."
+    },
+    {
+      "type": "tf",
+      "topic": "Chương 3: Thống kê",
+      "question": "[P2 - Câu 4] Số lượng người đi xem một bộ phim mới trong một rạp chiếu phim (sau 1 giờ đầu công chiếu) theo độ tuổi được thống kê trong mẫu số liệu ghép nhóm sau:<table style='text-align:center;font-weight:400;font-size:0.9rem;'><tr><th>Độ tuổi</th><td>$[10;20)$</td><td>$[20;30)$</td><td>$[30;40)$</td><td>$[40;50)$</td><td>$[50;60)$</td></tr><tr><th>Số người</th><td>6</td><td>12</td><td>16</td><td>7</td><td>2</td></tr></table>",
+      "statements": [
+        { "text": "Cỡ mẫu là $n = 43$.", "answer": true },
+        { "text": "Tứ phân vị thứ nhất của mẫu số liệu thuộc nhóm $[30; 40)$.", "answer": false },
+        { "text": "Khoảng tứ phân vị của mẫu số liệu là $15$ (làm tròn đến hàng đơn vị).", "answer": true },
+        { "text": "Độ tuổi được dự báo là thích xem bộ phim đó nhiều nhất là $31$ tuổi (làm tròn đến hàng đơn vị).", "answer": false }
+      ],
+      "explain": "**a) Đúng:** $n = 6 + 12 + 16 + 7 + 2 = 43$. **b) Sai:** $\\dfrac{n}{4} = 10{,}75$ và $6 < 10{,}75 < 18$ nên $Q_1 \\in [20; 30)$. **c) Đúng:** $Q_1 = 20 + \\dfrac{10{,}75 - 6}{12}\\cdot 10 \\approx 23{,}96$; $Q_3 = 30 + \\dfrac{32{,}25 - 18}{16}\\cdot 10 \\approx 38{,}91 \\Rightarrow \\Delta_Q \\approx 14{,}95 \\approx 15$. **d) Sai:** Mốt $M_o = 30 + \\dfrac{16 - 12}{2\\cdot 16 - 12 - 7}\\cdot 10 \\approx 33{,}08 \\approx 33$ tuổi."
+    },
+    {
+      "type": "short",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P3 - Câu 1] Biết đồ thị của hàm số bậc ba $y = x^3 + ax^2 + bx + 2$ nhận điểm $I(1; 0)$ làm điểm cực tiểu. Tính giá trị của biểu thức $T = 2a - b$.",
+      "answer": ["3"],
+      "explain": "Ta có $y' = 3x^2 + 2ax + b$. Vì $I(1; 0)$ là điểm cực tiểu nên $\\begin{cases} y(1) = 0 \\\\ y'(1) = 0 \\end{cases} \\Leftrightarrow \\begin{cases} a + b + 3 = 0 \\\\ 2a + b + 3 = 0 \\end{cases} \\Leftrightarrow \\begin{cases} a = 0 \\\\ b = -3 \\end{cases}$ (thử lại $y''(1) = 6 > 0$ thỏa mãn cực tiểu). Vậy $T = 2\\cdot 0 - (-3) = 3$."
+    },
+    {
+      "type": "short",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P3 - Câu 2] Một doanh nghiệp lập quỹ dự phòng cho một dự án dài hạn. Sau $x$ tháng kể từ khi bắt đầu ($x \\ge 0$), tổng số tiền quỹ hiện có (chục triệu đồng) được mô hình hóa bởi $Q(x) = 4x^3 + 1$. Tổng khoản chi của dự án đến thời điểm đó là $C(x) = kx$ ($k$ là hằng số). Để tại mọi thời điểm $x \\ge 0$, quỹ luôn đủ bù cho khoản chi ($Q(x) \\ge C(x)$), hãy tìm giá trị lớn nhất của $k$.",
+      "answer": ["3"],
+      "explain": "Cần $4x^3 + 1 \\ge kx,\\; \\forall x \\ge 0$. Với $x = 0$, $1 \\ge 0$ luôn đúng. Với $x > 0$, bất đẳng thức tương đương $k \\le 4x^2 + \\dfrac{1}{x} = g(x)$. Ta có $g'(x) = 8x - \\dfrac{1}{x^2} = 0 \\Leftrightarrow x = \\dfrac{1}{2}$. Khi đó $\\min_{(0;+\\infty)} g(x) = g\\left(\\dfrac{1}{2}\\right) = 1 + 2 = 3$. Vậy $k_{\\max} = 3$."
+    },
+    {
+      "type": "short",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P3 - Câu 3] Hỏi có bao nhiêu cặp số nguyên dương $(a; b)$ để hàm số $y = \\dfrac{2x - a}{4x - b}$ có đồ thị trên $(1; +\\infty)$ như hình vẽ bên dưới (nghịch biến, liên tục và nằm hoàn toàn phía trên trục $Ox$)?<div style='margin:12px 0;text-align:center;'><svg viewBox='0 0 280 185' style='max-width:260px;width:100%;height:auto;background:#ffffff;border-radius:10px;border:1px solid #cbd5e1;padding:6px;' xmlns='http://www.w3.org/2000/svg'><defs><marker id='ax33' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M0 0 L10 5 L0 10 z' fill='#0f172a'/></marker></defs><line x1='18' y1='150' x2='265' y2='150' stroke='#0f172a' stroke-width='1.5' marker-end='url(#ax33)'/><line x1='52' y1='175' x2='52' y2='15' stroke='#0f172a' stroke-width='1.5' marker-end='url(#ax33)'/><line x1='102' y1='85' x2='102' y2='150' stroke='#475569' stroke-width='1.4' stroke-dasharray='5,4'/><path d='M102 85 C115 104, 152 114, 256 118' fill='none' stroke='#0f172a' stroke-width='2'/><circle cx='102' cy='150' r='2.5' fill='#ffffff' stroke='#0f172a' stroke-width='1.5'/><text x='255' y='166' font-family='serif' font-style='italic' font-size='14' fill='#0f172a'>x</text><text x='60' y='24' font-family='serif' font-style='italic' font-size='14' fill='#0f172a'>y</text><text x='36' y='166' font-family='serif' font-style='italic' font-size='13' fill='#0f172a'>O</text><text x='98' y='168' font-family='serif' font-size='13' fill='#0f172a'>1</text></svg></div>",
+      "answer": ["1"],
+      "explain": "Ta có $y' = \\dfrac{4a - 2b}{(4x - b)^2}$ và tiệm cận đứng $x = \\dfrac{b}{4}$. Để đồ thị nghịch biến và không bị gián đoạn trên $(1; +\\infty)$ cần $\\begin{cases} 4a - 2b < 0 \\\\ \\dfrac{b}{4} \\le 1 \\end{cases} \\Leftrightarrow 0 < 2a < b \\le 4$ (thử $b = 4$ thì $\\lim_{x\\to 1^+} y = +\\infty$, không khớp điểm đầu hữu hạn tại $x = 1$, nên $b < 4$). Với $a, b \\in \\mathbb{Z}^+$, chỉ có duy nhất **1 cặp** $(a; b) = (1; 3)$."
+    },
+    {
+      "type": "short",
+      "topic": "Chương 2: Vectơ & Oxyz",
+      "question": "[P3 - Câu 4] Cho hình hộp $ABCD.A'B'C'D'$ có tất cả các cạnh bằng $1$, các góc $\\widehat{BAD} = \\widehat{A'AB} = \\widehat{A'AD} = 60^\\circ$. Gọi $P$ và $Q$ là các điểm xác định bởi $\\overrightarrow{AP} = \\overrightarrow{D'A}$ và $\\overrightarrow{C'Q} = \\overrightarrow{DC'}$. Tính độ dài đoạn thẳng $PQ$ (làm tròn đến một chữ số thập phân).",
+      "answer": ["5.7"],
+      "explain": "Đặt $\\overrightarrow{AB} = \\overrightarrow{a},\\; \\overrightarrow{AD} = \\overrightarrow{b},\\; \\overrightarrow{AA'} = \\overrightarrow{c}$ có độ dài bằng $1$ và tích vô hướng từng đôi bằng $\\dfrac{1}{2}$. Ta có $\\overrightarrow{PQ} = \\overrightarrow{AQ} - \\overrightarrow{AP} = (\\overrightarrow{AD} + 2\\overrightarrow{DC'}) + \\overrightarrow{AD'} = \\overrightarrow{AD} + 2(\\overrightarrow{AB} + \\overrightarrow{AA'}) + (\\overrightarrow{AD} + \\overrightarrow{AA'}) = 2\\overrightarrow{a} + 2\\overrightarrow{b} + 3\\overrightarrow{c}$. Suy ra $PQ^2 = 4 + 4 + 9 + 8\\cdot\\dfrac{1}{2} + 12\\cdot\\dfrac{1}{2} + 12\\cdot\\dfrac{1}{2} = 33 \\Rightarrow PQ = \\sqrt{33} \\approx 5{,}7$."
+    },
+    {
+      "type": "short",
+      "topic": "Chương 2: Vectơ & Oxyz",
+      "question": "[P3 - Câu 5] Trong không gian $Oxyz$, cho hình hộp $OABC.O'A'B'C'$ với $A(2; 3; 1),\\; C(-1; 2; 3),\\; O'(1; -2; 2)$. Vectơ $\\overrightarrow{d} = \\overrightarrow{OB} + \\overrightarrow{OC} + \\overrightarrow{OA'} + \\overrightarrow{OB'}$ có tọa độ là $(a; b; c)$. Tính $a + b + c$.",
+      "answer": ["32"],
+      "explain": "Do $OABC$ là hình bình hành nên $\\overrightarrow{OB} = \\overrightarrow{OA} + \\overrightarrow{OC} = (1; 5; 4)$. Lại có $\\overrightarrow{AA'} = \\overrightarrow{BB'} = \\overrightarrow{OO'} = (1; -2; 2) \\Rightarrow A'(3; 1; 3)$ và $B'(2; 3; 6)$. Suy ra $\\overrightarrow{d} = (1; 5; 4) + (-1; 2; 3) + (3; 1; 3) + (2; 3; 6) = (5; 11; 16) \\Rightarrow a + b + c = 32$."
+    },
+    {
+      "type": "short",
+      "topic": "Chương 3: Thống kê",
+      "question": "[P3 - Câu 6] Thống kê thời gian tự học môn Toán của $400$ học sinh lớp 12 trong một ngày, ta được bảng ghép nhóm sau:<table style='text-align:center;font-weight:400;font-size:0.9rem;'><tr><th>Thời gian (phút)</th><td>$[0;20)$</td><td>$[20;40)$</td><td>$[40;60)$</td><td>$[60;80)$</td><td>$[80;100)$</td></tr><tr><th>Số học sinh</th><td>$x$</td><td>120</td><td>$y$</td><td>70</td><td>60</td></tr></table>Biết rằng $x, y$ là các số nguyên dương và khoảng tứ phân vị của mẫu số liệu bằng $\\dfrac{845}{21}$. Khi đó, thời gian tự học trung bình của $400$ học sinh là bao nhiêu phút?",
+      "answer": ["48.5", "48.5phút"],
+      "explain": "Ta có $x + y = 400 - 120 - 70 - 60 = 150$. Do $x + 120 + y = 270 < 300 \\le 340$ nên $Q_3 \\in [60; 80)$: $Q_3 = 60 + \\dfrac{300 - 270}{70}\\cdot 20 = \\dfrac{480}{7}$. Suy ra $Q_1 = \\dfrac{480}{7} - \\dfrac{845}{21} = \\dfrac{85}{3} \\in [20; 40)$. Từ $20 + \\dfrac{100 - x}{120}\\cdot 20 = \\dfrac{85}{3} \\Rightarrow x = 50 \\Rightarrow y = 100$. Thời gian trung bình: $\\overline{x} = \\dfrac{50\\cdot 10 + 120\\cdot 30 + 100\\cdot 50 + 70\\cdot 70 + 60\\cdot 90}{400} = 48{,}5$ (phút)."
+    }
+  ]
+}

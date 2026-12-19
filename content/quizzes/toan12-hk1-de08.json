@@ -1,0 +1,252 @@
+{
+  "title": "Toán 12 — Đề ôn tập HK1 (Đề số 8)",
+  "description": "22 câu theo cấu trúc mới (12 Trắc nghiệm, 4 Đúng/Sai, 6 Trả lời ngắn) bám sát SGK Kết nối tri thức, kèm đồ thị và lời giải chi tiết.",
+  "questions": [
+    {
+      "type": "mcq",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P1 - Câu 1] Có bao nhiêu giá trị nguyên của $m \\in (-9; 9)$ để hàm số $y = x^3 - 3x^2 + 2mx + m$ không có điểm cực trị?",
+      "options": [
+        "$3$.",
+        "$5$.",
+        "$7$.",
+        "$9$."
+      ],
+      "answer": 2,
+      "explain": "Ta có $y' = 3x^2 - 6x + 2m$. Hàm số không có cực trị $\\Leftrightarrow \\Delta' = 9 - 6m \\le 0 \\Leftrightarrow m \\ge \\dfrac{3}{2}$. Với $m \\in \\mathbb{Z} \\cap (-9; 9)$, có $m \\in \\{2; 3; 4; 5; 6; 7; 8\\}$ (**7 giá trị**)."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P1 - Câu 2] Tọa độ của chất điểm chuyển động dọc trục $Ox$ là $x(t) = t^3 - 6t^2 + 9t$ ($t \\ge 0$). Trong khoảng thời gian nào vận tốc $v(t) = x'(t)$ của chất điểm giảm?",
+      "options": [
+        "$t \\in (0; 2)$.",
+        "$t \\in (0; 3)$.",
+        "$t = 2$.",
+        "$t \\in (2; +\\infty)$."
+      ],
+      "answer": 0,
+      "explain": "Ta có $v(t) = 3t^2 - 12t + 9 \\Rightarrow v'(t) = 6t - 12 < 0 \\Leftrightarrow t < 2$. Kết hợp $t \\ge 0$, vận tốc giảm trên **$t \\in (0; 2)$**."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P1 - Câu 3] Cho hàm số $y = 2x^3 - 3x^2 - m$. Trên đoạn $[-1; 1]$ hàm số có giá trị nhỏ nhất là $-1$. Tính $m$.",
+      "options": [
+        "$m = -6$.",
+        "$m = -3$.",
+        "$m = -4$.",
+        "$m = -5$."
+      ],
+      "answer": 2,
+      "explain": "Ta có $y' = 6x^2 - 6x = 0 \\Leftrightarrow x = 0$ hoặc $x = 1$. Tính $y(-1) = -5 - m,\\; y(0) = -m,\\; y(1) = -1 - m \\Rightarrow \\min_{[-1;1]} y = -5 - m = -1 \\Leftrightarrow m = -4$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P1 - Câu 4] Cho đồ thị hàm số $y = f(x)$ như hình vẽ bên dưới. Khẳng định nào sau đây là đúng?<div style='margin:12px 0;text-align:center;'><svg viewBox='0 0 250 210' style='max-width:240px;width:100%;height:auto;background:#ffffff;border-radius:10px;border:1px solid #cbd5e1;padding:6px;' xmlns='http://www.w3.org/2000/svg'><defs><marker id='ax84' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M0 0 L10 5 L0 10 z' fill='#0f172a'/></marker></defs><line x1='15' y1='118' x2='238' y2='118' stroke='#0f172a' stroke-width='1.5' marker-end='url(#ax84)'/><line x1='125' y1='202' x2='125' y2='15' stroke='#0f172a' stroke-width='1.5' marker-end='url(#ax84)'/><line x1='18' y1='84' x2='232' y2='84' stroke='#475569' stroke-width='1.3' stroke-dasharray='5,4'/><path d='M138 20 C146 58, 172 75, 232 80' fill='none' stroke='#0f172a' stroke-width='2'/><path d='M18 92 C66 96, 86 108, 92 118 C102 136, 110 164, 114 200' fill='none' stroke='#0f172a' stroke-width='2'/><text x='228' y='134' font-family='serif' font-style='italic' font-size='14' fill='#0f172a'>x</text><text x='110' y='24' font-family='serif' font-style='italic' font-size='14' fill='#0f172a'>y</text><text x='130' y='134' font-family='serif' font-style='italic' font-size='13' fill='#0f172a'>O</text><text x='110' y='80' font-family='serif' font-size='12' fill='#0f172a'>1</text><text x='74' y='134' font-family='serif' font-size='12' fill='#0f172a'>-1</text></svg></div>",
+      "options": [
+        "Đồ thị hàm số có tiệm cận đứng $x = 0$, tiệm cận ngang $y = 1$.",
+        "Hàm số có hai cực trị.",
+        "Đồ thị hàm số chỉ có một đường tiệm cận.",
+        "Hàm số đồng biến trong khoảng $(-\\infty; 0)$ và $(0; +\\infty)$."
+      ],
+      "answer": 0,
+      "explain": "Đồ thị nhận trục $Oy$ ($x = 0$) làm tiệm cận đứng và đường thẳng $y = 1$ làm tiệm cận ngang, đồng thời nghịch biến trên từng khoảng xác định và không có cực trị."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P1 - Câu 5] Đồ thị hàm số nào sau đây cắt trục tung tại điểm có tung độ âm?",
+      "options": [
+        "$y = \\dfrac{x - 1}{x - 3}$.",
+        "$y = \\dfrac{x + 1}{x + 4}$.",
+        "$y = \\dfrac{x - 1}{x + 2}$.",
+        "$y = \\dfrac{2x + 1}{x + 5}$."
+      ],
+      "answer": 2,
+      "explain": "Thay $x = 0$ vào $y = \\dfrac{x - 1}{x + 2}$ được $y = -\\dfrac{1}{2} < 0$; ba hàm còn lại đều cho tung độ dương."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P1 - Câu 6] Hãy xác định $a, b$ để hàm số $y = \\dfrac{2 - ax}{x + b}$ có đồ thị như hình vẽ (tiệm cận đứng $x = 2$, tiệm cận ngang $y = 1$, đi qua $(-2; 0)$ và $(0; -1)$):<div style='margin:12px 0;text-align:center;'><svg viewBox='0 0 250 210' style='max-width:240px;width:100%;height:auto;background:#ffffff;border-radius:10px;border:1px solid #cbd5e1;padding:6px;' xmlns='http://www.w3.org/2000/svg'><defs><marker id='ax86' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M0 0 L10 5 L0 10 z' fill='#0f172a'/></marker></defs><line x1='15' y1='118' x2='238' y2='118' stroke='#0f172a' stroke-width='1.5' marker-end='url(#ax86)'/><line x1='95' y1='202' x2='95' y2='15' stroke='#0f172a' stroke-width='1.5' marker-end='url(#ax86)'/><line x1='18' y1='86' x2='232' y2='86' stroke='#475569' stroke-width='1.2'/><line x1='140' y1='18' x2='140' y2='200' stroke='#475569' stroke-width='1.2'/><path d='M152 20 C162 58, 184 76, 232 82' fill='none' stroke='#0f172a' stroke-width='2'/><path d='M18 106 C50 112, 80 124, 95 144 C108 162, 118 180, 126 200' fill='none' stroke='#0f172a' stroke-width='2'/><text x='228' y='134' font-family='serif' font-style='italic' font-size='14' fill='#0f172a'>x</text><text x='102' y='24' font-family='serif' font-style='italic' font-size='14' fill='#0f172a'>y</text><text x='80' y='134' font-family='serif' font-style='italic' font-size='13' fill='#0f172a'>O</text><text x='145' y='134' font-family='serif' font-size='12' fill='#0f172a'>2</text><text x='42' y='134' font-family='serif' font-size='12' fill='#0f172a'>-2</text><text x='101' y='82' font-family='serif' font-size='12' fill='#0f172a'>1</text><text x='101' y='150' font-family='serif' font-size='12' fill='#0f172a'>-1</text></svg></div>",
+      "options": [
+        "$a = 1;\\; b = -2$.",
+        "$a = b = 2$.",
+        "$a = -1;\\; b = -2$.",
+        "$a = b = -2$."
+      ],
+      "answer": 2,
+      "explain": "Tiệm cận đứng $x = -b = 2 \\Rightarrow b = -2$. Tiệm cận ngang $y = -a = 1 \\Rightarrow a = -1$ (thử $x = -2 \\Rightarrow y = 0$, khớp đồ thị)."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 2: Vectơ & Oxyz",
+      "question": "[P1 - Câu 7] Cho $|\\overrightarrow{a}| = 2,\\; |\\overrightarrow{b}| = 6$, góc giữa hai vectơ $\\overrightarrow{a}$ và $\\overrightarrow{b}$ bằng $120^\\circ$. Khẳng định nào dưới đây đúng?",
+      "options": [
+        "$\\overrightarrow{a}\\cdot\\overrightarrow{b} = 12$.",
+        "$\\overrightarrow{a}\\cdot\\overrightarrow{b} = -6$.",
+        "$\\overrightarrow{a}\\cdot\\overrightarrow{b} = 40$.",
+        "$\\overrightarrow{a}\\cdot\\overrightarrow{b} = 6\\sqrt{3}$."
+      ],
+      "answer": 1,
+      "explain": "Ta có $\\overrightarrow{a}\\cdot\\overrightarrow{b} = 2\\cdot 6\\cdot\\cos 120^\\circ = 12\\cdot\\left(-\\dfrac{1}{2}\\right) = -6$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 2: Vectơ & Oxyz",
+      "question": "[P1 - Câu 8] Cho hình hộp $ABCD.A'B'C'D'$. Đặt $\\overrightarrow{CB} = \\overrightarrow{a},\\; \\overrightarrow{CD} = \\overrightarrow{b},\\; \\overrightarrow{CC'} = \\overrightarrow{c}$. Mệnh đề nào sau đây đúng?",
+      "options": [
+        "$\\overrightarrow{CA'} = \\overrightarrow{a} - \\overrightarrow{b} + \\overrightarrow{c}$.",
+        "$\\overrightarrow{CA'} = -\\overrightarrow{a} + \\overrightarrow{b} + \\overrightarrow{c}$.",
+        "$\\overrightarrow{CA'} = \\overrightarrow{a} + \\overrightarrow{b} + \\overrightarrow{c}$.",
+        "$\\overrightarrow{AC'} = \\overrightarrow{a} + \\overrightarrow{b} - \\overrightarrow{c}$."
+      ],
+      "answer": 2,
+      "explain": "Theo quy tắc hình hộp xuất phát từ đỉnh $C$: $\\overrightarrow{CA'} = \\overrightarrow{CB} + \\overrightarrow{CD} + \\overrightarrow{CC'} = \\overrightarrow{a} + \\overrightarrow{b} + \\overrightarrow{c}$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 2: Vectơ & Oxyz",
+      "question": "[P1 - Câu 9] Trong không gian, cho hình lập phương $ABCD.A'B'C'D'$ có cạnh bằng $1$, điểm $A$ trùng gốc tọa độ $O$ và các điểm $B, D, A'$ lần lượt thuộc các tia $Ox, Oy, Oz$. Tọa độ vectơ $\\overrightarrow{A'C'}$ là",
+      "options": [
+        "$(1; 0; 1)$.",
+        "$(0; 1; 1)$.",
+        "$(1; 1; 0)$.",
+        "$(1; 1; 1)$."
+      ],
+      "answer": 2,
+      "explain": "Ta có $B(1;0;0), D(0;1;0), A'(0;0;1) \\Rightarrow C(1;1;0)$. Do $\\overrightarrow{A'C'} = \\overrightarrow{AC}$ nên $\\overrightarrow{A'C'} = (1; 1; 0)$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 2: Vectơ & Oxyz",
+      "question": "[P1 - Câu 10] Trong hệ trục tọa độ $Oxyz$, cho hai vectơ $\\overrightarrow{d} = (-1; -1; -4)$ và $\\overrightarrow{m} = (1; 1; -1)$. Tính góc giữa hai vectơ $\\overrightarrow{d}$ và $\\overrightarrow{m}$ (làm tròn đến hàng phần mười).",
+      "options": [
+        "$136{,}9^\\circ$.",
+        "$39{,}3^\\circ$.",
+        "$74{,}2^\\circ$.",
+        "$87{,}6^\\circ$."
+      ],
+      "answer": 2,
+      "explain": "Ta có $\\cos(\\overrightarrow{d}, \\overrightarrow{m}) = \\dfrac{-1 - 1 + 4}{\\sqrt{18}\\cdot\\sqrt{3}} = \\dfrac{2}{3\\sqrt{6}} = \\dfrac{\\sqrt{6}}{9} \\Rightarrow (\\overrightarrow{d}, \\overrightarrow{m}) \\approx 74{,}2^\\circ$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 3: Thống kê",
+      "question": "[P1 - Câu 11] Một vườn thú ghi lại tuổi thọ (năm) của $20$ con hổ như sau:<table style='text-align:center;font-weight:400;font-size:0.88rem;'><tr><th>Tuổi thọ</th><td>$[14;15)$</td><td>$[15;16)$</td><td>$[16;17)$</td><td>$[17;18)$</td><td>$[18;19)$</td></tr><tr><th>Số con hổ</th><td>1</td><td>3</td><td>8</td><td>6</td><td>2</td></tr></table>Nhóm chứa tứ phân vị thứ ba là",
+      "options": [
+        "$[15; 16)$.",
+        "$[16; 17)$.",
+        "$[17; 18)$.",
+        "$[18; 19)$."
+      ],
+      "answer": 2,
+      "explain": "Ta có $\\dfrac{3n}{4} = 15$. Tần số tích lũy đến nhóm 3 là $1 + 3 + 8 = 12 < 15$, đến nhóm 4 là $18 \\ge 15$ nên $Q_3$ thuộc **$[17; 18)$**."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 3: Thống kê",
+      "question": "[P1 - Câu 12] Kết quả kiểm tra môn Tiếng Anh của $40$ học sinh lớp 12A:<table style='text-align:center;font-weight:400;font-size:0.88rem;'><tr><th>Nhóm</th><td>$[0;2)$</td><td>$[2;4)$</td><td>$[4;6)$</td><td>$[6;8)$</td><td>$[8;10]$</td></tr><tr><th>Tần số</th><td>3</td><td>5</td><td>5</td><td>25</td><td>2</td></tr></table>Phương sai của mẫu số liệu ghép nhóm trên là",
+      "options": [
+        "$4{,}15$.",
+        "$4{,}09$.",
+        "$4{,}19$.",
+        "$4{,}29$."
+      ],
+      "answer": 2,
+      "explain": "Giá trị đại diện $1; 3; 5; 7; 9$. Số trung bình $\\overline{x} = 5{,}9$; phương sai $s^2 = \\dfrac{3(1-5{,}9)^2 + 5(3-5{,}9)^2 + 5(5-5{,}9)^2 + 25(7-5{,}9)^2 + 2(9-5{,}9)^2}{40} = 4{,}19$."
+    },
+    {
+      "type": "tf",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P2 - Câu 1] Cho hàm số $y = \\ln(2x - 1) - x^2$.",
+      "statements": [
+        { "text": "Tập xác định của hàm số đã cho là $\\left(\\dfrac{1}{2}; +\\infty\\right)$.", "answer": true },
+        { "text": "Đạo hàm của hàm số đã cho là $y' = \\dfrac{1 + 2x - 4x^2}{2x - 1}$.", "answer": false },
+        { "text": "Phương trình $y' = 0$ có hai nghiệm phân biệt.", "answer": false },
+        { "text": "Giá trị lớn nhất của hàm số đã cho là $-1$.", "answer": true }
+      ],
+      "explain": "**a) Đúng:** $2x - 1 > 0 \\Leftrightarrow x > \\dfrac{1}{2}$. **b) Sai:** $y' = \\dfrac{2}{2x - 1} - 2x = \\dfrac{-4x^2 + 2x + 2}{2x - 1}$. **c) Sai:** $y' = 0 \\Leftrightarrow x = 1$ (nhận) hoặc $x = -\\dfrac{1}{2}$ (loại), chỉ có 1 nghiệm. **d) Đúng:** $\\max y = y(1) = \\ln 1 - 1 = -1$."
+    },
+    {
+      "type": "tf",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P2 - Câu 2] Cho hàm số $y = \\dfrac{-5x - 7}{1 - 10x}$. Xét tính đúng-sai của các khẳng định sau:",
+      "statements": [
+        { "text": "$\\lim\\limits_{x \\to \\left(\\frac{1}{10}\\right)^-} y = +\\infty$.", "answer": false },
+        { "text": "$\\lim\\limits_{x \\to -\\infty} y = -\\dfrac{1}{2}$.", "answer": false },
+        { "text": "Tiệm cận đứng của đồ thị hàm số là đường thẳng $x = \\dfrac{1}{10}$.", "answer": true },
+        { "text": "Tiệm cận ngang của đồ thị hàm số là đường thẳng $y = \\dfrac{1}{2}$.", "answer": true }
+      ],
+      "explain": "**a) Sai:** Khi $x \\to \\left(\\dfrac{1}{10}\\right)^-$ thì tử $\\to -\\dfrac{15}{2} < 0$ và mẫu $\\to 0^+$ nên giới hạn bằng $-\\infty$. **b) Sai:** $\\lim\\limits_{x\\to -\\infty} y = \\dfrac{-5}{-10} = \\dfrac{1}{2}$. **c, d) Đúng.**"
+    },
+    {
+      "type": "tf",
+      "topic": "Chương 2: Vectơ & Oxyz",
+      "question": "[P2 - Câu 3] Trong không gian $Oxyz$, cho $\\overrightarrow{OA} = 2\\overrightarrow{i} + 2\\overrightarrow{j} + 2\\overrightarrow{k},\\; B(-2; 2; 0)$ và $C(4; 1; -1)$.",
+      "statements": [
+        { "text": "Tọa độ của điểm $A$ là $A(2; 2; 2)$.", "answer": true },
+        { "text": "Tọa độ của vectơ $\\overrightarrow{BC}$ là $\\overrightarrow{BC} = (-6; 1; 1)$.", "answer": false },
+        { "text": "Tọa độ trung điểm của đoạn thẳng $AC$ là $I(2; -1; -3)$.", "answer": false },
+        { "text": "Độ dài của vectơ $\\overrightarrow{AB} + \\overrightarrow{AC}$ là $\\sqrt{30}$.", "answer": true }
+      ],
+      "explain": "**a) Đúng.** **b) Sai:** $\\overrightarrow{BC} = (6; -1; -1)$. **c) Sai:** Trung điểm $AC$ là $\\left(3; \\dfrac{3}{2}; \\dfrac{1}{2}\\right)$. **d) Đúng:** $\\overrightarrow{AB} + \\overrightarrow{AC} = (-4;0;-2) + (2;-1;-3) = (-2;-1;-5)$ có độ dài $\\sqrt{4 + 1 + 25} = \\sqrt{30}$."
+    },
+    {
+      "type": "tf",
+      "topic": "Chương 3: Thống kê",
+      "question": "[P2 - Câu 4] Cân nặng của một số quả mít trong một khu vườn được thống kê ở bảng sau:<table style='text-align:center;font-weight:400;font-size:0.88rem;'><tr><th>Cân nặng (kg)</th><td>$[4;6)$</td><td>$[6;8)$</td><td>$[8;10)$</td><td>$[10;12)$</td><td>$[12;14)$</td></tr><tr><th>Số quả mít</th><td>6</td><td>12</td><td>19</td><td>9</td><td>4</td></tr></table>",
+      "statements": [
+        { "text": "Cỡ mẫu của mẫu số liệu ghép nhóm là $50$.", "answer": true },
+        { "text": "Số trung bình của mẫu số liệu ghép nhóm là $\\overline{x} = 8{,}72$.", "answer": true },
+        { "text": "Phương sai của mẫu số liệu ghép nhóm (làm tròn đến hàng phần trăm) là $4{,}80$.", "answer": true },
+        { "text": "Độ lệch chuẩn của mẫu số liệu ghép nhóm (làm tròn đến hàng phần trăm) là $23{,}04$.", "answer": false }
+      ],
+      "explain": "**a) Đúng:** $n = 50$. **b) Đúng:** $\\overline{x} = 8{,}72$. **c) Đúng:** $s^2 \\approx 4{,}80$. **d) Sai:** Độ lệch chuẩn là $s = \\sqrt{4{,}80} \\approx 2{,}19$ (không phải bình phương lên $23{,}04$)."
+    },
+    {
+      "type": "short",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P3 - Câu 1] Cho hàm số $y = \\dfrac{3x^2 + 17x + 23}{x + 4}$ có đồ thị $(C)$. Gọi $d$ là khoảng cách giữa hai điểm cực trị của $(C)$ và $d_1$ là khoảng cách từ điểm cực tiểu của $(C)$ đến gốc tọa độ. Giá trị của $d^2 + d_1^2$ bằng bao nhiêu?",
+      "answer": ["158"],
+      "explain": "Ta có $y' = \\dfrac{3x^2 + 24x + 45}{(x + 4)^2} = 0 \\Leftrightarrow x = -5$ hoặc $x = -3$. Điểm cực đại $A(-5; -13)$ và điểm cực tiểu $B(-3; -1)$. Suy ra $d^2 = AB^2 = 2^2 + 12^2 = 148$ và $d_1^2 = OB^2 = (-3)^2 + (-1)^2 = 10 \\Rightarrow d^2 + d_1^2 = 158$."
+    },
+    {
+      "type": "short",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P3 - Câu 2] Cho hàm số $y = f(x) = -x^3 + 3x^2 - 4$ có đồ thị $(C)$. Đường thẳng đi qua hai điểm cực trị của $(C)$ là đồ thị hàm số $g(x) = ax + b$. Gọi $M, m$ lần lượt là giá trị lớn nhất, giá trị nhỏ nhất của hàm số $h(x) = \\sqrt{-x(ax + b)}$. Tính giá trị của $\\sqrt{8}\\cdot(300M - 20m)$.",
+      "answer": ["1200"],
+      "explain": "Hai điểm cực trị của $(C)$ là $(0; -4)$ và $(2; 0) \\Rightarrow g(x) = 2x - 4$. Khi đó $h(x) = \\sqrt{4x - 2x^2}$ xác định trên $[0; 2]$. Ta có $M = h(1) = \\sqrt{2}$ và $m = h(0) = h(2) = 0$. Vậy $\\sqrt{8}\\cdot(300\\sqrt{2} - 0) = 1200$."
+    },
+    {
+      "type": "short",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P3 - Câu 3] Số lượng người dùng một ứng dụng mới được mô hình hóa bởi $N(t) = \\dfrac{a}{b + e^{-0{,}50t}}$ ($t$ tính bằng tháng). Tại thời điểm ban đầu $t = 0$, có $26$ người dùng và đang tăng với tốc độ $11$ người/tháng. Theo mô hình này, số lượng người dùng tối đa là bao nhiêu (làm tròn đến hàng đơn vị)?",
+      "answer": ["169"],
+      "explain": "Ta có $N(0) = \\dfrac{a}{b + 1} = 26$ và $N'(0) = \\dfrac{0{,}5a}{(b + 1)^2} = \\dfrac{0{,}5\\cdot 26}{b + 1} = 11 \\Rightarrow b + 1 = \\dfrac{13}{11} \\Rightarrow b = \\dfrac{2}{11},\\; a = \\dfrac{338}{11}$. Số người dùng tối đa là $\\lim\\limits_{t\\to+\\infty} N(t) = \\dfrac{a}{b} = \\dfrac{338}{2} = 169$."
+    },
+    {
+      "type": "short",
+      "topic": "Chương 2: Vectơ & Oxyz",
+      "question": "[P3 - Câu 4] Cho hình lập phương $ABCD.A'B'C'D'$ có đường chéo $A'C = \\dfrac{3}{16}$. Gọi $O$ là tâm hình vuông $ABCD$ và điểm $S$ thỏa mãn $\\overrightarrow{OS} = \\overrightarrow{OA} + \\overrightarrow{OB} + \\overrightarrow{OC} + \\overrightarrow{OD} + \\overrightarrow{OA'} + \\overrightarrow{OB'} + \\overrightarrow{OC'} + \\overrightarrow{OD'}$. Biết $OS = \\dfrac{a\\sqrt{3}}{b}$ với $a, b \\in \\mathbb{N}$ và $\\dfrac{a}{b}$ tối giản. Tính $P = a^2 + b^2$.",
+      "answer": ["17"],
+      "explain": "Cạnh hình lập phương là $AA' = \\dfrac{A'C}{\\sqrt{3}} = \\dfrac{\\sqrt{3}}{16}$. Gọi $O'$ là tâm đáy $A'B'C'D'$, ta có $\\overrightarrow{OA} + \\overrightarrow{OB} + \\overrightarrow{OC} + \\overrightarrow{OD} = \\overrightarrow{0}$ và $\\overrightarrow{OA'} + \\overrightarrow{OB'} + \\overrightarrow{OC'} + \\overrightarrow{OD'} = 4\\overrightarrow{OO'}$. Suy ra $OS = 4OO' = 4\\cdot\\dfrac{\\sqrt{3}}{16} = \\dfrac{\\sqrt{3}}{4} \\Rightarrow a = 1,\\; b = 4 \\Rightarrow P = 17$."
+    },
+    {
+      "type": "short",
+      "topic": "Chương 2: Vectơ & Oxyz",
+      "question": "[P3 - Câu 5] Trong không gian $Oxyz$, cho tam giác $ABC$ có $A(1; 2; 3),\\; B(2; -1; 3),\\; C(-1; 1; 1)$. Biết chân đường cao hạ từ $A$ xuống $BC$ là $H(a; b; c)$. Giá trị của $P = 17(a + b + c)$ bằng bao nhiêu?",
+      "answer": ["41"],
+      "explain": "Ta có $\\overrightarrow{BC} = (-3; 2; -2)$, $H = B + k\\overrightarrow{BC} = (2 - 3k; -1 + 2k; 3 - 2k)$ và $\\overrightarrow{AH} = (1 - 3k; -3 + 2k; -2k)$. Giải $\\overrightarrow{AH}\\cdot\\overrightarrow{BC} = 0 \\Leftrightarrow -3(1-3k) + 2(-3+2k) + 4k = 0 \\Leftrightarrow 17k = 9 \\Leftrightarrow k = \\dfrac{9}{17}$. Suy ra $a + b + c = 4 - 3k = \\dfrac{41}{17} \\Rightarrow P = 41$."
+    },
+    {
+      "type": "short",
+      "topic": "Chương 3: Thống kê",
+      "question": "[P3 - Câu 6] Bảng sau biểu diễn cân nặng (gam) của một số quả dưa lưới thu hoạch được:<table style='text-align:center;font-weight:400;font-size:0.88rem;'><tr><th>Cân nặng (g)</th><td>$[600;650)$</td><td>$[650;700)$</td><td>$[700;750)$</td><td>$[750;800)$</td><td>$[800;850)$</td></tr><tr><th>Tần số</th><td>14</td><td>40</td><td>13</td><td>10</td><td>3</td></tr></table>Tìm phương sai của mẫu số liệu ghép nhóm trên (làm tròn đến hàng đơn vị).",
+      "answer": ["2631"],
+      "explain": "Cỡ mẫu $n = 80$, giá trị đại diện $625; 675; 725; 775; 825$. Số trung bình $\\overline{x} = 692{,}5$; phương sai $s^2 = \\dfrac{1}{80}\\sum m_i c_i^2 - 692{,}5^2 = 2631{,}25 \\approx 2631$."
+    }
+  ]
+}

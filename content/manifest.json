@@ -1,6 +1,12 @@
 {
   "notes": [
     {
+      "subject": "Toán 12",
+      "title": "Tổng hợp kiến thức trọng tâm HK1 (Chương 1 – 2 – 3)",
+      "desc": "Ứng dụng đạo hàm khảo sát hàm số, Vectơ & hệ trục tọa độ Oxyz, Mẫu số liệu ghép nhóm (bám sát SGK Kết nối tri thức).",
+      "file": "toan12-hk1-tong-hop.md"
+    },
+    {
       "subject": "Sinh 12",
       "title": "Tổng hợp kiến thức HK1 (Bài 7 – Bài 13)",
       "desc": "Cấu trúc NST, Mendel & Mở rộng, Liên kết – Hoán vị gene, Đột biến NST, Di truyền người.",
@@ -14,6 +20,66 @@
     }
   ],
   "quizzes": [
+    {
+      "subject": "Toán 12",
+      "title": "Đề ôn tập cuối HK1 — Đề số 1",
+      "desc": "22 câu cấu trúc mới (12 Trắc nghiệm, 4 Đúng/Sai, 6 Trả lời ngắn) kèm đồ thị, hình vẽ và lời giải chi tiết.",
+      "file": "toan12-hk1-de01.json"
+    },
+    {
+      "subject": "Toán 12",
+      "title": "Đề ôn tập cuối HK1 — Đề số 2",
+      "desc": "22 câu cấu trúc mới (12 Trắc nghiệm, 4 Đúng/Sai, 6 Trả lời ngắn) kèm đồ thị hàm phân thức và lời giải chi tiết.",
+      "file": "toan12-hk1-de02.json"
+    },
+    {
+      "subject": "Toán 12",
+      "title": "Đề ôn tập cuối HK1 — Đề số 3",
+      "desc": "22 câu cấu trúc mới (12 Trắc nghiệm, 4 Đúng/Sai, 6 Trả lời ngắn) kèm đồ thị, bảng biến thiên và lời giải chi tiết.",
+      "file": "toan12-hk1-de03.json"
+    },
+    {
+      "subject": "Toán 12",
+      "title": "Đề ôn tập cuối HK1 — Đề số 4",
+      "desc": "22 câu cấu trúc mới (12 Trắc nghiệm, 4 Đúng/Sai, 6 Trả lời ngắn) kèm đồ thị, bảng biến thiên và lời giải chi tiết.",
+      "file": "toan12-hk1-de04.json"
+    },
+    {
+      "subject": "Toán 12",
+      "title": "Đề ôn tập cuối HK1 — Đề số 5",
+      "desc": "22 câu cấu trúc mới (12 Trắc nghiệm, 4 Đúng/Sai, 6 Trả lời ngắn) kèm bảng biến thiên và lời giải chi tiết.",
+      "file": "toan12-hk1-de05.json"
+    },
+    {
+      "subject": "Toán 12",
+      "title": "Đề ôn tập cuối HK1 — Đề số 6",
+      "desc": "22 câu cấu trúc mới (12 Trắc nghiệm, 4 Đúng/Sai, 6 Trả lời ngắn) kèm đồ thị, bảng số liệu và lời giải chi tiết.",
+      "file": "toan12-hk1-de06.json"
+    },
+    {
+      "subject": "Toán 12",
+      "title": "Đề ôn tập cuối HK1 — Đề số 7",
+      "desc": "22 câu cấu trúc mới (12 Trắc nghiệm, 4 Đúng/Sai, 6 Trả lời ngắn) kèm đồ thị, bảng biến thiên và lời giải chi tiết.",
+      "file": "toan12-hk1-de07.json"
+    },
+    {
+      "subject": "Toán 12",
+      "title": "Đề ôn tập cuối HK1 — Đề số 8",
+      "desc": "22 câu cấu trúc mới (12 Trắc nghiệm, 4 Đúng/Sai, 6 Trả lời ngắn) kèm đồ thị hàm phân thức và lời giải chi tiết.",
+      "file": "toan12-hk1-de08.json"
+    },
+    {
+      "subject": "Toán 12",
+      "title": "Đề ôn tập cuối HK1 — Đề số 9",
+      "desc": "22 câu cấu trúc mới (12 Trắc nghiệm, 4 Đúng/Sai, 6 Trả lời ngắn) kèm đồ thị hàm bậc ba, phân thức và lời giải chi tiết.",
+      "file": "toan12-hk1-de09.json"
+    },
+    {
+      "subject": "Toán 12",
+      "title": "Đề ôn tập cuối HK1 — Đề số 10",
+      "desc": "22 câu cấu trúc mới (12 Trắc nghiệm, 4 Đúng/Sai, 6 Trả lời ngắn) kèm đồ thị, bảng biến thiên và lời giải chi tiết.",
+      "file": "toan12-hk1-de10.json"
+    },
     {
       "subject": "Sinh 12",
       "title": "Đề ôn tập HK1 — Phần 1 (Bài 7 – Bài 10)",

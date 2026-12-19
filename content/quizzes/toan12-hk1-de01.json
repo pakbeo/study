@@ -1,0 +1,252 @@
+{
+  "title": "Toán 12 — Đề ôn tập HK1 (Đề số 1)",
+  "description": "22 câu theo cấu trúc mới (12 Trắc nghiệm, 4 Đúng/Sai, 6 Trả lời ngắn) bám sát SGK Kết nối tri thức, kèm lời giải chi tiết.",
+  "questions": [
+    {
+      "type": "mcq",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P1 - Câu 1] Trong các hàm số cho dưới đây, hàm số nào đồng biến trên $\\mathbb{R}$?",
+      "options": [
+        "$y = \\left(\\dfrac{2024}{2025}\\right)^x$.",
+        "$y = \\log_{2025} x$.",
+        "$y = \\ln x$.",
+        "$y = e^x$."
+      ],
+      "answer": 3,
+      "explain": "Hàm số $y = e^x$ xác định trên $\\mathbb{R}$ và có $y' = e^x > 0$ với mọi $x \\in \\mathbb{R}$ nên đồng biến trên $\\mathbb{R}$. Các hàm $\\log_{2025} x$, $\\ln x$ chỉ xác định trên $(0;+\\infty)$; hàm $\\left(\\frac{2024}{2025}\\right)^x$ có cơ số nhỏ hơn $1$ nên nghịch biến trên $\\mathbb{R}$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P1 - Câu 2] Cho hàm số $y = f(x)$ có đạo hàm $f'(x) = x(x^2 - 2x)(x + 3)^2$ với mọi số thực $x$. Số điểm cực tiểu của hàm số $y = f(x)$ là",
+      "options": [
+        "$0$.",
+        "$1$.",
+        "$2$.",
+        "$3$."
+      ],
+      "answer": 1,
+      "explain": "Ta có $f'(x) = x^2(x - 2)(x + 3)^2$. Vì $x^2 \\ge 0$ và $(x + 3)^2 \\ge 0$ với mọi $x$ nên $f'(x)$ chỉ đổi dấu khi qua nghiệm đơn $x = 2$ (từ âm sang dương). Vậy hàm số có **1 điểm cực tiểu** là $x = 2$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P1 - Câu 3] Giá trị nhỏ nhất của hàm số $y = x - 5 + \\dfrac{1}{x}$ trên khoảng $(0; +\\infty)$ bằng bao nhiêu?",
+      "options": [
+        "$0$.",
+        "$-1$.",
+        "$-3$.",
+        "$-2$."
+      ],
+      "answer": 2,
+      "explain": "Ta có $y' = 1 - \\dfrac{1}{x^2} = \\dfrac{x^2 - 1}{x^2}$. Trên $(0; +\\infty)$, $y' = 0 \\Leftrightarrow x = 1$; $y' < 0$ trên $(0; 1)$ và $y' > 0$ trên $(1; +\\infty)$. Vậy $\\min_{(0;+\\infty)} y = y(1) = 1 - 5 + 1 = -3$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P1 - Câu 4] Tìm $m$ để tiệm cận đứng của đồ thị hàm số $y = \\dfrac{x + 3}{x + m - 1}$ đi qua điểm $A(5; 2)$.",
+      "options": [
+        "$m = -4$.",
+        "$m = -1$.",
+        "$m = 6$.",
+        "$m = 4$."
+      ],
+      "answer": 0,
+      "explain": "Đồ thị có tiệm cận đứng là $x = 1 - m$ (điều kiện $1 - m + 3 \\ne 0 \\Leftrightarrow m \\ne 4$). Đường thẳng này đi qua $A(5; 2)$ nên $1 - m = 5 \\Leftrightarrow m = -4$ (thỏa mãn)."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P1 - Câu 5] Cho hàm số $y = \\dfrac{ax + b}{cx + d}$ có đồ thị là đường cong như hình vẽ bên.<div style='margin:12px 0;text-align:center;'><svg viewBox='0 0 280 230' style='max-width:270px;width:100%;height:auto;background:#ffffff;border-radius:10px;border:1px solid #cbd5e1;padding:6px;' xmlns='http://www.w3.org/2000/svg'><defs><marker id='ax15' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M0 0 L10 5 L0 10 z' fill='#0f172a'/></marker></defs><line x1='15' y1='140' x2='265' y2='140' stroke='#0f172a' stroke-width='1.5' marker-end='url(#ax15)'/><line x1='110' y1='220' x2='110' y2='15' stroke='#0f172a' stroke-width='1.5' marker-end='url(#ax15)'/><line x1='15' y1='115' x2='260' y2='115' stroke='#475569' stroke-width='1.4' stroke-dasharray='5,4'/><line x1='150' y1='18' x2='150' y2='218' stroke='#475569' stroke-width='1.4' stroke-dasharray='5,4'/><path d='M165 20 C175 75, 200 102, 260 108' fill='none' stroke='#0f172a' stroke-width='2'/><path d='M18 122 C85 128, 128 148, 138 218' fill='none' stroke='#0f172a' stroke-width='2'/><text x='255' y='156' font-family='serif' font-style='italic' font-size='14' fill='#0f172a'>x</text><text x='118' y='24' font-family='serif' font-style='italic' font-size='14' fill='#0f172a'>y</text><text x='115' y='156' font-family='serif' font-style='italic' font-size='13' fill='#0f172a'>O</text><text x='155' y='156' font-family='serif' font-size='13' fill='#0f172a'>1</text><text x='90' y='108' font-family='serif' font-size='12' fill='#0f172a'>1/2</text></svg></div>Tọa độ tâm đối xứng của đồ thị hàm số đã cho là",
+      "options": [
+        "$\\left(0; \\dfrac{1}{2}\\right)$.",
+        "$(1; 0)$.",
+        "$\\left(\\dfrac{1}{2}; 1\\right)$.",
+        "$\\left(1; \\dfrac{1}{2}\\right)$."
+      ],
+      "answer": 3,
+      "explain": "Đồ thị có tiệm cận đứng $x = 1$ và tiệm cận ngang $y = \\dfrac{1}{2}$. Tâm đối xứng là giao điểm của hai đường tiệm cận nên có tọa độ $\\left(1; \\dfrac{1}{2}\\right)$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P1 - Câu 6] Một bể chứa ban đầu có $100$ lít nước. Sau đó, cứ mỗi phút người ta bơm thêm $20$ lít nước, đồng thời cho vào bể $10$ gam chất khử trùng (hoà tan). Hàm số $f(t)$ thể hiện nồng độ chất khử trùng (gam/lít) trong bể sau $t$ phút là",
+      "options": [
+        "$f(t) = \\dfrac{20t + 100}{10t}$.",
+        "$f(t) = 20t + 100$.",
+        "$f(t) = \\dfrac{10t}{20t + 100}$.",
+        "$f(t) = 20{,}02t + 100$."
+      ],
+      "answer": 2,
+      "explain": "Sau $t$ phút, thể tích nước trong bể là $20t + 100$ (lít) và khối lượng chất khử trùng là $10t$ (gam). Do đó nồng độ chất khử trùng là $f(t) = \\dfrac{10t}{20t + 100}$ (gam/lít)."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 2: Vectơ & Oxyz",
+      "question": "[P1 - Câu 7] Cho hình lập phương $ABCD.A'B'C'D'$. Tính góc giữa hai vectơ $\\overrightarrow{BC}$ và $\\overrightarrow{B'D'}$.",
+      "options": [
+        "$90^\\circ$.",
+        "$60^\\circ$.",
+        "$45^\\circ$.",
+        "$30^\\circ$."
+      ],
+      "answer": 2,
+      "explain": "Vì $BDD'B'$ là hình chữ nhật nên $\\overrightarrow{B'D'} = \\overrightarrow{BD}$. Suy ra $(\\overrightarrow{BC}, \\overrightarrow{B'D'}) = (\\overrightarrow{BC}, \\overrightarrow{BD}) = \\widehat{CBD} = 45^\\circ$ (do $ABCD$ là hình vuông)."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 2: Vectơ & Oxyz",
+      "question": "[P1 - Câu 8] Cho hình chóp tứ giác $S.ABCD$ có đáy là hình bình hành. Gọi $M, N$ lần lượt là trung điểm của $SC$ và $SD$. Nếu chỉ xét các vectơ (khác $\\overrightarrow{0}$) có điểm đầu và điểm cuối là các đỉnh của hình chóp thì số vectơ cùng phương với $\\overrightarrow{MN}$ là",
+      "options": [
+        "$3$.",
+        "$4$.",
+        "$5$.",
+        "$6$."
+      ],
+      "answer": 1,
+      "explain": "Vì $MN$ là đường trung bình của $\\triangle SCD$ nên $MN \\parallel CD \\parallel AB$. Các vectơ khác $\\overrightarrow{0}$ có điểm đầu và điểm cuối là đỉnh hình chóp cùng phương với $\\overrightarrow{MN}$ gồm $\\overrightarrow{AB}, \\overrightarrow{BA}, \\overrightarrow{CD}, \\overrightarrow{DC}$ (**4 vectơ**)."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 2: Vectơ & Oxyz",
+      "question": "[P1 - Câu 9] Trong không gian với hệ trục tọa độ $Oxyz$, cho điểm $A(3; -1; 1)$. Gọi $A'$ là hình chiếu của $A$ lên trục $Oy$. Tính độ dài đoạn $OA'$.",
+      "options": [
+        "$OA' = -1$.",
+        "$OA' = \\sqrt{10}$.",
+        "$OA' = \\sqrt{11}$.",
+        "$OA' = 1$."
+      ],
+      "answer": 3,
+      "explain": "Hình chiếu vuông góc của $A(3; -1; 1)$ lên trục $Oy$ là $A'(0; -1; 0) \\Rightarrow OA' = |-1| = 1$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 2: Vectơ & Oxyz",
+      "question": "[P1 - Câu 10] Một thiết bị thăm dò đáy biển được đẩy bởi một lực $\\overrightarrow{f} = (5; 4; -2)$ (đơn vị: N) giúp thiết bị thực hiện độ dời $\\overrightarrow{a} = (70; 20; -40)$ (đơn vị: m). Tính công sinh bởi lực $\\overrightarrow{f}$.",
+      "options": [
+        "$480\\text{ (J)}$.",
+        "$530\\text{ (J)}$.",
+        "$510\\text{ (J)}$.",
+        "$500\\text{ (J)}$."
+      ],
+      "answer": 2,
+      "explain": "Công sinh bởi lực $\\overrightarrow{f}$ là $A = \\overrightarrow{f} \\cdot \\overrightarrow{a} = 5 \\cdot 70 + 4 \\cdot 20 + (-2) \\cdot (-40) = 350 + 80 + 80 = 510\\text{ (J)}$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 3: Thống kê",
+      "question": "[P1 - Câu 11] Một ý nghĩa của khoảng tứ phân vị là",
+      "options": [
+        "Khoảng tứ phân vị của mẫu số liệu ghép nhóm giúp xác định các giá trị không bất thường của mẫu số liệu đó.",
+        "Khoảng tứ phân vị thường không được sử dụng thay cho khoảng biến thiên.",
+        "Khoảng tứ phân vị của mẫu số liệu ghép nhóm xấp xỉ khoảng tứ phân vị của mẫu số liệu gốc và là một đại lượng cho biết mức độ phân tán của nửa giữa mẫu số liệu.",
+        "Khoảng tứ phân vị của mẫu số liệu ghép nhóm xấp xỉ khoảng tứ phân vị của mẫu số liệu gốc và là một đại lượng cho biết mức độ không phân tán của nửa giữa mẫu số liệu."
+      ],
+      "answer": 2,
+      "explain": "Khoảng tứ phân vị $\\Delta_Q = Q_3 - Q_1$ xấp xỉ khoảng tứ phân vị của mẫu số liệu gốc, đo mức độ phân tán của nửa giữa mẫu số liệu và ít bị ảnh hưởng bởi các giá trị bất thường."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 3: Thống kê",
+      "question": "[P1 - Câu 12] Hai mẫu số liệu ghép nhóm $M_1, M_2$ có bảng tần số ghép nhóm như sau:<table style='text-align:center;font-weight:400;font-size:0.9rem;'><tr><th>Nhóm</th><td>$[8;10)$</td><td>$[10;12)$</td><td>$[12;14)$</td><td>$[14;16)$</td><td>$[16;18)$</td></tr><tr><th>Tần số ($M_1$)</th><td>3</td><td>4</td><td>8</td><td>6</td><td>4</td></tr><tr><th>Tần số ($M_2$)</th><td>6</td><td>8</td><td>16</td><td>12</td><td>8</td></tr></table>Gọi $s_1, s_2$ lần lượt là độ lệch chuẩn của mẫu số liệu ghép nhóm $M_1, M_2$. Phát biểu nào sau đây là đúng?",
+      "options": [
+        "$s_1 = s_2$.",
+        "$s_1 = 2s_2$.",
+        "$2s_1 = s_2$.",
+        "$4s_1 = s_2$."
+      ],
+      "answer": 0,
+      "explain": "Tần số của mỗi nhóm trong $M_2$ đều gấp đôi tần số tương ứng trong $M_1$, do đó tần số tương đối $\\dfrac{m_i}{n}$ của từng nhóm không đổi. Suy ra số trung bình, phương sai và độ lệch chuẩn của hai mẫu bằng nhau: **$s_1 = s_2$**."
+    },
+    {
+      "type": "tf",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P2 - Câu 1] Cho hàm số $y = \\dfrac{x + 5}{x + m}$ với $m$ là tham số.",
+      "statements": [
+        { "text": "Tập xác định của hàm số là $\\mathbb{R}$.", "answer": false },
+        { "text": "Hàm số đồng biến trên từng khoảng xác định khi và chỉ khi $m \\ge 5$.", "answer": false },
+        { "text": "Hàm số nghịch biến trên từng khoảng xác định khi và chỉ khi $m < 5$.", "answer": true },
+        { "text": "Hàm số đồng biến trên khoảng $(-\\infty; -8)$ khi và chỉ khi $m \\in (5; 8)$.", "answer": false }
+      ],
+      "explain": "**a) Sai:** Tập xác định là $D = \\mathbb{R} \\setminus \\{-m\\}$. **b) Sai:** $y' = \\dfrac{m - 5}{(x + m)^2} > 0 \\Leftrightarrow m > 5$ (khi $m = 5$ hàm suy biến thành hàm hằng $y = 1$). **c) Đúng:** $y' < 0 \\Leftrightarrow m < 5$. **d) Sai:** Cần $m > 5$ và $-m \\notin (-\\infty; -8) \\Leftrightarrow -m \\ge -8 \\Leftrightarrow m \\le 8$, tức $m \\in (5; 8]$."
+    },
+    {
+      "type": "tf",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P2 - Câu 2] Cho hàm số $y = \\dfrac{2x + m}{x + 1}$.",
+      "statements": [
+        { "text": "Khi $m = -1$ thì hàm số nghịch biến trên khoảng $(-1; +\\infty)$.", "answer": false },
+        { "text": "Tập xác định của hàm số là $D = \\mathbb{R} \\setminus \\{-1\\}$.", "answer": true },
+        { "text": "Đồ thị hàm số có tâm đối xứng là điểm $I(-1; 2)$.", "answer": true },
+        { "text": "Có hai giá trị nguyên dương của $m$ để hàm số đồng biến trên các khoảng xác định.", "answer": false }
+      ],
+      "explain": "**a) Sai:** Khi $m = -1$, $y = \\dfrac{2x - 1}{x + 1}$ có $y' = \\dfrac{3}{(x+1)^2} > 0$ nên đồng biến trên $(-1; +\\infty)$. **b) Đúng.** **c) Đúng:** Tiệm cận đứng $x = -1$, tiệm cận ngang $y = 2 \\Rightarrow I(-1; 2)$. **d) Sai:** $y' = \\dfrac{2 - m}{(x+1)^2} > 0 \\Leftrightarrow m < 2$; chỉ có **1** giá trị nguyên dương là $m = 1$."
+    },
+    {
+      "type": "tf",
+      "topic": "Chương 2: Vectơ & Oxyz",
+      "question": "[P2 - Câu 3] Cho một nhà kho có dạng hình hộp chữ nhật $ABCD.A'B'C'D'$ với $AB = 6\\text{ m}, AD = 4\\text{ m}, AA' = 3\\text{ m}$. Chọn hệ trục tọa độ $Oxyz$ sao cho $A(0;0;0), B(6;0;0), C(6;4;0), D(0;4;0), A'(0;0;3)$. Xét tính đúng sai của các khẳng định sau:",
+      "statements": [
+        { "text": "Tọa độ của điểm $C', D'$ lần lượt là $C'(6;4;3)$ và $D'(0;4;3)$.", "answer": true },
+        { "text": "Khoảng cách giữa điểm $D'$ và mặt phẳng $(ABCD)$ bằng $3$.", "answer": true },
+        { "text": "Góc giữa đường thẳng $AC'$ và mặt phẳng $(ABCD)$ là $45^\\circ$.", "answer": false },
+        { "text": "Thể tích còn lại của nhà kho khi không tính khối chóp $A'.ABCD$ là $72\\text{ m}^3$.", "answer": false }
+      ],
+      "explain": "**a) Đúng:** $\\overrightarrow{CC'} = \\overrightarrow{DD'} = \\overrightarrow{AA'} = (0;0;3) \\Rightarrow C'(6;4;3), D'(0;4;3)$. **b) Đúng:** $D'D \\perp (ABCD)$ và $D'D = 3$. **c) Sai:** $\\tan\\widehat{C'AC} = \\dfrac{CC'}{AC} = \\dfrac{3}{\\sqrt{6^2 + 4^2}} = \\dfrac{3}{2\\sqrt{13}} \\ne 1$. **d) Sai:** $V_{\\text{hộp}} = 6\\cdot 4\\cdot 3 = 72\\text{ m}^3$; $V_{A'.ABCD} = \\dfrac{1}{3}\\cdot 3\\cdot 24 = 24\\text{ m}^3 \\Rightarrow V_{\\text{còn lại}} = 48\\text{ m}^3$."
+    },
+    {
+      "type": "tf",
+      "topic": "Chương 3: Thống kê",
+      "question": "[P2 - Câu 4] Cân nặng (tính theo kilôgam) của $40$ học sinh trong một lớp 12 được cho trong bảng số liệu ghép nhóm như sau:<table style='text-align:center;font-weight:400;font-size:0.9rem;'><tr><th>Cân nặng (kg)</th><td>$[40;48)$</td><td>$[48;56)$</td><td>$[56;64)$</td><td>$[64;72)$</td><td>$[72;80)$</td></tr><tr><th>Số học sinh</th><td>6</td><td>12</td><td>10</td><td>8</td><td>4</td></tr></table>",
+      "statements": [
+        { "text": "Cỡ mẫu của mẫu số liệu ghép nhóm đã cho là $12$.", "answer": false },
+        { "text": "Nhóm chứa trung vị của mẫu số liệu ghép nhóm đã cho là nhóm $[48; 56)$.", "answer": false },
+        { "text": "Giá trị trung bình của mẫu số liệu ghép nhóm đã cho là $58{,}4$.", "answer": true },
+        { "text": "Phương sai của mẫu số liệu ghép nhóm đã cho là $94{,}33$.", "answer": false }
+      ],
+      "explain": "**a) Sai:** Cỡ mẫu $n = 6 + 12 + 10 + 8 + 4 = 40$. **b) Sai:** Tần số tích lũy đến nhóm 2 là $6 + 12 = 18 < 20$, đến nhóm 3 là $28 \\ge 21$ nên nhóm chứa trung vị là $[56; 64)$. **c) Đúng:** Giá trị đại diện $44, 52, 60, 68, 76 \\Rightarrow \\overline{x} = \\dfrac{44\\cdot 6 + 52\\cdot 12 + 60\\cdot 10 + 68\\cdot 8 + 76\\cdot 4}{40} = 58{,}4$. **d) Sai:** $s^2 = \\dfrac{6(44-58{,}4)^2 + 12(52-58{,}4)^2 + 10(60-58{,}4)^2 + 8(68-58{,}4)^2 + 4(76-58{,}4)^2}{40} = 93{,}44 \\ne 94{,}33$."
+    },
+    {
+      "type": "short",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P3 - Câu 1] Gọi $S$ là tập hợp các giá trị của tham số $m$ để hàm số $y = \\dfrac{1}{3}x^3 - \\dfrac{1}{2}mx^2 + 2mx - 3m + 4$ nghịch biến trên khoảng có độ dài bằng $3$. Tính tổng các phần tử của $S$.",
+      "answer": ["8"],
+      "explain": "Ta có $y' = x^2 - mx + 2m$. Vì hệ số $a > 0$, hàm số nghịch biến trên khoảng có độ dài bằng $3$ khi và chỉ khi $y' = 0$ có 2 nghiệm phân biệt $x_1, x_2$ thỏa mãn $|x_1 - x_2| = 3 \\Leftrightarrow \\begin{cases} \\Delta = m^2 - 8m > 0 \\\\ (x_1 + x_2)^2 - 4x_1 x_2 = 9 \\end{cases} \\Leftrightarrow m^2 - 8m = 9 \\Leftrightarrow m \\in \\{-1; 9\\}$. Tổng các phần tử là $-1 + 9 = 8$."
+    },
+    {
+      "type": "short",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P3 - Câu 2] Giả sử một loại hàng hoá có hàm cầu được mô hình hoá bởi $p(x) = 120 - x$ và hàm chi phí được mô hình hoá bởi $C(x) = 20x + 100$, trong đó $p$ (nghìn đồng) là giá của một đơn vị hàng hoá đó. Hỏi khi lợi nhuận là lớn nhất, chi phí trung bình cho mỗi đơn vị là bao nhiêu nghìn đồng?",
+      "answer": ["22", "22nghìnđồng"],
+      "explain": "Doanh thu $R(x) = x(120 - x) = 120x - x^2$. Lợi nhuận $P(x) = R(x) - C(x) = -x^2 + 100x - 100$. Ta có $P'(x) = -2x + 100 = 0 \\Leftrightarrow x = 50$ (lợi nhuận đạt cực đại). Chi phí trung bình khi đó là $\\overline{C}(50) = \\dfrac{20 \\cdot 50 + 100}{50} = 22$ (nghìn đồng)."
+    },
+    {
+      "type": "short",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P3 - Câu 3] Một hộ kinh doanh sản xuất mỗi ngày được $x$ sản phẩm ($1 \\le x \\le 20$). Chi phí sản xuất $x$ sản phẩm được cho bởi $C(x) = x^3 - 3x^2 + 80x + 500$ (nghìn đồng). Giả sử hộ kinh doanh này bán hết mỗi ngày và bán mỗi sản phẩm với giá $320$ nghìn đồng. Lợi nhuận lớn nhất mỗi ngày mà hộ kinh doanh có được là bao nhiêu triệu đồng? (làm tròn kết quả đến hàng phần mười)",
+      "answer": ["1.2", "1.2triệuđồng"],
+      "explain": "Lợi nhuận mỗi ngày là $L(x) = 320x - (x^3 - 3x^2 + 80x + 500) = -x^3 + 3x^2 + 240x - 500$ với $x \\in [1; 20]$. Ta có $L'(x) = -3x^2 + 6x + 240 = 0 \\Leftrightarrow x = 10$ (nhận) hoặc $x = -8$ (loại). So sánh $L(1) = -258$, $L(10) = 1200$, $L(20) = -2500 \\Rightarrow \\max L(x) = 1200$ nghìn đồng $= 1{,}2$ triệu đồng."
+    },
+    {
+      "type": "short",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P3 - Câu 4] Một bồn hoa hình tròn bán kính $R = 1\\text{ m}$, trọng lượng $P = 1500\\text{ N}$ được treo lơ lửng bằng ba sợi dây cáp có cùng chiều dài $L$, buộc từ một điểm trên trần nhà xuống ba điểm chia đều mép bồn hoa. Biết chi phí cho mỗi mét cáp được tính bằng công thức $C = kT$ (với $k$ là hằng số, $T$ là lực căng dây). Tìm chiều dài $L$ của mỗi sợi dây để tổng chi phí mua ba sợi dây cáp là nhỏ nhất (đơn vị mét, làm tròn đến hàng phần trăm).<div style='margin:12px 0;text-align:center;'><svg viewBox='0 0 280 215' style='max-width:270px;width:100%;height:auto;background:#ffffff;border-radius:10px;border:1px solid #cbd5e1;padding:6px;' xmlns='http://www.w3.org/2000/svg'><ellipse cx='140' cy='168' rx='112' ry='32' fill='#f8fafc' stroke='#0f172a' stroke-width='1.8'/><line x1='140' y1='25' x2='140' y2='168' stroke='#475569' stroke-width='1.5' stroke-dasharray='5,4'/><line x1='28' y1='168' x2='140' y2='168' stroke='#475569' stroke-width='1.5' stroke-dasharray='5,4'/><polyline points='130,168 130,158 140,158' fill='none' stroke='#475569' stroke-width='1.3'/><line x1='140' y1='25' x2='28' y2='168' stroke='#0f172a' stroke-width='1.8'/><line x1='140' y1='25' x2='200' y2='141' stroke='#0f172a' stroke-width='1.8'/><line x1='140' y1='25' x2='196' y2='195' stroke='#0f172a' stroke-width='1.8'/><circle cx='140' cy='25' r='3' fill='#0f172a'/><circle cx='140' cy='168' r='2.5' fill='#0f172a'/><circle cx='28' cy='168' r='2.5' fill='#0f172a'/><circle cx='200' cy='141' r='2.5' fill='#0f172a'/><circle cx='196' cy='195' r='2.5' fill='#0f172a'/><text x='145' y='22' font-family='serif' font-style='italic' font-size='14' fill='#0f172a'>S</text><text x='135' y='186' font-family='serif' font-style='italic' font-size='14' fill='#0f172a'>O</text><text x='147' y='105' font-family='serif' font-style='italic' font-size='14' fill='#0f172a'>h</text><text x='78' y='162' font-family='serif' font-style='italic' font-size='14' fill='#0f172a'>R</text><text x='68' y='92' font-family='serif' font-style='italic' font-size='14' fill='#0f172a'>L</text></svg></div>",
+      "answer": ["1.41", "1.41m"],
+      "explain": "Chiều cao $h = \\sqrt{L^2 - R^2} = \\sqrt{L^2 - 1}$ ($L > 1$). Góc giữa dây và phương thẳng đứng có $\\cos\\alpha = \\dfrac{h}{L} = \\dfrac{\\sqrt{L^2 - 1}}{L}$. Cân bằng lực: $3T\\cos\\alpha = 1500 \\Rightarrow T = \\dfrac{500L}{\\sqrt{L^2 - 1}}$. Tổng chi phí $f(L) = 3L(kT) = 1500k\\dfrac{L^2}{\\sqrt{L^2 - 1}}$. Xét $g(L) = \\dfrac{L^2}{\\sqrt{L^2 - 1}}$ có $g'(L) = \\dfrac{L(L^2 - 2)}{(L^2 - 1)^{3/2}} = 0 \\Leftrightarrow L = \\sqrt{2} \\approx 1{,}41\\text{ m}$."
+    },
+    {
+      "type": "short",
+      "topic": "Chương 2: Vectơ & Oxyz",
+      "question": "[P3 - Câu 5] Trong không gian với hệ tọa độ $Oxyz$, cho $\\Delta ABC$ biết $A(2; 0; 0), B(0; 2; 0), C(1; 1; 3)$. Gọi $H(x_0; y_0; z_0)$ là chân đường cao hạ từ đỉnh $A$ xuống $BC$. Khi đó $x_0 + y_0 + z_0$ bằng bao nhiêu? (làm tròn đến hàng phần trăm)",
+      "answer": ["3.09"],
+      "explain": "Ta có $\\overrightarrow{BC} = (1; -1; 3)$. Vì $H \\in BC$ nên $\\overrightarrow{BH} = t\\overrightarrow{BC} \\Rightarrow H(t; 2 - t; 3t)$ và $\\overrightarrow{AH} = (t - 2; 2 - t; 3t)$. Do $AH \\perp BC \\Leftrightarrow \\overrightarrow{AH}\\cdot\\overrightarrow{BC} = 0 \\Leftrightarrow (t - 2) - (2 - t) + 9t = 0 \\Leftrightarrow t = \\dfrac{4}{11}$. Suy ra $x_0 + y_0 + z_0 = t + (2 - t) + 3t = 2 + 3\\cdot\\dfrac{4}{11} = \\dfrac{34}{11} \\approx 3{,}09$."
+    },
+    {
+      "type": "short",
+      "topic": "Chương 3: Thống kê",
+      "question": "[P3 - Câu 6] Phỏng vấn một số học sinh lớp 11 về thời gian (giờ) ngủ của một buổi tối, thu được bảng số liệu sau:<table style='text-align:center;font-weight:400;font-size:0.9rem;'><tr><th>Thời gian (giờ)</th><td>$[4;5)$</td><td>$[5;6)$</td><td>$[6;7)$</td><td>$[7;8)$</td><td>$[8;9)$</td></tr><tr><th>Số HS nam</th><td>7</td><td>10</td><td>12</td><td>10</td><td>6</td></tr><tr><th>Số HS nữ</th><td>5</td><td>9</td><td>12</td><td>8</td><td>7</td></tr></table>Hãy cho biết $75\\%$ học sinh khối 11 ngủ ít nhất bao nhiêu giờ?",
+      "answer": ["5.5", "5.5giờ", "5.5h"],
+      "explain": "Cộng số HS nam và nữ theo từng nhóm, ta có tần số các nhóm lần lượt là $12; 19; 24; 18; 13$ với cỡ mẫu $n = 86$. Để biết $75\\%$ học sinh ngủ ít nhất bao nhiêu giờ, ta tính tứ phân vị thứ nhất $Q_1$. Vì $\\dfrac{n}{4} = 21{,}5$ thuộc nhóm $[5; 6)$ (tần số tích lũy nhóm 1 là $12$, nhóm 2 là $31$) nên $Q_1 = 5 + \\dfrac{21{,}5 - 12}{19} \\cdot 1 = 5{,}5$ (giờ)."
+    }
+  ]
+}

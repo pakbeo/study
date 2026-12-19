@@ -1,0 +1,252 @@
+{
+  "title": "Toán 12 — Đề ôn tập HK1 (Đề số 9)",
+  "description": "22 câu theo cấu trúc mới (12 Trắc nghiệm, 4 Đúng/Sai, 6 Trả lời ngắn) bám sát SGK Kết nối tri thức, kèm đồ thị và lời giải chi tiết.",
+  "questions": [
+    {
+      "type": "mcq",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P1 - Câu 1] Cho đồ thị hàm số $y = ax^3 + bx^2 + cx + d$ như hình vẽ (đạt cực đại tại $(1; 2)$ và cực tiểu tại $(3; 1)$). Tìm mệnh đề đúng.<div style='margin:12px 0;text-align:center;'><svg viewBox='0 0 250 200' style='max-width:240px;width:100%;height:auto;background:#ffffff;border-radius:10px;border:1px solid #cbd5e1;padding:6px;' xmlns='http://www.w3.org/2000/svg'><defs><marker id='ax91' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M0 0 L10 5 L0 10 z' fill='#0f172a'/></marker></defs><line x1='15' y1='150' x2='238' y2='150' stroke='#0f172a' stroke-width='1.5' marker-end='url(#ax91)'/><line x1='55' y1='192' x2='55' y2='15' stroke='#0f172a' stroke-width='1.5' marker-end='url(#ax91)'/><line x1='55' y1='64' x2='95' y2='64' stroke='#64748b' stroke-width='1.1' stroke-dasharray='4,4'/><line x1='95' y1='64' x2='95' y2='150' stroke='#64748b' stroke-width='1.1' stroke-dasharray='4,4'/><line x1='55' y1='110' x2='165' y2='110' stroke='#64748b' stroke-width='1.1' stroke-dasharray='4,4'/><line x1='165' y1='110' x2='165' y2='150' stroke='#64748b' stroke-width='1.1' stroke-dasharray='4,4'/><path d='M32 190 C46 120, 68 64, 95 64 C122 64, 140 110, 165 110 C188 110, 206 72, 222 28' fill='none' stroke='#0f172a' stroke-width='2'/><text x='228' y='166' font-family='serif' font-style='italic' font-size='14' fill='#0f172a'>x</text><text x='62' y='24' font-family='serif' font-style='italic' font-size='14' fill='#0f172a'>y</text><text x='60' y='166' font-family='serif' font-style='italic' font-size='13' fill='#0f172a'>O</text><text x='91' y='166' font-family='serif' font-size='12' fill='#0f172a'>1</text><text x='161' y='166' font-family='serif' font-size='12' fill='#0f172a'>3</text><text x='41' y='68' font-family='serif' font-size='12' fill='#0f172a'>2</text><text x='41' y='108' font-family='serif' font-size='12' fill='#0f172a'>1</text></svg></div>",
+      "options": [
+        "$y' > 0,\\; \\forall x \\in \\mathbb{R}$.",
+        "$y' < 0,\\; \\forall x > 3$.",
+        "$y' > 0,\\; \\forall x > 1$.",
+        "$y' > 0,\\; \\forall x < 1$."
+      ],
+      "answer": 3,
+      "explain": "Từ đồ thị, hàm số đồng biến trên $(-\\infty; 1)$ và $(3; +\\infty)$, nghịch biến trên $(1; 3)$. Do đó **$y' > 0,\\; \\forall x < 1$**."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P1 - Câu 2] Có bao nhiêu số nguyên $a$ sao cho hàm số $f(x) = x^3 + ax^2 + 3x + 1$ đồng biến trên $\\mathbb{R}$?",
+      "options": [
+        "$0$.",
+        "$3$.",
+        "$6$.",
+        "$7$."
+      ],
+      "answer": 3,
+      "explain": "Ta có $f'(x) = 3x^2 + 2ax + 3 \\ge 0,\\; \\forall x \\in \\mathbb{R} \\Leftrightarrow \\Delta' = a^2 - 9 \\le 0 \\Leftrightarrow -3 \\le a \\le 3$. Có **7** số nguyên $a \\in \\{-3; -2; -1; 0; 1; 2; 3\\}$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P1 - Câu 3] Nếu hàm số $y = f(x)$ liên tục trên $\\mathbb{R}$ thỏa mãn $f(x) \\ge m,\\; \\forall x \\in \\mathbb{R}$ và tồn tại $a \\in \\mathbb{R}$ sao cho $f(a) = m$ thì",
+      "options": [
+        "Hàm số $y = f(x)$ đạt giá trị lớn nhất bằng $m$.",
+        "Hàm số $y = f(x)$ đạt giá trị cực tiểu bằng $m$.",
+        "Hàm số $y = f(x)$ đạt giá trị nhỏ nhất bằng $m$.",
+        "Hàm số $y = f(x)$ đạt giá trị cực đại bằng $m$."
+      ],
+      "answer": 2,
+      "explain": "Theo đúng định nghĩa giá trị nhỏ nhất của hàm số trên $\\mathbb{R}$, hàm số đạt **giá trị nhỏ nhất bằng $m$**."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P1 - Câu 4] Xác định tiệm cận đứng của đồ thị hàm số $y = \\dfrac{ax + b}{cx + d}$ có dạng như hình dưới:<div style='margin:12px 0;text-align:center;'><svg viewBox='0 0 240 215' style='max-width:230px;width:100%;height:auto;background:#ffffff;border-radius:10px;border:1px solid #cbd5e1;padding:6px;' xmlns='http://www.w3.org/2000/svg'><defs><marker id='ax94' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M0 0 L10 5 L0 10 z' fill='#0f172a'/></marker></defs><line x1='15' y1='96' x2='228' y2='96' stroke='#0f172a' stroke-width='1.5' marker-end='url(#ax94)'/><line x1='145' y1='205' x2='145' y2='15' stroke='#0f172a' stroke-width='1.5' marker-end='url(#ax94)'/><line x1='115' y1='18' x2='115' y2='202' stroke='#475569' stroke-width='1.3'/><line x1='18' y1='124' x2='222' y2='124' stroke='#475569' stroke-width='1.3'/><path d='M126 20 C134 60, 148 82, 174 96 C192 106, 208 112, 224 115' fill='none' stroke='#0f172a' stroke-width='2'/><path d='M18 134 C56 142, 86 154, 102 202' fill='none' stroke='#0f172a' stroke-width='2'/><text x='218' y='88' font-family='serif' font-style='italic' font-size='14' fill='#0f172a'>x</text><text x='152' y='24' font-family='serif' font-style='italic' font-size='14' fill='#0f172a'>y</text><text x='130' y='112' font-family='serif' font-style='italic' font-size='13' fill='#0f172a'>O</text><text x='94' y='88' font-family='serif' font-size='12' fill='#0f172a'>-1</text><text x='172' y='88' font-family='serif' font-size='12' fill='#0f172a'>1</text><text x='151' y='138' font-family='serif' font-size='12' fill='#0f172a'>-1</text></svg></div>",
+      "options": [
+        "$x = 1$.",
+        "$x = -1$.",
+        "$y = 1$.",
+        "$y = -1$."
+      ],
+      "answer": 1,
+      "explain": "Đường tiệm cận đứng là đường thẳng đứng cắt trục $Ox$ tại hoành độ **$-1$**, nên có phương trình $x = -1$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P1 - Câu 5] Đồ thị bên dưới là của hàm số nào trong bốn hàm số sau (TCĐ $x = -1$, TCN $y = 1$, đi qua $(2; 0)$ và $(0; -2)$)?<div style='margin:12px 0;text-align:center;'><svg viewBox='0 0 250 205' style='max-width:240px;width:100%;height:auto;background:#ffffff;border-radius:10px;border:1px solid #cbd5e1;padding:6px;' xmlns='http://www.w3.org/2000/svg'><defs><marker id='ax95' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M0 0 L10 5 L0 10 z' fill='#0f172a'/></marker></defs><line x1='15' y1='128' x2='238' y2='128' stroke='#0f172a' stroke-width='1.5' marker-end='url(#ax95)'/><line x1='120' y1='198' x2='120' y2='15' stroke='#0f172a' stroke-width='1.5' marker-end='url(#ax95)'/><line x1='96' y1='18' x2='96' y2='196' stroke='#475569' stroke-width='1.3' stroke-dasharray='4,4'/><line x1='18' y1='104' x2='232' y2='104' stroke='#475569' stroke-width='1.3' stroke-dasharray='4,4'/><path d='M18 96 C66 90, 82 72, 90 20' fill='none' stroke='#0f172a' stroke-width='2'/><path d='M108 195 C116 155, 134 134, 166 128 C192 122, 214 118, 232 115' fill='none' stroke='#0f172a' stroke-width='2'/><text x='228' y='144' font-family='serif' font-style='italic' font-size='14' fill='#0f172a'>x</text><text x='127' y='24' font-family='serif' font-style='italic' font-size='14' fill='#0f172a'>y</text><text x='163' y='144' font-family='serif' font-size='12' fill='#0f172a'>2</text><text x='98' y='168' font-family='serif' font-size='12' fill='#0f172a'>-2</text></svg></div>",
+      "options": [
+        "$y = \\dfrac{x + 2}{x - 1}$.",
+        "$y = \\dfrac{2 - x}{x + 1}$.",
+        "$y = \\dfrac{x - 2}{x + 1}$.",
+        "$y = \\dfrac{x - 2}{x - 1}$."
+      ],
+      "answer": 2,
+      "explain": "Hàm $y = \\dfrac{x - 2}{x + 1}$ có TCĐ $x = -1$, TCN $y = 1$ và đi qua $(2; 0), (0; -2)$, khớp hoàn toàn với hình vẽ."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P1 - Câu 6] Cho hàm số $y = \\dfrac{x^2 - mx + 2m}{x + m}\\; (C_m)$. Có bao nhiêu đồ thị $(C_m)$ đi qua điểm $(0; 1)$?",
+      "options": [
+        "Đúng $1$ đường.",
+        "Đúng $2$ đường.",
+        "Không có đường nào.",
+        "Có vô số đường."
+      ],
+      "answer": 2,
+      "explain": "Nếu $m = 0$ thì hàm không xác định tại $x = 0$. Nếu $m \\ne 0$, thay $x = 0$ được $y = \\dfrac{2m}{m} = 2 \\ne 1$. Vậy **không có đường nào** đi qua $(0; 1)$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 2: Vectơ & Oxyz",
+      "question": "[P1 - Câu 7] Cho hình hộp $ABCD.A'B'C'D'$. Tìm vectơ tổng của hai vectơ $\\overrightarrow{AD}$ và $\\overrightarrow{AB}$.",
+      "options": [
+        "$\\overrightarrow{DB}$.",
+        "$\\overrightarrow{BD}$.",
+        "$\\overrightarrow{AC}$.",
+        "$\\overrightarrow{CA}$."
+      ],
+      "answer": 2,
+      "explain": "Vì $ABCD$ là hình bình hành nên theo quy tắc hình bình hành: $\\overrightarrow{AD} + \\overrightarrow{AB} = \\overrightarrow{AC}$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 2: Vectơ & Oxyz",
+      "question": "[P1 - Câu 8] Ba lực $\\overrightarrow{F_1}, \\overrightarrow{F_2}, \\overrightarrow{F_3}$ đồng phẳng cùng tác động vào một vật, đôi một tạo với nhau góc $120^\\circ$ và có độ lớn lần lượt là $15\\text{ N},\\; 7\\text{ N},\\; 12\\text{ N}$. Tính độ lớn hợp lực của ba lực trên.",
+      "options": [
+        "$\\sqrt{132}\\text{ N}$.",
+        "$7\\text{ N}$.",
+        "$13\\text{ N}$.",
+        "$12\\text{ N}$."
+      ],
+      "answer": 1,
+      "explain": "Ta có $|\\overrightarrow{F_1} + \\overrightarrow{F_2} + \\overrightarrow{F_3}|^2 = 15^2 + 7^2 + 12^2 + 2(15\\cdot 7 + 7\\cdot 12 + 12\\cdot 15)\\cos 120^\\circ = 418 - 369 = 49 \\Rightarrow F = 7\\text{ (N)}$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 2: Vectơ & Oxyz",
+      "question": "[P1 - Câu 9] Trong không gian $Oxyz$, giả sử $\\overrightarrow{p} = 4\\overrightarrow{k} + 2\\overrightarrow{j} - 20\\overrightarrow{i}$, khi đó $\\overrightarrow{p}$ có tọa độ là",
+      "options": [
+        "$(-20; 2; 4)$.",
+        "$(4; 2; -20)$.",
+        "$(4; 2; 20)$.",
+        "$(2; 4; -20)$."
+      ],
+      "answer": 0,
+      "explain": "Sắp xếp đúng thứ tự $\\overrightarrow{i}, \\overrightarrow{j}, \\overrightarrow{k}$: $\\overrightarrow{p} = -20\\overrightarrow{i} + 2\\overrightarrow{j} + 4\\overrightarrow{k} \\Rightarrow (-20; 2; 4)$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 2: Vectơ & Oxyz",
+      "question": "[P1 - Câu 10] Trong không gian $Oxyz$, cho hai vectơ $\\overrightarrow{a} = (1; -2; 1),\\; \\overrightarrow{b} = (-2; 1; 1)$. Tính góc giữa $\\overrightarrow{a}$ và $\\overrightarrow{b}$.",
+      "options": [
+        "$120^\\circ$.",
+        "$60^\\circ$.",
+        "$-30^\\circ$.",
+        "$30^\\circ$."
+      ],
+      "answer": 0,
+      "explain": "Ta có $\\cos(\\overrightarrow{a}, \\overrightarrow{b}) = \\dfrac{-2 - 2 + 1}{\\sqrt{6}\\cdot\\sqrt{6}} = -\\dfrac{1}{2} \\Rightarrow (\\overrightarrow{a}, \\overrightarrow{b}) = 120^\\circ$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 3: Thống kê",
+      "question": "[P1 - Câu 11] Xét mẫu số liệu ghép nhóm có tứ phân vị thứ nhất, thứ hai, thứ ba lần lượt là $27{,}5;\\; 30{,}5;\\; 33$. Khoảng tứ phân vị của mẫu số liệu ghép nhóm đó bằng",
+      "options": [
+        "$3$.",
+        "$2{,}5$.",
+        "$5{,}5$.",
+        "$5$."
+      ],
+      "answer": 2,
+      "explain": "Khoảng tứ phân vị $\\Delta_Q = Q_3 - Q_1 = 33 - 27{,}5 = 5{,}5$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 3: Thống kê",
+      "question": "[P1 - Câu 12] Xét mẫu số liệu ghép nhóm được cho ở bảng sau:<table style='text-align:center;font-weight:400;font-size:0.88rem;'><tr><th>Nhóm</th><td>$[50;60)$</td><td>$[60;70)$</td><td>$[70;80)$</td><td>$[80;90)$</td><td>$[90;100)$</td></tr><tr><th>Tần số</th><td>3</td><td>5</td><td>25</td><td>4</td><td>3</td></tr></table>Phương sai của mẫu số liệu ghép nhóm đó là",
+      "options": [
+        "$9{,}08$.",
+        "$82{,}4375$.",
+        "$74{,}75$.",
+        "$50$."
+      ],
+      "answer": 1,
+      "explain": "Cỡ mẫu $n = 40$, giá trị đại diện $55; 65; 75; 85; 95$. Số trung bình $\\overline{x} = 74{,}75$; phương sai $s^2 = \\dfrac{1319}{16} = 82{,}4375$."
+    },
+    {
+      "type": "tf",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P2 - Câu 1] Cho hàm số $y = f(x) = x^3 + bx^2 + cx + 2$ đạt cực trị bằng $0$ tại $x = 1$ (với $b, c$ là hằng số).",
+      "statements": [
+        { "text": "Giá trị của $b + c$ bằng $-3$.", "answer": true },
+        { "text": "Hàm số $y = f(x)$ đạt cực trị tại $x = -1$.", "answer": true },
+        { "text": "Giá trị cực đại của hàm số đã cho bằng $0$.", "answer": false },
+        { "text": "Hàm số $y = f(x)$ đồng biến trên $(-1; 0)$.", "answer": false }
+      ],
+      "explain": "Từ $f(1) = 0$ và $f'(1) = 0$ giải được $b = 0,\\; c = -3 \\Rightarrow f(x) = x^3 - 3x + 2$ (**a Đúng**). $f'(x) = 3x^2 - 3 = 0 \\Leftrightarrow x = \\pm 1$: đạt cực đại tại $x = -1$ với $y_{CD} = 4$ (**b Đúng, c Sai**) và nghịch biến trên $(-1; 1)$ (**d Sai**)."
+    },
+    {
+      "type": "tf",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P2 - Câu 2] Cho hàm số $y = \\dfrac{ax^2 + 2x + c}{x + n}$ có đồ thị như hình vẽ (TCĐ $x = 1$, TCX $y = x + 3$, cắt $Oy$ tại $(0; 2)$ và đạt cực tiểu tại $(2; 6)$):<div style='margin:12px 0;text-align:center;'><svg viewBox='0 0 260 220' style='max-width:250px;width:100%;height:auto;background:#ffffff;border-radius:10px;border:1px solid #cbd5e1;padding:6px;' xmlns='http://www.w3.org/2000/svg'><defs><marker id='ax92' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M0 0 L10 5 L0 10 z' fill='#0f172a'/></marker></defs><line x1='15' y1='172' x2='248' y2='172' stroke='#0f172a' stroke-width='1.5' marker-end='url(#ax92)'/><line x1='105' y1='212' x2='105' y2='15' stroke='#0f172a' stroke-width='1.5' marker-end='url(#ax92)'/><line x1='130' y1='18' x2='130' y2='210' stroke='#475569' stroke-width='1.3' stroke-dasharray='5,4'/><line x1='18' y1='186' x2='244' y2='40' stroke='#475569' stroke-width='1.3' stroke-dasharray='5,4'/><line x1='105' y1='68' x2='155' y2='68' stroke='#94a3b8' stroke-width='1.1' stroke-dasharray='4,3'/><line x1='155' y1='68' x2='155' y2='172' stroke='#94a3b8' stroke-width='1.1' stroke-dasharray='4,3'/><path d='M138 20 C142 58, 148 68, 155 68 C172 68, 206 50, 240 34' fill='none' stroke='#0f172a' stroke-width='2'/><path d='M22 184 C65 154, 92 142, 105 142 C116 142, 122 162, 125 206' fill='none' stroke='#0f172a' stroke-width='2'/><text x='238' y='188' font-family='serif' font-style='italic' font-size='14' fill='#0f172a'>x</text><text x='91' y='24' font-family='serif' font-style='italic' font-size='14' fill='#0f172a'>y</text><text x='91' y='188' font-family='serif' font-style='italic' font-size='13' fill='#0f172a'>O</text><text x='28' y='166' font-family='serif' font-size='12' fill='#0f172a'>-3</text><text x='134' y='186' font-family='serif' font-size='12' fill='#0f172a'>1</text><text x='152' y='186' font-family='serif' font-size='12' fill='#0f172a'>2</text><text x='92' y='72' font-family='serif' font-size='12' fill='#0f172a'>6</text><text x='92' y='125' font-family='serif' font-size='12' fill='#0f172a'>3</text><text x='92' y='152' font-family='serif' font-size='12' fill='#0f172a'>2</text></svg></div>",
+      "statements": [
+        { "text": "Đồ thị hàm số có đường tiệm cận đứng và tiệm cận xiên lần lượt là $x = 1$ và $y = x + 3$.", "answer": true },
+        { "text": "Đồ thị hàm số có tâm đối xứng có tọa độ là $(1; 3)$.", "answer": false },
+        { "text": "$a > 0,\\; c < 0,\\; n > 0$.", "answer": false },
+        { "text": "Biểu thức $P = a + c + n$ có giá trị là $-2$.", "answer": true }
+      ],
+      "explain": "**a) Đúng.** **b) Sai:** Giao của $x = 1$ và $y = x + 3$ là tâm đối xứng $(1; 4)$. **c) Sai:** Từ TCĐ $x = -n = 1 \\Rightarrow n = -1 < 0$; TCX có hệ số góc $a = 1$; qua $(0; 2) \\Rightarrow \\dfrac{c}{n} = 2 \\Rightarrow c = -2$. **d) Đúng:** $P = 1 + (-2) + (-1) = -2$."
+    },
+    {
+      "type": "tf",
+      "topic": "Chương 2: Vectơ & Oxyz",
+      "question": "[P2 - Câu 3] Trong không gian $Oxyz$, cho ba điểm $A(-3; 2; -1),\\; B(-1; -1; -3),\\; C(-2; 4; -3)$.",
+      "statements": [
+        { "text": "Điểm $I(-1; 1; -2)$ là trung điểm của đoạn thẳng $BC$.", "answer": false },
+        { "text": "$AB = \\sqrt{17}$ và $AC = \\sqrt{3}$.", "answer": false },
+        { "text": "Tam giác $ABC$ là một tam giác vuông.", "answer": true },
+        { "text": "Diện tích tam giác $ABC$ là $S_{ABC} = \\dfrac{3\\sqrt{17}}{4}$.", "answer": false }
+      ],
+      "explain": "**a) Sai:** Trung điểm $BC$ là $\\left(-\\dfrac{3}{2}; \\dfrac{3}{2}; -3\\right)$. **b) Sai:** $\\overrightarrow{AB} = (2;-3;-2) \\Rightarrow AB = \\sqrt{17}$; $\\overrightarrow{AC} = (1;2;-2) \\Rightarrow AC = 3$. **c) Đúng:** $\\overrightarrow{AB}\\cdot\\overrightarrow{AC} = 2 - 6 + 4 = 0 \\Rightarrow$ vuông tại $A$. **d) Sai:** $S_{ABC} = \\dfrac{1}{2}AB\\cdot AC = \\dfrac{3\\sqrt{17}}{2}$."
+    },
+    {
+      "type": "tf",
+      "topic": "Chương 3: Thống kê",
+      "question": "[P2 - Câu 4] Kết quả kiểm tra cân nặng của $25$ học sinh nam lớp 12A (kết quả làm tròn đến hàng phần trăm):<table style='text-align:center;font-weight:400;font-size:0.88rem;'><tr><th>Nhóm</th><td>$[60;64)$</td><td>$[64;68)$</td><td>$[68;72)$</td><td>$[72;76)$</td><td>$[76;80)$</td></tr><tr><th>Tần số</th><td>9</td><td>11</td><td>1</td><td>3</td><td>1</td></tr></table>",
+      "statements": [
+        { "text": "Khoảng biến thiên của mẫu số liệu ghép nhóm đã cho là $80$.", "answer": false },
+        { "text": "Số trung bình của mẫu số liệu ghép nhóm đã cho là $\\overline{x} = 66{,}16$.", "answer": true },
+        { "text": "Phương sai của mẫu số liệu ghép nhóm đã cho là $s^2 = 20{,}64$.", "answer": false },
+        { "text": "Độ lệch chuẩn của mẫu số liệu ghép nhóm đã cho là $s = 4{,}45$.", "answer": true }
+      ],
+      "explain": "**a) Sai:** $R = 80 - 60 = 20$. **b) Đúng:** Giá trị đại diện $62; 66; 70; 74; 78 \\Rightarrow \\overline{x} = 66{,}16$. **c) Sai:** $s^2 \\approx 19{,}81$. **d) Đúng:** $s = \\sqrt{19{,}8144} \\approx 4{,}45$."
+    },
+    {
+      "type": "short",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P3 - Câu 1] Tồn tại bao nhiêu số dương $m$ để đường thẳng đi qua $2$ điểm cực trị của đồ thị hàm số $y = (m + 1)x^3 - (m + 2)x^2 + 3m - 2$ cắt và tạo với hai tia $Ox, Oy$ một tam giác có diện tích bằng $\\dfrac{9}{4}$?",
+      "answer": ["1"],
+      "explain": "Chia $y$ cho $y'$ thu được đường thẳng qua 2 cực trị: $d: y = -\\dfrac{2(m + 2)^2}{9(m + 1)}x + 3m - 2$. Cắt hai tia $Ox, Oy$ khi $m > \\dfrac{2}{3}$, tạo tam giác có diện tích $S = \\dfrac{9(3m - 2)^2(m + 1)}{4(m + 2)^2} = \\dfrac{9}{4} \\Leftrightarrow 9m^3 - 4m^2 - 12m = 0 \\Leftrightarrow m = \\dfrac{2 + 4\\sqrt{7}}{9}$ (duy nhất **1** giá trị dương thỏa mãn)."
+    },
+    {
+      "type": "short",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P3 - Câu 2] Chi phí sản xuất $x$ sản phẩm của một cơ sở được tính bởi $C(x) = \\dfrac{1}{3}x^3 - 10x^2 + 150x + 100$ (nghìn đồng). Để tốc độ tăng chi phí (chi phí biên) đạt giá trị nhỏ nhất, cơ sở đó cần sản xuất bao nhiêu sản phẩm?",
+      "answer": ["10"],
+      "explain": "Chi phí biên là $M(x) = C'(x) = x^2 - 20x + 150 = (x - 10)^2 + 50$, đạt giá trị nhỏ nhất tại **$x = 10$** sản phẩm."
+    },
+    {
+      "type": "short",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P3 - Câu 3] Số giá trị nguyên của tham số $m$ để đồ thị hàm số $y = \\dfrac{1 + \\sqrt{x + 1}}{x^2 - (1 - m)x + 2m}$ có $3$ đường tiệm cận (bao gồm tiệm cận đứng và tiệm cận ngang) là bao nhiêu?",
+      "answer": ["3"],
+      "explain": "Điều kiện $x \\ge -1$. Đồ thị luôn có $1$ TCN là $y = 0$, nên để có $3$ tiệm cận thì mẫu $g(x) = x^2 - (1 - m)x + 2m = 0$ phải có $2$ nghiệm phân biệt $x_1, x_2 \\ge -1$. Điều kiện: $\\begin{cases} \\Delta = m^2 - 10m + 1 > 0 \\\\ g(-1) = m + 2 \\ge 0 \\\\ \\frac{x_1 + x_2}{2} = \\frac{1 - m}{2} > -1 \\end{cases} \\Leftrightarrow -2 \\le m < 5 - 2\\sqrt{6} \\approx 0{,}101$. Suy ra $m \\in \\{-2; -1; 0\\}$ (**3 giá trị**)."
+    },
+    {
+      "type": "short",
+      "topic": "Chương 2: Vectơ & Oxyz",
+      "question": "[P3 - Câu 4] Cho tứ diện $ABCD$ có $AB = 9,\\; CD = 6$. Gọi $M, N$ lần lượt là trung điểm của $BC, AD$ và $MN = 7$. Gọi $a^\\circ$ là góc giữa hai vectơ $\\overrightarrow{AB}$ và $\\overrightarrow{DC}$. Giá trị của $a$ là bao nhiêu (làm tròn đến hàng đơn vị)?",
+      "answer": ["43"],
+      "explain": "Gọi $K$ là trung điểm $BD \\Rightarrow KN = \\dfrac{AB}{2} = 4{,}5,\\; KM = \\dfrac{CD}{2} = 3$ và $(\\overrightarrow{AB}, \\overrightarrow{DC}) = (\\overrightarrow{NK}, \\overrightarrow{KM}) = 180^\\circ - \\widehat{NKM}$. Theo định lí cosin: $\\cos\\widehat{NKM} = \\dfrac{3^2 + 4{,}5^2 - 7^2}{2\\cdot 3\\cdot 4{,}5} = -\\dfrac{79}{108} \\Rightarrow \\widehat{NKM} \\approx 137^\\circ \\Rightarrow a \\approx 43$."
+    },
+    {
+      "type": "short",
+      "topic": "Chương 2: Vectơ & Oxyz",
+      "question": "[P3 - Câu 5] Trong không gian $Oxyz$, cho hai điểm $A(6; 5; -1),\\; B(4; -2; 3)$. Tính số đo góc nhị diện $[A, Ox, B]$ theo đơn vị độ.",
+      "answer": ["135", "135độ"],
+      "explain": "Hình chiếu của $A, B$ lên $Ox$ lần lượt là $M(6;0;0), N(4;0;0)$. Ta có $\\overrightarrow{MA} = (0; 5; -1)$ và $\\overrightarrow{NB} = (0; -2; 3)$ cùng vuông góc với cạnh $Ox$. Do đó $\\cos[A, Ox, B] = \\cos(\\overrightarrow{MA}, \\overrightarrow{NB}) = \\dfrac{-10 - 3}{\\sqrt{26}\\cdot\\sqrt{13}} = -\\dfrac{1}{\\sqrt{2}} \\Rightarrow [A, Ox, B] = 135^\\circ$."
+    },
+    {
+      "type": "short",
+      "topic": "Chương 3: Thống kê",
+      "question": "[P3 - Câu 6] Số bước chân (đơn vị: nghìn) mỗi ngày trong một tháng của hai bạn A và B được cho trong bảng:<table style='text-align:center;font-weight:400;font-size:0.88rem;'><tr><th>Số bước (nghìn)</th><td>$[3;5)$</td><td>$[5;7)$</td><td>$[7;9)$</td><td>$[9;11)$</td><td>$[11;13)$</td></tr><tr><th>Số ngày của A</th><td>6</td><td>7</td><td>6</td><td>6</td><td>5</td></tr><tr><th>Số ngày của B</th><td>2</td><td>5</td><td>13</td><td>8</td><td>2</td></tr></table>Tính tổng độ lệch chuẩn của mẫu số liệu ghép nhóm của hai bạn A và B (làm tròn đến hàng phần trăm).",
+      "answer": ["4.71"],
+      "explain": "Giá trị đại diện $4; 6; 8; 10; 12$ ($n = 30$). Bạn A: $\\overline{x}_A = 7{,}8,\\; s_A^2 = \\dfrac{189}{25} \\Rightarrow s_A \\approx 2{,}750$. Bạn B: $\\overline{x}_B = 8{,}2,\\; s_B^2 = \\dfrac{287}{75} \\Rightarrow s_B \\approx 1{,}956$. Tổng $s_A + s_B \\approx 4{,}71$."
+    }
+  ]
+}

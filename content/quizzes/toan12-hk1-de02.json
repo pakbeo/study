@@ -1,0 +1,252 @@
+{
+  "title": "Toán 12 — Đề ôn tập HK1 (Đề số 2)",
+  "description": "22 câu theo cấu trúc mới (12 Trắc nghiệm, 4 Đúng/Sai, 6 Trả lời ngắn) bám sát SGK Kết nối tri thức, kèm đồ thị và lời giải chi tiết.",
+  "questions": [
+    {
+      "type": "mcq",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P1 - Câu 1] Nếu hàm số $y = f(x)$ liên tục trên $\\mathbb{R}$ và thỏa mãn $f(x) < f(2),\\; \\forall x \\in (1; 3) \\setminus \\{2\\}$ thì",
+      "options": [
+        "$2$ là điểm cực tiểu của hàm số.",
+        "$2$ là điểm cực đại của hàm số.",
+        "Giá trị lớn nhất của hàm số bằng $f(2)$.",
+        "Giá trị nhỏ nhất của hàm số bằng $f(2)$."
+      ],
+      "answer": 1,
+      "explain": "Theo định nghĩa điểm cực trị của hàm số, vì tồn tại khoảng $(1; 3)$ chứa $x_0 = 2$ sao cho $f(x) < f(2)$ với mọi $x \\in (1; 3) \\setminus \\{2\\}$ nên **$2$ là điểm cực đại của hàm số**."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P1 - Câu 2] Một công ty sản xuất đồ dùng học tập có hàm chi phí trung bình để sản xuất $x$ (nghìn sản phẩm) được cho bởi công thức $C_{TB}(x) = \\dfrac{2x + 50}{x + 2}$ (triệu đồng/nghìn sản phẩm), trong đó $x > 0$. Khi số lượng sản phẩm $x$ tăng lên, chi phí trung bình trên mỗi sản phẩm sẽ thay đổi như thế nào?",
+      "options": [
+        "Luôn tăng lên.",
+        "Luôn giảm xuống.",
+        "Ban đầu tăng, sau đó giảm.",
+        "Ban đầu giảm, sau đó tăng."
+      ],
+      "answer": 1,
+      "explain": "Ta có $C'_{TB}(x) = \\dfrac{2(x + 2) - (2x + 50)}{(x + 2)^2} = \\dfrac{-46}{(x + 2)^2} < 0,\\; \\forall x > 0$. Do đó $C_{TB}(x)$ nghịch biến trên $(0; +\\infty)$, tức chi phí trung bình **luôn giảm xuống** khi $x$ tăng."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P1 - Câu 3] Hàm số $f(x) = \\log_{\\frac{\\pi}{4}}(x + 2)$ đạt giá trị nhỏ nhất trên đoạn $[1; 3]$ tại giá trị $x$ bằng bao nhiêu?",
+      "options": [
+        "$2$.",
+        "$0$.",
+        "$1$.",
+        "$3$."
+      ],
+      "answer": 3,
+      "explain": "Tập xác định $D = (-2; +\\infty)$. Vì cơ số $0 < \\dfrac{\\pi}{4} < 1$ nên hàm số nghịch biến trên $(-2; +\\infty)$, suy ra nghịch biến trên $[1; 3]$. Do đó hàm số đạt giá trị nhỏ nhất tại **$x = 3$**."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P1 - Câu 4] Cho hàm số $y = f(x)$ có $\\lim\\limits_{x \\to +\\infty}[f(x) + x + 4] = 0$. Tìm khẳng định đúng.",
+      "options": [
+        "Đường tiệm cận xiên của đồ thị hàm số $y = f(x)$ là $y = -x - 4$.",
+        "Đường tiệm cận ngang của đồ thị hàm số $y = f(x)$ là $y = 4$.",
+        "Đường tiệm cận xiên của đồ thị hàm số $y = f(x)$ là $y = 4 - x$.",
+        "Đường tiệm cận đứng của đồ thị hàm số $y = f(x)$ là $x = -1$."
+      ],
+      "answer": 0,
+      "explain": "Ta có $\\lim\\limits_{x \\to +\\infty}[f(x) + x + 4] = 0 \\Leftrightarrow \\lim\\limits_{x \\to +\\infty}[f(x) - (-x - 4)] = 0$. Vậy đường thẳng **$y = -x - 4$** là tiệm cận xiên của đồ thị hàm số."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P1 - Câu 5] Đồ thị hàm số $y = \\dfrac{2x + 3}{x - 1}$ có tâm đối xứng là điểm",
+      "options": [
+        "$N(3; -1)$.",
+        "$P(1; 2)$.",
+        "$Q\\left(1; -\\dfrac{3}{2}\\right)$.",
+        "$M(2; -1)$."
+      ],
+      "answer": 1,
+      "explain": "Đồ thị hàm số $y = \\dfrac{2x + 3}{x - 1}$ có tiệm cận đứng $x = 1$ và tiệm cận ngang $y = 2$. Tâm đối xứng là giao điểm hai đường tiệm cận nên là điểm **$P(1; 2)$**."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P1 - Câu 6] Tâm đối xứng của đồ thị hàm số $y = x^3 - 3x + 5$ là điểm có tọa độ",
+      "options": [
+        "$(1; 3)$.",
+        "$(-1; 7)$.",
+        "$(0; 5)$.",
+        "$(5; 0)$."
+      ],
+      "answer": 2,
+      "explain": "Ta có $y' = 3x^2 - 3 \\Rightarrow y'' = 6x$. Giải $y'' = 0 \\Leftrightarrow x = 0 \\Rightarrow y(0) = 5$. Vậy tâm đối xứng của đồ thị là điểm **$(0; 5)$**."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 2: Vectơ & Oxyz",
+      "question": "[P1 - Câu 7] Cho tam giác $ABC$ có diện tích $S$. Công thức nào sau đây đúng?",
+      "options": [
+        "$S = \\dfrac{1}{2}\\sqrt{AB^2 AC^2 - BC^2}$.",
+        "$S = \\dfrac{1}{2}\\sqrt{AB^2 AC^2 + \\dfrac{1}{2}(\\overrightarrow{AB}\\cdot\\overrightarrow{AC})^2}$.",
+        "$S = \\dfrac{1}{2}\\sqrt{AB^2 AC^2 - \\dfrac{1}{2}(\\overrightarrow{AB}\\cdot\\overrightarrow{AC})^2}$.",
+        "$S = \\dfrac{1}{2}\\sqrt{AB^2 AC^2 - (\\overrightarrow{AB}\\cdot\\overrightarrow{AC})^2}$."
+      ],
+      "answer": 3,
+      "explain": "Ta có $S = \\dfrac{1}{2}AB \\cdot AC \\sin A = \\dfrac{1}{2}\\sqrt{AB^2 AC^2(1 - \\cos^2 A)} = \\dfrac{1}{2}\\sqrt{AB^2 AC^2 - (AB \\cdot AC \\cos A)^2} = \\dfrac{1}{2}\\sqrt{AB^2 AC^2 - (\\overrightarrow{AB}\\cdot\\overrightarrow{AC})^2}$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 2: Vectơ & Oxyz",
+      "question": "[P1 - Câu 8] Cho tam giác $ABC$ có $AB = 2,\\; AC = 5$, gọi $AD$ là phân giác trong của góc $A$ ($D$ thuộc cạnh $BC$). Mệnh đề nào sau đây đúng?",
+      "options": [
+        "$\\overrightarrow{AD} = \\dfrac{5}{7}\\overrightarrow{AB} + \\dfrac{2}{7}\\overrightarrow{AC}$.",
+        "$\\overrightarrow{AD} = \\dfrac{5}{7}\\overrightarrow{AB} - \\dfrac{2}{7}\\overrightarrow{AC}$.",
+        "$\\overrightarrow{AD} = -\\dfrac{5}{7}\\overrightarrow{AB} + \\dfrac{2}{7}\\overrightarrow{AC}$.",
+        "$\\overrightarrow{AD} = -\\dfrac{5}{7}\\overrightarrow{AB} - \\dfrac{2}{7}\\overrightarrow{AC}$."
+      ],
+      "answer": 0,
+      "explain": "Theo tính chất đường phân giác: $\\dfrac{DB}{DC} = \\dfrac{AB}{AC} = \\dfrac{2}{5} \\Rightarrow 5\\overrightarrow{BD} = 2\\overrightarrow{DC} \\Leftrightarrow 5(\\overrightarrow{AD} - \\overrightarrow{AB}) = 2(\\overrightarrow{AC} - \\overrightarrow{AD}) \\Leftrightarrow \\overrightarrow{AD} = \\dfrac{5}{7}\\overrightarrow{AB} + \\dfrac{2}{7}\\overrightarrow{AC}$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 2: Vectơ & Oxyz",
+      "question": "[P1 - Câu 9] Trong không gian $Oxyz$, cho điểm $N(2; 4; -7)$. Biểu diễn vectơ $\\overrightarrow{ON}$ theo các vectơ $\\overrightarrow{i}, \\overrightarrow{j}, \\overrightarrow{k}$ là",
+      "options": [
+        "$\\overrightarrow{ON} = 2\\overrightarrow{i} + 4\\overrightarrow{j} - 7\\overrightarrow{k}$.",
+        "$\\overrightarrow{ON} = 4\\overrightarrow{i} - 2\\overrightarrow{j} + 7\\overrightarrow{k}$.",
+        "$\\overrightarrow{ON} = 2\\overrightarrow{i} + 7\\overrightarrow{j} - 4\\overrightarrow{k}$.",
+        "$\\overrightarrow{ON} = 2\\overrightarrow{i} - 4\\overrightarrow{j} + 7\\overrightarrow{k}$."
+      ],
+      "answer": 0,
+      "explain": "Vì $N(2; 4; -7)$ nên $\\overrightarrow{ON} = (2; 4; -7) = 2\\overrightarrow{i} + 4\\overrightarrow{j} - 7\\overrightarrow{k}$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 2: Vectơ & Oxyz",
+      "question": "[P1 - Câu 10] Trong không gian với hệ tọa độ $Oxyz$, cho các điểm $A(1; 3; 2),\\; B(1; 0; 1),\\; C(5; -3; 2)$. Biết rằng $\\overrightarrow{AB}\\cdot\\overrightarrow{AC} = 2m$. Giá trị của $m$ là",
+      "options": [
+        "$m = -9$.",
+        "$m = 9$.",
+        "$m = 18$.",
+        "$m = -18$."
+      ],
+      "answer": 1,
+      "explain": "Ta có $\\overrightarrow{AB} = (0; -3; -1)$ và $\\overrightarrow{AC} = (4; -6; 0)$. Suy ra $\\overrightarrow{AB}\\cdot\\overrightarrow{AC} = 0\\cdot 4 + (-3)\\cdot(-6) + (-1)\\cdot 0 = 18 = 2m \\Rightarrow m = 9$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 3: Thống kê",
+      "question": "[P1 - Câu 11] Số tiền mà sinh viên chi cho thanh toán cước điện thoại trong tháng được thống kê ở bảng sau:<table style='text-align:center;font-weight:400;font-size:0.9rem;'><tr><th>Số tiền (nghìn đồng)</th><td>$[0;50)$</td><td>$[50;100)$</td><td>$[100;150)$</td><td>$[150;200)$</td><td>$[200;250)$</td></tr><tr><th>Số sinh viên</th><td>5</td><td>12</td><td>23</td><td>17</td><td>3</td></tr></table>Khoảng biến thiên của mẫu số liệu trên là",
+      "options": [
+        "$R = 250$.",
+        "$R = 50$.",
+        "$R = 200$.",
+        "$R = 150$."
+      ],
+      "answer": 0,
+      "explain": "Đầu mút trái của nhóm đầu tiên là $0$, đầu mút phải của nhóm cuối cùng là $250$ (cả hai nhóm đều có tần số khác $0$). Khoảng biến thiên là $R = 250 - 0 = 250$."
+    },
+    {
+      "type": "mcq",
+      "topic": "Chương 3: Thống kê",
+      "question": "[P1 - Câu 12] Số ki-lô-mét mà anh Phong bơi mỗi ngày trong $10$ ngày được ghi lại như sau: $1{,}3;\\; 1{,}6;\\; 1{,}6;\\; 1{,}7;\\; 1{,}9;\\; 2;\\; 2{,}2;\\; 2{,}5;\\; 2{,}6;\\; 3{,}1$. Ghép mẫu số liệu trên thành các nhóm có độ dài $0{,}4$ với nhóm đầu tiên là $[1{,}3; 1{,}7)$. Số trung bình của mẫu số liệu ghép nhóm đó là",
+      "options": [
+        "$2\\text{ km}$.",
+        "$2{,}1\\text{ km}$.",
+        "$2{,}15\\text{ km}$.",
+        "$2{,}05\\text{ km}$."
+      ],
+      "answer": 1,
+      "explain": "Các nhóm $[1{,}3;1{,}7), [1{,}7;2{,}1), [2{,}1;2{,}5), [2{,}5;2{,}9), [2{,}9;3{,}3)$ có giá trị đại diện lần lượt là $1{,}5;\\; 1{,}9;\\; 2{,}3;\\; 2{,}7;\\; 3{,}1$ và tần số là $3;\\; 3;\\; 1;\\; 2;\\; 1$. Số trung bình $\\overline{x} = \\dfrac{1{,}5\\cdot 3 + 1{,}9\\cdot 3 + 2{,}3\\cdot 1 + 2{,}7\\cdot 2 + 3{,}1\\cdot 1}{10} = 2{,}1\\text{ (km)}$."
+    },
+    {
+      "type": "tf",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P2 - Câu 1] Cho hàm số $g(x) = \\dfrac{2x^2 + x + 7}{x + 1}$.",
+      "statements": [
+        { "text": "Tập xác định của hàm số $g(x)$ là $D = \\mathbb{R} \\setminus \\{1\\}$.", "answer": false },
+        { "text": "$g'(x) > 0,\\; \\forall x > 1$.", "answer": true },
+        { "text": "Hàm số $g(x)$ không có điểm cực trị.", "answer": false },
+        { "text": "Hàm số $g(x)$ nghịch biến trên khoảng $(-3; 1)$.", "answer": false }
+      ],
+      "explain": "**a) Sai:** Điều kiện $x + 1 \\ne 0 \\Leftrightarrow x \\ne -1$, nên $D = \\mathbb{R} \\setminus \\{-1\\}$. **b) Đúng:** $g'(x) = \\dfrac{2x^2 + 4x - 6}{(x + 1)^2} = \\dfrac{2(x + 3)(x - 1)}{(x + 1)^2} > 0$ với mọi $x > 1$. **c) Sai:** Hàm số có 2 điểm cực trị tại $x = -3$ và $x = 1$. **d) Sai:** Hàm số không xác định tại $x = -1 \\in (-3; 1)$ nên không nghịch biến trên $(-3; 1)$."
+    },
+    {
+      "type": "tf",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P2 - Câu 2] Cho hàm số $y = \\dfrac{x + 2}{x - 2}$ có đồ thị $(C)$.",
+      "statements": [
+        { "text": "Đồ thị $(C)$ có đường tiệm cận đứng $x = 2$.", "answer": true },
+        { "text": "Đồ thị $(C)$ có đường tiệm cận ngang $x = 1$.", "answer": false },
+        { "text": "Đường thẳng $d: y = x - 1$ cắt đồ thị $(C)$ tại hai điểm phân biệt $A, B$ và $AB = 4\\sqrt{5}$.", "answer": false },
+        { "text": "Gọi $M$ là điểm bất kì thuộc đồ thị $(C)$. Khi đó, tích khoảng cách từ điểm $M$ đến hai đường tiệm cận của đồ thị $(C)$ bằng $4$.", "answer": true }
+      ],
+      "explain": "**a) Đúng.** **b) Sai:** Tiệm cận ngang là đường thẳng $y = 1$ (không phải $x = 1$). **c) Sai:** Phương trình hoành độ giao điểm $x - 1 = \\dfrac{x+2}{x-2} \\Leftrightarrow x^2 - 4x = 0 \\Leftrightarrow x = 0$ hoặc $x = 4 \\Rightarrow A(0;-1), B(4;3) \\Rightarrow AB = \\sqrt{4^2 + 4^2} = 4\\sqrt{2}$. **d) Đúng:** Với $M\\left(x; \\dfrac{x+2}{x-2}\\right)$, tích khoảng cách là $|x - 2|\\cdot\\left|\\dfrac{x+2}{x-2} - 1\\right| = |x - 2|\\cdot\\dfrac{4}{|x - 2|} = 4$."
+    },
+    {
+      "type": "tf",
+      "topic": "Chương 2: Vectơ & Oxyz",
+      "question": "[P2 - Câu 3] Trong không gian $Oxyz$, cho hai vectơ $\\overrightarrow{a} = (2; 1; -3)$ và $\\overrightarrow{b} = (-4; -2; 6)$.",
+      "statements": [
+        { "text": "$\\overrightarrow{b} = -2\\overrightarrow{a}$.", "answer": true },
+        { "text": "$|\\overrightarrow{b}| = 2|\\overrightarrow{a}|$.", "answer": true },
+        { "text": "$\\overrightarrow{a}\\cdot\\overrightarrow{b} = 28$.", "answer": false },
+        { "text": "$\\overrightarrow{a}$ cùng hướng với $\\overrightarrow{b}$.", "answer": false }
+      ],
+      "explain": "**a) Đúng:** $(-4; -2; 6) = -2(2; 1; -3)$. **b) Đúng:** $|\\overrightarrow{b}| = |-2|\\cdot|\\overrightarrow{a}| = 2|\\overrightarrow{a}|$. **c) Sai:** $\\overrightarrow{a}\\cdot\\overrightarrow{b} = 2(-4) + 1(-2) + (-3)\\cdot 6 = -28$. **d) Sai:** Vì $\\overrightarrow{b} = -2\\overrightarrow{a}$ với $-2 < 0$ nên hai vectơ **ngược hướng**."
+    },
+    {
+      "type": "tf",
+      "topic": "Chương 3: Thống kê",
+      "question": "[P2 - Câu 4] Kết quả đo cân nặng của $100$ học sinh lớp 12 ở trường THPT A được cho bởi bảng sau:<table style='text-align:center;font-weight:400;font-size:0.9rem;'><tr><th>Cân nặng (kg)</th><td>$[35;40)$</td><td>$[40;45)$</td><td>$[45;50)$</td><td>$[50;55)$</td><td>$[55;60)$</td></tr><tr><th>Số học sinh</th><td>20</td><td>40</td><td>25</td><td>10</td><td>5</td></tr></table>",
+      "statements": [
+        { "text": "Cân nặng trung bình của $100$ học sinh (tính theo mẫu số liệu ghép nhóm) là $44{,}5\\text{ kg}$.", "answer": true },
+        { "text": "Khoảng tứ phân vị của mẫu số liệu ghép nhóm là $7$.", "answer": false },
+        { "text": "Phương sai của mẫu số liệu ghép nhóm bằng $28{,}5$.", "answer": true },
+        { "text": "Độ lệch chuẩn của mẫu số liệu ghép nhóm bằng $4$.", "answer": false }
+      ],
+      "explain": "**a) Đúng:** Giá trị đại diện $37{,}5;\\; 42{,}5;\\; 47{,}5;\\; 52{,}5;\\; 57{,}5 \\Rightarrow \\overline{x} = 44{,}5\\text{ kg}$. **b) Sai:** $Q_1 = 40 + \\dfrac{25 - 20}{40}\\cdot 5 = 40{,}625$; $Q_3 = 45 + \\dfrac{75 - 60}{25}\\cdot 5 = 48 \\Rightarrow \\Delta_Q = 7{,}375$. **c) Đúng:** $s^2 = \\dfrac{1}{100}(20\\cdot 37{,}5^2 + 40\\cdot 42{,}5^2 + 25\\cdot 47{,}5^2 + 10\\cdot 52{,}5^2 + 5\\cdot 57{,}5^2) - 44{,}5^2 = 28{,}5$. **d) Sai:** $s = \\sqrt{28{,}5} \\approx 5{,}34 \\ne 4$."
+    },
+    {
+      "type": "short",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P3 - Câu 1] Tính khoảng cách từ gốc tọa độ $O(0; 0)$ đến đường thẳng đi qua hai điểm cực trị của đồ thị hàm số $y = x^3 - 3x^2 + 1$ (làm tròn kết quả đến hàng phần trăm).",
+      "answer": ["0.45"],
+      "explain": "Ta có $y' = 3x^2 - 6x = 0 \\Leftrightarrow x = 0$ (suy ra $y = 1$) hoặc $x = 2$ (suy ra $y = -3$). Đường thẳng đi qua hai điểm cực trị $A(0; 1)$ và $B(2; -3)$ là $2x + y - 1 = 0$. Khoảng cách từ $O(0; 0)$ đến $AB$ là $d(O, AB) = \\dfrac{|-1|}{\\sqrt{2^2 + 1^2}} = \\dfrac{1}{\\sqrt{5}} \\approx 0{,}45$."
+    },
+    {
+      "type": "short",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P3 - Câu 2] Một doanh nghiệp sản xuất độc quyền một loại sản phẩm. Khi sản xuất và bán hết $x$ sản phẩm ($0 < x < 2000$), tổng doanh thu là $f(x) = 2000x - x^2$ (chục nghìn đồng) và tổng chi phí là $G(x) = x^2 + 1440x + 50$ (chục nghìn đồng). Công ty chịu mức thuế phụ thu $t$ (chục nghìn đồng) trên mỗi sản phẩm bán được ($0 < t < 300$). Mức thuế phụ thu $t$ là bao nhiêu để nhà nước thu được tổng tiền thuế phụ thu lớn nhất khi doanh nghiệp chọn $x$ đạt lợi nhuận tối đa (làm tròn đến hàng đơn vị)?",
+      "answer": ["280"],
+      "explain": "Lợi nhuận doanh nghiệp: $L(x) = f(x) - G(x) - tx = -2x^2 + (560 - t)x - 50$. Với mỗi $t$, $L(x)$ lớn nhất tại $x = \\dfrac{560 - t}{4}$. Tổng thuế nhà nước thu được là $T(t) = t\\cdot x = \\dfrac{t(560 - t)}{4}$ với $0 < t < 300$. Ta có $T'(t) = 140 - \\dfrac{t}{2} = 0 \\Leftrightarrow t = 280$ (chục nghìn đồng)."
+    },
+    {
+      "type": "short",
+      "topic": "Chương 1: Hàm số",
+      "question": "[P3 - Câu 3] Đồ thị trong hình vẽ bên dưới là đồ thị của hàm số $y = \\dfrac{ax^2 + bx + 1}{cx + d}$. Hỏi có bao nhiêu số dương trong các số $a, b, c, d$?<div style='margin:12px 0;text-align:center;'><svg viewBox='0 0 280 235' style='max-width:270px;width:100%;height:auto;background:#ffffff;border-radius:10px;border:1px solid #cbd5e1;padding:6px;' xmlns='http://www.w3.org/2000/svg'><defs><marker id='ax23' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M0 0 L10 5 L0 10 z' fill='#0f172a'/></marker></defs><line x1='15' y1='100' x2='265' y2='100' stroke='#0f172a' stroke-width='1.5' marker-end='url(#ax23)'/><line x1='105' y1='225' x2='105' y2='15' stroke='#0f172a' stroke-width='1.5' marker-end='url(#ax23)'/><line x1='148' y1='18' x2='148' y2='220' stroke='#475569' stroke-width='1.4' stroke-dasharray='5,4'/><line x1='20' y1='220' x2='255' y2='45' stroke='#475569' stroke-width='1.4' stroke-dasharray='5,4'/><path d='M22 212 C75 168, 108 135, 122 100 C130 78, 136 45, 140 20' fill='none' stroke='#0f172a' stroke-width='2'/><path d='M162 195 C172 152, 192 120, 215 100 C230 86, 245 72, 260 58' fill='none' stroke='#0f172a' stroke-width='2'/><text x='255' y='116' font-family='serif' font-style='italic' font-size='14' fill='#0f172a'>x</text><text x='90' y='24' font-family='serif' font-style='italic' font-size='14' fill='#0f172a'>y</text><text x='89' y='116' font-family='serif' font-style='italic' font-size='13' fill='#0f172a'>O</text></svg></div>",
+      "answer": ["2"],
+      "explain": "Từ đồ thị: (1) Cắt trục $Oy$ tại điểm có tung độ âm $\\Rightarrow \\dfrac{1}{d} < 0 \\Rightarrow d < 0$. (2) Tiệm cận đứng $x = -\\dfrac{d}{c} > 0 \\Rightarrow c > 0$. (3) Tiệm cận xiên đi lên nên hệ số góc $\\dfrac{a}{c} > 0 \\Rightarrow a > 0$. (4) Cắt trục $Ox$ tại $2$ điểm phân biệt có hoành độ dương $\\Rightarrow x_1 + x_2 = -\\dfrac{b}{a} > 0 \\Rightarrow b < 0$. Vậy có **2** số dương ($a$ và $c$)."
+    },
+    {
+      "type": "short",
+      "topic": "Chương 2: Vectơ & Oxyz",
+      "question": "[P3 - Câu 4] Cho tứ diện đều $ABCD$ có cạnh bằng $15$. Biết độ dài của $\\overrightarrow{AB} + \\overrightarrow{AC} + \\overrightarrow{AD}$ bằng $a\\sqrt{6}$. Khi đó giá trị của $a$ là bao nhiêu?",
+      "answer": ["15"],
+      "explain": "Gọi $G$ là trọng tâm tam giác đều $BCD$, ta có $\\overrightarrow{AB} + \\overrightarrow{AC} + \\overrightarrow{AD} = 3\\overrightarrow{AG} \\Rightarrow |\\overrightarrow{AB} + \\overrightarrow{AC} + \\overrightarrow{AD}| = 3AG$. Trong $\\triangle BCD$ đều cạnh $15$: $BG = \\dfrac{2}{3}\\cdot\\dfrac{15\\sqrt{3}}{2} = 5\\sqrt{3}$. Vì $AG \\perp (BCD)$ nên $AG = \\sqrt{15^2 - (5\\sqrt{3})^2} = 5\\sqrt{6}$. Suy ra $3AG = 15\\sqrt{6} \\Rightarrow a = 15$."
+    },
+    {
+      "type": "short",
+      "topic": "Chương 2: Vectơ & Oxyz",
+      "question": "[P3 - Câu 5] Trong không gian với hệ tọa độ $Oxyz$, cho vectơ $\\overrightarrow{u} = (1; 1; -2)$ và $\\overrightarrow{v} = (1; 0; m)$. Giá trị của $m$ (làm tròn đến hàng phần mười) để góc giữa $\\overrightarrow{u}, \\overrightarrow{v}$ bằng $45^\\circ$ là bao nhiêu?",
+      "answer": ["-0.4"],
+      "explain": "Ta có $\\cos(\\overrightarrow{u}, \\overrightarrow{v}) = \\dfrac{\\sqrt{2}}{2} \\Leftrightarrow \\dfrac{1 - 2m}{\\sqrt{6}\\cdot\\sqrt{1 + m^2}} = \\dfrac{1}{\\sqrt{2}} \\Leftrightarrow \\begin{cases} 1 - 2m \\ge 0 \\\\ 3(m^2 + 1) = (1 - 2m)^2 \\end{cases} \\Leftrightarrow \\begin{cases} m \\le \\dfrac{1}{2} \\\\ m^2 - 4m - 2 = 0 \\end{cases} \\Leftrightarrow m = 2 - \\sqrt{6} \\approx -0{,}4$."
+    },
+    {
+      "type": "short",
+      "topic": "Chương 3: Thống kê",
+      "question": "[P3 - Câu 6] Kết quả đo chiều cao của $100$ cây keo $3$ năm tuổi tại một nông trường được cho ở bảng sau:<table style='text-align:center;font-weight:400;font-size:0.9rem;'><tr><th>Chiều cao (m)</th><td>$[8{,}4;8{,}6)$</td><td>$[8{,}6;8{,}8)$</td><td>$[8{,}8;9{,}0)$</td><td>$[9{,}0;9{,}2)$</td><td>$[9{,}2;9{,}4)$</td></tr><tr><th>Số cây</th><td>5</td><td>12</td><td>25</td><td>44</td><td>14</td></tr></table>Hãy xác định khoảng tứ phân vị của mẫu số liệu ghép nhóm trên (làm tròn kết quả đến hàng phần trăm).",
+      "answer": ["0.29", "0.29m"],
+      "explain": "Cỡ mẫu $n = 100$. Nhóm chứa $Q_1$ ($\\dfrac{n}{4} = 25$) là $[8{,}8; 9{,}0)$: $Q_1 = 8{,}8 + \\dfrac{25 - 17}{25}\\cdot 0{,}2 = 8{,}864$. Nhóm chứa $Q_3$ ($\\dfrac{3n}{4} = 75$) là $[9{,}0; 9{,}2)$: $Q_3 = 9{,}0 + \\dfrac{75 - 42}{44}\\cdot 0{,}2 = 9{,}15$. Khoảng tứ phân vị $\\Delta_Q = 9{,}15 - 8{,}864 = 0{,}286 \\approx 0{,}29$."
+    }
+  ]
+}
