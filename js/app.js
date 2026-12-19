@@ -7,9 +7,9 @@ const toastEl = document.getElementById("toast");
 const modalRoot = document.getElementById("modal-root");
 const mistakesBadge = document.getElementById("mistakes-badge");
 
-let manifest = { notes: [], quizzes: [] };
+let manifest = { notes: [], quizzes: [], flashcards: [] };
 let searchQuery = "";
-let subjectTab = "all"; // "all" | "notes" | "quizzes"
+let subjectTab = "all"; // "all" | "notes" | "quizzes" | "flashcards"
 let toastTimer = null;
 
 window.showToast = (msg) => {
@@ -27,6 +27,7 @@ window.StudyStore = (() => {
     readNotes: "studyhub_read_notes",
     drafts: "studyhub_drafts",
     mistakes: "studyhub_mistakes",
+    flashcards: "studyhub_flashcards",
     recent: "studyhub_recent"
   };
 
@@ -87,7 +88,7 @@ window.StudyStore = (() => {
       };
     }
     return {
-      color: "#6366f1",
+      color: "#0d9488",
       icon: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg>`
     };
   }
@@ -164,17 +165,45 @@ window.StudyStore = (() => {
     refreshTopbarBadges();
   }
 
+  function getAllFlashcards() { return readJson(KEYS.flashcards, {}); }
+  function getFlashcardProgress(deckKey) { return getAllFlashcards()[deckKey] || {}; }
+  function setFlashcardStatus(deckKey, cardId, status) {
+    const all = getAllFlashcards();
+    if (!all[deckKey]) all[deckKey] = {};
+    all[deckKey][cardId] = status;
+    writeJson(KEYS.flashcards, all);
+  }
+  function clearFlashcardProgress(deckKey) {
+    const all = getAllFlashcards();
+    if (all[deckKey]) {
+      delete all[deckKey];
+      writeJson(KEYS.flashcards, all);
+    }
+  }
+  function getKnownCardsCount(deckKey) {
+    const all = getAllFlashcards();
+    if (deckKey) {
+      return Object.values(all[deckKey] || {}).filter((v) => v === "known").length;
+    }
+    return Object.values(all).reduce(
+      (sum, deck) => sum + Object.values(deck || {}).filter((v) => v === "known").length,
+      0
+    );
+  }
+
   function getRecent() { return readJson(KEYS.recent, null); }
   function setRecent(item) { writeJson(KEYS.recent, { ...item, at: Date.now() }); }
 
   function exportAll() {
     return {
-      version: 4,
+      app: "NamFarm",
+      version: 5,
       exportedAt: new Date().toISOString(),
       scores: getScores(),
       readNotes: getReadNotes(),
       drafts: getDrafts(),
       mistakes: getMistakes(),
+      flashcards: getAllFlashcards(),
       recent: getRecent()
     };
   }
@@ -185,6 +214,7 @@ window.StudyStore = (() => {
     if (payload.readNotes) writeJson(KEYS.readNotes, payload.readNotes);
     if (payload.drafts) writeJson(KEYS.drafts, payload.drafts);
     if (Array.isArray(payload.mistakes)) writeJson(KEYS.mistakes, payload.mistakes);
+    if (payload.flashcards) writeJson(KEYS.flashcards, payload.flashcards);
     if (payload.recent) writeJson(KEYS.recent, payload.recent);
     refreshTopbarBadges();
   }
@@ -203,6 +233,7 @@ window.StudyStore = (() => {
     getReadNotes, isNoteRead, toggleNoteRead,
     getDrafts, getDraft, saveDraft, clearDraft,
     getMistakes, addMistake, removeMistakes,
+    getAllFlashcards, getFlashcardProgress, setFlashcardStatus, clearFlashcardProgress, getKnownCardsCount,
     getRecent, setRecent,
     exportAll, importAll, clearAll
   };
@@ -248,18 +279,20 @@ function closeModal() {
 function openBackupModal() {
   const scoresCount = Object.keys(StudyStore.getScores()).length;
   const readCount = Object.keys(StudyStore.getReadNotes()).length;
+  const knownCards = StudyStore.getKnownCardsCount();
   const mistakesCount = StudyStore.getMistakes().length;
 
   modalRoot.innerHTML = `
     <div class="modal-backdrop" id="modal-backdrop">
       <div class="modal-box" role="dialog" aria-modal="true">
         <div class="modal-head">
-          <h3>Dữ liệu học tập của bạn</h3>
+          <h3>Kho dữ liệu NamFarm</h3>
           <button class="icon-btn" id="modal-close" aria-label="Đóng">✕</button>
         </div>
         <div class="modal-stats">
           <div class="modal-stat"><strong>${readCount}</strong><span>Bài đã đọc</span></div>
           <div class="modal-stat"><strong>${scoresCount}</strong><span>Đề đã làm</span></div>
+          <div class="modal-stat"><strong>${knownCards}</strong><span>Thẻ đã thuộc</span></div>
           <div class="modal-stat"><strong>${mistakesCount}</strong><span>Câu hay sai</span></div>
         </div>
         <div class="modal-actions">
@@ -285,10 +318,10 @@ function openBackupModal() {
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
     a.href = url;
-    a.download = `studyhub-backup-${new Date().toISOString().slice(0, 10)}.json`;
+    a.download = `namfarm-backup-${new Date().toISOString().slice(0, 10)}.json`;
     a.click();
     URL.revokeObjectURL(url);
-    window.showToast("Đã tải file sao lưu tiến độ!");
+    window.showToast("Đã tải file sao lưu tiến độ NamFarm!");
   };
 
   document.getElementById("input-import-data").onchange = async (e) => {
@@ -306,7 +339,7 @@ function openBackupModal() {
   };
 
   document.getElementById("btn-clear-data").onclick = () => {
-    if (confirm("Bạn có chắc chắn muốn xóa toàn bộ điểm số, bài đã đọc, bản nháp và sổ tay câu sai?")) {
+    if (confirm("Bạn có chắc chắn muốn xóa toàn bộ điểm số, bài đã đọc, thẻ đã thuộc, bản nháp và sổ tay câu sai?")) {
       StudyStore.clearAll();
       closeModal();
       handleRoute();
@@ -341,6 +374,7 @@ function renderQuizCard(q, scores, drafts) {
   const record = scores[q.file];
   const draft = drafts[q.file];
   const draftCount = draft && draft.answers ? Object.keys(draft.answers).length : 0;
+  const knownCount = StudyStore.getKnownCardsCount(`quiz:${q.file}`);
   const esc = StudyStore.escapeHtml;
 
   let statusBadge = "";
@@ -351,15 +385,41 @@ function renderQuizCard(q, scores, drafts) {
   }
 
   return `
-    <a class="card" href="#quiz=${encodeURIComponent(q.file)}">
-      <div class="card-top">
-        <span class="badge">${esc(q.subject)}</span>
-        ${statusBadge}
+    <div class="card-box">
+      <a class="card-main-link" href="#quiz=${encodeURIComponent(q.file)}">
+        <div class="card-top">
+          <span class="badge">${esc(q.subject)}</span>
+          ${statusBadge}
+        </div>
+        <h3>${esc(q.title)}</h3>
+        <p>${esc(q.desc || "")}</p>
+      </a>
+      <div class="card-foot-dual">
+        <a class="card-action-primary" href="#quiz=${encodeURIComponent(q.file)}">
+          <span>${draftCount > 0 ? "Tiếp tục làm đề" : record ? `Làm lại (${record.attempts} lần)` : "Làm đề ngay"}</span>
+          <span>→</span>
+        </a>
+        <a class="btn-fc-mini" href="#flashcards=quiz:${encodeURIComponent(q.file)}" title="Học bộ câu hỏi này dưới dạng thẻ lật">
+          <span>Flashcards${knownCount > 0 ? ` (${knownCount}✓)` : ""}</span>
+        </a>
       </div>
-      <h3>${esc(q.title)}</h3>
-      <p>${esc(q.desc || "")}</p>
-      <div class="card-foot">
-        <span>${draftCount > 0 ? "Tiếp tục làm bài" : record ? `Đã làm ${record.attempts} lần • Làm lại` : "Bắt đầu làm bài"}</span>
+    </div>
+  `;
+}
+
+function renderCustomDeckCard(d) {
+  const knownCount = StudyStore.getKnownCardsCount(`deck:${d.file}`);
+  const esc = StudyStore.escapeHtml;
+  return `
+    <a class="card" href="#flashcards=deck:${encodeURIComponent(d.file)}">
+      <div class="card-top">
+        <span class="badge badge-fc">${esc(d.subject)}</span>
+        ${knownCount > 0 ? `<span class="badge badge-score">Đã thuộc ${knownCount} thẻ</span>` : `<span class="badge badge-muted">Flashcards</span>`}
+      </div>
+      <h3>${esc(d.title)}</h3>
+      <p>${esc(d.desc || "")}</p>
+      <div class="card-foot" style="color:#059669;">
+        <span>Lật thẻ ôn nhanh</span>
         <span>→</span>
       </div>
     </a>
@@ -367,7 +427,13 @@ function renderQuizCard(q, scores, drafts) {
 }
 
 function getAllSubjects() {
-  return [...new Set([...manifest.notes.map((x) => x.subject), ...manifest.quizzes.map((x) => x.subject)])];
+  return [
+    ...new Set([
+      ...(manifest.notes || []).map((x) => x.subject),
+      ...(manifest.quizzes || []).map((x) => x.subject),
+      ...(manifest.flashcards || []).map((x) => x.subject)
+    ])
+  ];
 }
 
 /* ---------- Home Dashboard (Subject Hub) ---------- */
@@ -381,21 +447,21 @@ function renderHomeContent() {
   const readNotes = StudyStore.getReadNotes();
   const drafts = StudyStore.getDrafts();
 
-  // If user is searching -> show direct filtered lessons & quizzes across all subjects
   if (qText) {
     const matchFn = (item) =>
       (item.title || "").toLowerCase().includes(qText) ||
       (item.desc || "").toLowerCase().includes(qText) ||
       (item.subject || "").toLowerCase().includes(qText);
 
-    const notes = manifest.notes.filter(matchFn);
-    const quizzes = manifest.quizzes.filter(matchFn);
+    const notes = (manifest.notes || []).filter(matchFn);
+    const quizzes = (manifest.quizzes || []).filter(matchFn);
+    const decks = (manifest.flashcards || []).filter(matchFn);
 
     container.innerHTML = `
       <div class="section-head">
         <div class="section-head-left">
           <h2>Kết quả tìm kiếm cho "${esc(searchQuery)}"</h2>
-          <span class="count-pill">${notes.length + quizzes.length}</span>
+          <span class="count-pill">${notes.length + quizzes.length + decks.length}</span>
         </div>
       </div>
 
@@ -408,12 +474,19 @@ function renderHomeContent() {
 
       ${quizzes.length ? `
         <div class="section-head">
-          <div class="section-head-left"><h2>Đề luyện tập & Quiz</h2><span class="count-pill">${quizzes.length}</span></div>
+          <div class="section-head-left"><h2>Đề luyện tập & Flashcards</h2><span class="count-pill">${quizzes.length}</span></div>
         </div>
         <div class="grid">${quizzes.map((q) => renderQuizCard(q, scores, drafts)).join("")}</div>
       ` : ""}
 
-      ${!notes.length && !quizzes.length ? `
+      ${decks.length ? `
+        <div class="section-head">
+          <div class="section-head-left"><h2>Bộ thẻ Flashcards riêng</h2><span class="count-pill">${decks.length}</span></div>
+        </div>
+        <div class="grid">${decks.map((d) => renderCustomDeckCard(d)).join("")}</div>
+      ` : ""}
+
+      ${!notes.length && !quizzes.length && !decks.length ? `
         <div class="panel" style="color:var(--muted);text-align:center;">
           Không tìm thấy môn học, bài lý thuyết hoặc bộ đề nào khớp với từ khóa.
         </div>
@@ -422,13 +495,13 @@ function renderHomeContent() {
     return;
   }
 
-  // Default Home View: Clear Subject Hub Cards
   const subjects = getAllSubjects();
   const subjectCardsHtml = subjects
     .map((sub) => {
       const meta = StudyStore.getSubjectMeta(sub);
-      const subNotes = manifest.notes.filter((n) => n.subject === sub);
-      const subQuizzes = manifest.quizzes.filter((q) => q.subject === sub);
+      const subNotes = (manifest.notes || []).filter((n) => n.subject === sub);
+      const subQuizzes = (manifest.quizzes || []).filter((q) => q.subject === sub);
+      const subDecks = (manifest.flashcards || []).filter((d) => d.subject === sub);
       const totalItems = subNotes.length + subQuizzes.length;
       const doneNotes = subNotes.filter((n) => readNotes[n.file]).length;
       const doneQuizzes = subQuizzes.filter((q) => scores[q.file]).length;
@@ -438,6 +511,7 @@ function renderHomeContent() {
       const avgStr = avgList.length ? `${(avgList.reduce((a, b) => a + b, 0) / avgList.length).toFixed(1)}đ TB` : "Chưa có điểm";
 
       const previewItems = [...subNotes.slice(0, 1), ...subQuizzes.slice(0, 2)].slice(0, 3);
+      const subMetaExtra = subDecks.length ? ` • ${subDecks.length} bộ thẻ` : "";
 
       return `
         <a class="subject-card" href="#subject=${encodeURIComponent(sub)}" style="--sub-color:${meta.color};">
@@ -445,7 +519,7 @@ function renderHomeContent() {
             <div class="subject-avatar">${meta.icon}</div>
             <div>
               <h3>${esc(sub)}</h3>
-              <div class="subject-submeta">${subNotes.length} tài liệu lý thuyết • ${subQuizzes.length} bộ đề</div>
+              <div class="subject-submeta">${subNotes.length} lý thuyết • ${subQuizzes.length} bộ đề${subMetaExtra}</div>
             </div>
           </div>
 
@@ -459,14 +533,14 @@ function renderHomeContent() {
 
           <div class="subject-progress-wrap">
             <div class="subject-progress-row">
-              <span>Tiến độ hoàn thành (${doneNotes + doneQuizzes}/${totalItems})</span>
+              <span>Tiến độ (${doneNotes + doneQuizzes}/${totalItems})</span>
               <span>${pct}% • ${avgStr}</span>
             </div>
             <div class="mini-track"><div class="mini-fill" style="width:${pct}%;"></div></div>
           </div>
 
           <div class="subject-foot">
-            <span>Vào không gian môn ${esc(sub)}</span>
+            <span>Vào cày môn ${esc(sub)}</span>
             <span>→</span>
           </div>
         </a>
@@ -477,7 +551,7 @@ function renderHomeContent() {
   container.innerHTML = `
     <div class="section-head">
       <div class="section-head-left">
-        <h2>Danh mục môn học</h2>
+        <h2>Các luống môn học</h2>
         <span class="count-pill">${subjects.length} môn</span>
       </div>
     </div>
@@ -492,9 +566,10 @@ function renderHome() {
   const readNotes = StudyStore.getReadNotes();
   const recent = StudyStore.getRecent();
   const mistakes = StudyStore.getMistakes();
+  const knownCards = StudyStore.getKnownCardsCount();
 
-  const completedQuizzes = manifest.quizzes.filter((q) => scores[q.file]).length;
-  const completedNotes = manifest.notes.filter((n) => readNotes[n.file]).length;
+  const completedQuizzes = (manifest.quizzes || []).filter((q) => scores[q.file]).length;
+  const completedNotes = (manifest.notes || []).filter((n) => readNotes[n.file]).length;
 
   let quickStripHtml = "";
   if (recent || mistakes.length > 0) {
@@ -537,22 +612,22 @@ function renderHome() {
   appEl.innerHTML = `
     <section class="hero">
       <div>
-        <span class="hero-tag">Study Hub • Phân môn & Luyện đề thông minh</span>
-        <h1>Không gian ôn tập chủ động</h1>
-        <p>Chọn môn học để xem lý thuyết trọng tâm, luyện đề theo từng bài/chuyên đề và tự động lưu lại các câu hay sai.</p>
+        <span class="hero-tag">NamFarm • Cày kiến thức & Luyện đề</span>
+        <h1>Nông trại ôn thi của Nam</h1>
+        <p>Chọn môn học để xem lý thuyết trọng tâm, lật Flashcards ghi nhớ nhanh và luyện đề theo từng bài/chuyên đề.</p>
       </div>
       <div class="hero-stats">
         <div class="stat-pill">
-          <strong>${completedNotes}/${manifest.notes.length}</strong>
+          <strong>${completedNotes}/${(manifest.notes || []).length}</strong>
           <span>Lý thuyết</span>
         </div>
         <div class="stat-pill">
-          <strong>${completedQuizzes}/${manifest.quizzes.length}</strong>
+          <strong>${completedQuizzes}/${(manifest.quizzes || []).length}</strong>
           <span>Bộ đề Quiz</span>
         </div>
         <div class="stat-pill">
-          <strong>${mistakes.length}</strong>
-          <span>Câu cần ôn</span>
+          <strong>${knownCards}</strong>
+          <span>Thẻ đã thuộc</span>
         </div>
       </div>
     </section>
@@ -562,7 +637,7 @@ function renderHome() {
     <div class="controls-bar">
       <div class="search-wrap" style="max-width:100%;">
         <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
-        <input type="text" class="search-input" id="search-input" value="${esc(searchQuery)}" placeholder="Tìm nhanh môn học, chương, tên bài lý thuyết hoặc bộ đề..." />
+        <input type="text" class="search-input" id="search-input" value="${esc(searchQuery)}" placeholder="Tìm nhanh môn học, chương, bài lý thuyết hoặc bộ đề..." />
       </div>
     </div>
 
@@ -586,8 +661,9 @@ function renderSubject(subject) {
   const readNotes = StudyStore.getReadNotes();
   const drafts = StudyStore.getDrafts();
 
-  const subNotes = manifest.notes.filter((n) => n.subject === subject);
-  const subQuizzes = manifest.quizzes.filter((q) => q.subject === subject);
+  const subNotes = (manifest.notes || []).filter((n) => n.subject === subject);
+  const subQuizzes = (manifest.quizzes || []).filter((q) => q.subject === subject);
+  const subDecks = (manifest.flashcards || []).filter((d) => d.subject === subject);
   const subMistakes = StudyStore.getMistakes(subject);
 
   const doneNotes = subNotes.filter((n) => readNotes[n.file]).length;
@@ -598,11 +674,13 @@ function renderSubject(subject) {
     const match = (it) => !q || (it.title || "").toLowerCase().includes(q) || (it.desc || "").toLowerCase().includes(q);
     const notes = subNotes.filter(match);
     const quizzes = subQuizzes.filter(match);
+    const decks = subDecks.filter(match);
     const bodyEl = document.getElementById("subject-body");
     if (!bodyEl) return;
 
     const showNotes = subjectTab === "all" || subjectTab === "notes";
     const showQuizzes = subjectTab === "all" || subjectTab === "quizzes";
+    const showDecks = (subjectTab === "all" || subjectTab === "flashcards") && decks.length > 0;
 
     bodyEl.innerHTML = `
       ${showNotes ? `
@@ -620,12 +698,24 @@ function renderSubject(subject) {
       ${showQuizzes ? `
         <div class="section-head">
           <div class="section-head-left">
-            <h2>${showNotes ? "2. " : ""}Bộ đề luyện tập theo bài / chương</h2>
+            <h2>${showNotes ? "2. " : ""}Luyện đề & Flashcards theo bài</h2>
             <span class="count-pill">${quizzes.length}</span>
           </div>
         </div>
         <div class="grid">
           ${quizzes.length ? quizzes.map((qz) => renderQuizCard(qz, scores, drafts)).join("") : `<div class="panel" style="grid-column:1/-1;color:var(--muted);">Chưa có bộ đề luyện tập phù hợp.</div>`}
+        </div>
+      ` : ""}
+
+      ${showDecks ? `
+        <div class="section-head">
+          <div class="section-head-left">
+            <h2>Bộ thẻ Flashcards chuyên đề</h2>
+            <span class="count-pill">${decks.length}</span>
+          </div>
+        </div>
+        <div class="grid">
+          ${decks.map((d) => renderCustomDeckCard(d)).join("")}
         </div>
       ` : ""}
     `;
@@ -658,9 +748,10 @@ function renderSubject(subject) {
         <input type="text" class="search-input" id="subject-search" placeholder="Tìm bài học, chương trong môn ${esc(subject)}..." />
       </div>
       <div class="filter-bar">
-        <button class="chip ${subjectTab === "all" ? "active" : ""}" data-tab="all">Tất cả (${subNotes.length + subQuizzes.length})</button>
+        <button class="chip ${subjectTab === "all" ? "active" : ""}" data-tab="all">Tất cả (${subNotes.length + subQuizzes.length + subDecks.length})</button>
         <button class="chip ${subjectTab === "notes" ? "active" : ""}" data-tab="notes">Lý thuyết (${subNotes.length})</button>
         <button class="chip ${subjectTab === "quizzes" ? "active" : ""}" data-tab="quizzes">Luyện đề (${subQuizzes.length})</button>
+        ${subDecks.length ? `<button class="chip ${subjectTab === "flashcards" ? "active" : ""}" data-tab="flashcards">Flashcards (${subDecks.length})</button>` : ""}
       </div>
     </div>
 
@@ -686,6 +777,7 @@ function renderSubject(subject) {
 function handleRoute() {
   QuizModule.cleanup();
   NotesModule.cleanup();
+  if (window.FlashcardsModule?.cleanup) FlashcardsModule.cleanup();
   StudyStore.refreshTopbarBadges();
 
   const hash = window.location.hash;
@@ -695,14 +787,26 @@ function handleRoute() {
     renderSubject(sub);
   } else if (hash.startsWith("#note=")) {
     const file = decodeURIComponent(hash.slice(6));
-    const item = manifest.notes.find((n) => n.file === file) || { file, subject: "Kiến thức", title: file };
+    const item = (manifest.notes || []).find((n) => n.file === file) || { file, subject: "Kiến thức", title: file };
     copyBtn.style.display = "inline-flex";
     NotesModule.open(file, item, appEl);
   } else if (hash.startsWith("#quiz=")) {
     const file = decodeURIComponent(hash.slice(6));
-    const item = manifest.quizzes.find((q) => q.file === file) || { file, subject: "Luyện đề", title: file };
+    const item = (manifest.quizzes || []).find((q) => q.file === file) || { file, subject: "Luyện đề", title: file };
     copyBtn.style.display = "inline-flex";
     QuizModule.open(file, item, appEl);
+  } else if (hash.startsWith("#flashcards=")) {
+    const raw = hash.slice(12);
+    copyBtn.style.display = "inline-flex";
+    if (raw.startsWith("deck:")) {
+      const file = decodeURIComponent(raw.slice(5));
+      const item = (manifest.flashcards || []).find((d) => d.file === file) || { file, subject: "Flashcards", title: file };
+      FlashcardsModule.openDeck(file, item, appEl);
+    } else {
+      const file = decodeURIComponent(raw.startsWith("quiz:") ? raw.slice(5) : raw);
+      const item = (manifest.quizzes || []).find((q) => q.file === file) || { file, subject: "Ôn tập", title: file };
+      FlashcardsModule.openFromQuiz(file, item, appEl);
+    }
   } else if (hash === "#mistakes" || hash.startsWith("#mistakes=")) {
     const sub = hash.startsWith("#mistakes=") ? decodeURIComponent(hash.slice(10)) : "Tất cả";
     copyBtn.style.display = "none";
@@ -715,7 +819,12 @@ function handleRoute() {
 async function init() {
   try {
     const res = await fetch(`content/manifest.json?t=${Date.now()}`);
-    manifest = await res.json();
+    const data = await res.json();
+    manifest = {
+      notes: data.notes || [],
+      quizzes: data.quizzes || [],
+      flashcards: data.flashcards || []
+    };
     window.addEventListener("hashchange", handleRoute);
     handleRoute();
   } catch (err) {
